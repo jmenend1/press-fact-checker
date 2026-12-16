@@ -32,7 +32,7 @@ Están ordenados por impacto.
 | 6 | «Mostrar siempre la confianza» mitiga el exceso de confianza | Un porcentaje inventado por el LLM lo agrava | Confianza alta, media o baja, calculada con reglas visibles. Evidencias antes que veredicto | 1, 6 y 8 |
 | 7 | Cinco veredictos sin reglas de decisión | «Engañoso» y «Mayormente cierto» se solapan. Dos personas no etiquetarían igual | Definición operativa y matriz de veredictos admisibles | 1 |
 | 8 | Filtro RAG por fecha | Un dato de 2024 se publica en 2025. Con una sola fecha se pierde la evidencia correcta | Guardar dos fechas: periodo de referencia y publicación | 4 |
-| 9 | Conjunto de oro de 60 a 100 afirmaciones | Con cinco clases quedan muy pocas por clase y se afina sobre los mismos casos que se evalúan | 120 afirmaciones: 40 de desarrollo y 80 de test reservadas | 1 y 9 |
+| 9 | Conjunto de oro de 60 a 100 afirmaciones | Con cinco clases quedan muy pocas por clase y se afina sobre los mismos casos que se evalúan | 120 afirmaciones: 40 de desarrollo y 80 de test reservadas | 1, 3 y 9 |
 | 10 | `WriterAgent` compone la ficha | Un LLM que reescribe puede alterar una cifra ya validada | Sustituirlo por una plantilla determinista | 6 |
 | 11 | El texto puede llegar por URL | El servidor descargaría direcciones que elige el usuario (SSRF) | Lista de controles y tests específicos | 7 |
 | 12 | Afirmaciones coloreadas según el veredicto | El color por sí solo no es accesible | Color, icono y texto | 8 |
@@ -88,9 +88,9 @@ Reglas de la arquitectura:
 
 | Hito | Título | Depende de | Esfuerzo | ¿En el MVP? |
 |---|---|---|---|---|
-| 1 | Definir qué se verifica y cómo se decide | — | 16 h | Sí |
+| 1 | Definir qué se verifica y cómo se decide | — | 30 h | Sí |
 | 2 | Montar los cimientos: repositorio, contenedores e integración continua | 1 | 20 h | Sí |
-| 3 | Construir el motor de cifras y datos oficiales | 2 | 35 h | Sí |
+| 3 | Construir el motor de cifras y datos oficiales | 2 | 50 h | Sí |
 | 4 | Indexar el corpus y montar la búsqueda híbrida | 2 | 30 h | Reducido |
 | 5 | Exponer las herramientas en un servidor MCP | 3 y 4 | 20 h | Sí |
 | 6 | Orquestar los agentes con Google ADK | 5 | 35 h | Sí |
@@ -98,9 +98,9 @@ Reglas de la arquitectura:
 | 8 | Diseñar la interfaz de revisión del periodista | Contrato del 7 | 40 h | Sí |
 | 9 | Evaluar la calidad y atacar el sistema | 6 y 7 | 30 h | Sí |
 | 10 | Empaquetar, redactar la memoria y preparar la defensa | Todos | 30 h | Sí |
-| | **Total** | | **284 h** | |
+| | **Total** | | **313 h** | |
 
-Las horas son una estimación orientativa para una persona con experiencia en Python. Conviene recalibrarlas al acabar el hito 3.
+Las horas son una estimación orientativa para una persona con experiencia en Python. Incluyen unas 30 h para reunir y etiquetar los 120 casos del conjunto de oro, repartidas entre los hitos 1 y 3, pero no las del segundo anotador. Conviene recalibrarlas al acabar el hito 3.
 
 **Camino crítico:** 1 → 2 → 3 → 5 → 6 → 7 → 9 → 10. El hito 8 puede empezar en cuanto esté cerrado el contrato de la API, con respuestas simuladas.
 
