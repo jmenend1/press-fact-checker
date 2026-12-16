@@ -52,11 +52,11 @@ Todo se despliega con `docker compose`: `frontend`, `api`, `mcp-server`, `opense
 
 | Herramienta | Función |
 |---|---|
-| `buscar_evidencias(consulta, filtros)` | Búsqueda RAG; devuelve fragmentos con fuente y fecha |
-| `consultar_dato_oficial(indicador, periodo, territorio)` | Obtiene una serie desde una API de datos abiertos (INE, Eurostat) |
-| `comparar_cifras(declarada, oficial, tolerancia, unidad)` | Comparación determinista con normalización de unidades y redondeos |
-| `buscar_verificaciones_previas(afirmacion)` | Detecta si el caso ya se verificó |
-| `registrar_veredicto(ficha)` | Persiste la ficha y la decisión humana |
+| `search_evidence(query, filters)` | Búsqueda RAG; devuelve fragmentos con fuente y fecha |
+| `get_official_data(indicator, period, territory)` | Obtiene una serie desde una API de datos abiertos (INE, Eurostat) |
+| `compare_figures(claimed, official, tolerance, unit)` | Comparación determinista con normalización de unidades y redondeos |
+| `search_previous_fact_checks(claim)` | Detecta si el caso ya se verificó |
+| `record_verdict(report)` | Persiste la ficha y la decisión humana |
 
 **Principio de diseño:** todo lo que pueda hacerse con código determinista (comparar cifras, normalizar fechas) va en el MCP y no en el LLM. Reduce errores y facilita el TDD.
 
@@ -65,9 +65,9 @@ Todo se despliega con `docker compose`: `frontend`, `api`, `mcp-server`, `opense
 Pipeline orquestado con un `SequentialAgent` y estado compartido de sesión:
 
 - **`ExtractorAgent`:** devuelve la lista estructurada de afirmaciones (esquema Pydantic): texto, tipo, entidades y periodo.
-- **`InvestigadorAgent`:** uno por afirmación, en paralelo (`ParallelAgent`); planifica consultas y usa las herramientas MCP.
-- **`JuezAgent`:** propone veredicto, confianza y justificación, citando identificadores de evidencia concretos.
-- **`RedactorAgent`:** compone la ficha final legible.
+- **`ResearcherAgent`:** uno por afirmación, en paralelo (`ParallelAgent`); planifica consultas y usa las herramientas MCP.
+- **`JudgeAgent`:** propone veredicto, confianza y justificación, citando identificadores de evidencia concretos.
+- **`WriterAgent`:** compone la ficha final legible.
 
 **Puntos de diseño con valor académico:**
 - **Abstención:** poder responder «no verificable con las fuentes disponibles».
@@ -89,7 +89,7 @@ Separar lo determinista de lo no determinista:
 
 | Capa | Estrategia de test |
 |---|---|
-| Parsers, normalización, `comparar_cifras` | Tests unitarios clásicos, muy numerosos |
+| Parsers, normalización, `compare_figures` | Tests unitarios clásicos, muy numerosos |
 | Herramientas MCP | Tests de contrato (esquemas) con APIs externas simuladas |
 | Recuperación RAG | Índice de prueba con fixtures; la consulta debe devolver el fragmento esperado |
 | Agentes ADK | Modelo simulado con respuestas fijas para probar flujo, llamadas a herramientas y errores |

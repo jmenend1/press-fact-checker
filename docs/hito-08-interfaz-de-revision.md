@@ -1,0 +1,170 @@
+# Hito 8. Diseñar la interfaz de revisión del periodista
+
+**Depende de:** contrato del hito 7 · **Esfuerzo:** 40 h · **MVP:** sí
+
+## Objetivo
+
+Que un periodista con prisa entienda la evidencia y decida con criterio propio. La interfaz debe ahorrarle tiempo sin empujarle a aceptar lo que diga la máquina.
+
+## Puntos del hito
+
+### 8.1 Pantalla de entrada
+
+Un cuadro de texto grande, un botón «Verificar» y un ejemplo que se carga con un clic. Incluye el aviso de no pegar información confidencial.
+
+### 8.2 Pantalla de revisión
+
+```
+┌──────────────────────────────┬─────────────────────────────────────┐
+│ TEXTO                        │ AFIRMACIÓN 1 DE 3                   │
+│                              │ «El paro juvenil bajó un 10 %       │
+│ El ministro aseguró que      │  en 2024»                           │
+│ ▌el paro juvenil bajó un     │                                     │
+│ ▌10 % en 2024▐ ① ◐           │ DATOS OFICIALES                     │
+│ y que ▌la inflación…▐ ② ✓    │ Lectura            Dato   ¿Cuadra?  │
+│                              │ Nº de parados      -9,7 %    Sí     │
+│                              │ Tasa, variación   -12,6 %    No     │
+│                              │ Tasa, diferencia  -3,6 pts   No     │
+│                              │ INE, EPA 4T 2024 · consultado hoy   │
+│                              │                                     │
+│                              │ CONTEXTO                            │
+│                              │ [1] Qué mide la EPA…                │
+│                              │                                     │
+│                              │ NO SE HA PODIDO COMPROBAR           │
+│                              │ A qué indicador se refería          │
+│                              │                                     │
+│                              │ ─────────────────────────────────   │
+│                              │ PROPUESTA DE LA IA                  │
+│                              │ Cierto si habla de personas.        │
+│                              │ Confianza media: hay dos lecturas   │
+│                              │                                     │
+│                              │ [Aceptar]  [Corregir]  [Descartar]  │
+└──────────────────────────────┴─────────────────────────────────────┘
+```
+
+### 8.3 Orden de la ficha
+
+1. Afirmación literal.
+2. Datos oficiales y cálculo.
+3. Contexto a favor y en contra.
+4. Lo que no se pudo comprobar.
+5. Propuesta de la IA, con confianza y motivo.
+6. Decisión.
+
+**La propuesta va después de las evidencias, a propósito.** Si el veredicto aparece primero, la persona tiende a buscar solo lo que lo confirma.
+
+### 8.4 Decisión sin atajos peligrosos
+
+- Los tres botones tienen el mismo peso visual y ninguno viene preseleccionado.
+- No existe «Aceptar todo».
+- «Corregir» pide el nuevo veredicto y un motivo breve.
+- Tras decidir, la ficha muestra quién decidió y permite rectificar.
+
+### 8.5 Progreso y estados
+
+Cada pantalla tiene diseñados todos sus estados: vacío, cargando, parcial, sin afirmaciones, abstención, error y sin conexión.
+
+### 8.6 Historial y exportación *(extra)*
+
+Lista con búsqueda y filtros. La exportación incluye evidencias, fecha de consulta y quién decidió.
+
+### 8.7 Prueba con personas
+
+Entre 3 y 5 periodistas, 30 minutos cada uno y 3 afirmaciones, **una de ellas con una propuesta equivocada a propósito**. Se mide el tiempo, si encuentran la fuente y, sobre todo, si detectan el error. Es el dato más valioso para la memoria. Al terminar se les explica el ejercicio.
+
+## Arquitectura
+
+```
+frontend/src/
+├── api/            cliente generado desde OpenAPI y conexión SSE
+├── stores/         Pinia: session, factCheck
+├── components/
+│   ├── HighlightedText.vue
+│   ├── ClaimReport.vue
+│   ├── ReadingsTable.vue
+│   ├── EvidenceItem.vue
+│   ├── VerdictBadge.vue
+│   └── DecisionPanel.vue
+└── views/          SubmitView, ReviewView, HistoryView
+```
+
+- Vue 3, TypeScript estricto y Pinia.
+- El estado se reconstruye siempre desde la API: al recargar no se pierde nada.
+- Los componentes reciben datos y emiten eventos. Solo las vistas hablan con los almacenes.
+- **Detalle técnico:** Python cuenta caracteres Unicode y JavaScript unidades UTF-16. Un emoji antes de la afirmación desplaza el resaltado. Hay que convertir las posiciones en un único punto, con su test.
+
+## Validaciones de seguridad
+
+| Riesgo | Validación |
+|---|---|
+| Código malicioso en textos o evidencias (XSS) | `v-html` prohibido con una regla de `eslint`. Todo se pinta como texto |
+| Enlaces peligrosos | Solo `https:`, con `rel="noopener noreferrer"` y el dominio visible |
+| Carga de recursos externos | Política CSP estricta, sin código en línea ni terceros |
+| Suplantación por marcos | `frame-ancestors 'none'` |
+| Sesión robada | Nada sensible en `localStorage`. La sesión va en una cookie `HttpOnly` |
+| Datos tras cerrar sesión | Se vacían los almacenes y la caché |
+| Instrucciones en la exportación | Se escapan Markdown y HTML al generar el fichero |
+
+## Tests unitarios
+
+**Componentes (Vitest):**
+
+- `HighlightedText` marca la frase exacta, también con emojis, tildes y afirmaciones repetidas.
+- `VerdictBadge` muestra siempre texto e icono, no solo color.
+- `ClaimReport` sitúa las evidencias antes que la propuesta.
+- `DecisionPanel` no permite corregir sin motivo ni enviar dos veces.
+- Una evidencia con `<script>` se muestra como texto.
+- El almacén ignora eventos repetidos y ordena los que llegan desordenados.
+
+**Extremo a extremo (Playwright), con la API simulada:**
+
+1. Pegar texto, ver el progreso, abrir una ficha y aceptar.
+2. Corregir un veredicto y ver el cambio tras recargar.
+3. Perder la conexión y recuperarla sin duplicar fichas.
+4. Completar el flujo solo con el teclado.
+
+**Accesibilidad:** `axe` sin errores graves en todas las vistas y estados.
+
+## UX/UI
+
+### Veredictos
+
+| Veredicto | Icono | Color de referencia |
+|---|---|---|
+| Cierto | ✓ | Verde |
+| Mayormente cierto | ◐ | Verde azulado |
+| Engañoso | ! | Ámbar |
+| Falso | ✕ | Rojo |
+| No verificable | ? | Gris |
+
+«No verificable» no se presenta como un fallo, sino como un resultado honesto.
+
+### Accesibilidad (WCAG 2.2, nivel AA)
+
+- Contraste de 4,5:1 en texto y de 3:1 en iconos y bordes.
+- El color nunca es la única señal.
+- Navegación completa con teclado y foco visible.
+- El progreso se anuncia a los lectores de pantalla sin interrumpir.
+- Uso correcto con zoom del 200 % y con animaciones reducidas.
+
+### Lenguaje
+
+- «Propuesta de la IA», nunca «Resultado» ni «Veredicto final».
+- Frases cortas, sin jerga técnica: «fragmento del INE», no «chunk».
+- Cifras en formato español y fechas completas.
+
+### Adaptación
+
+El uso principal es en escritorio. En móvil, el texto y la ficha se muestran en pestañas y se puede decidir, aunque no es la vista prioritaria.
+
+## Criterios de aceptación
+
+- [ ] El flujo completo funciona con la API real.
+- [ ] Se puede usar entero con teclado y sin errores graves de `axe`.
+- [ ] Desde la ficha se llega a la fuente original con un clic.
+- [ ] Todos los estados del punto 8.5 están implementados.
+- [ ] Prueba con usuarios hecha y con los tres cambios principales aplicados.
+
+## Riesgo principal
+
+Dedicar el tiempo a la apariencia y dejar los estados de error para el final. En una demo en directo, lo que se ve cuando algo falla importa más.
