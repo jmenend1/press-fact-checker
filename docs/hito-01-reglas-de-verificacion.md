@@ -20,62 +20,139 @@ Dejar por escrito las reglas editoriales del sistema antes de programar: qué af
 | Causa | «El paro bajó gracias a la reforma» | No. Se verifica solo la parte numérica |
 | Opinión | «Es un dato excelente» | No |
 
+Una frase con varias afirmaciones se separa: «el paro es del 10 %, el más bajo desde 2008» son dos, un valor y un récord. Si se verifica la parte numérica de una frase causal, la ficha avisa de que la causa no se ha comprobado.
+
 ### 1.2 Definir los campos de una afirmación
 
-`literal_text`, `type`, `indicator`, `claimed_value`, `magnitude`, `period`, `baseline_period`, `territory`, `population` y `speaker`.
+`literal_text`, `type`, `indicator`, `claimed_value`, `precision`, `qualifier`, `magnitude`, `period`, `baseline_period`, `territory`, `population`, `comparison_target`, `relation`, `ambiguous_fields`, `text_date` y `speaker`.
 
-La **magnitud** es obligatoria y separa lo que más se confunde:
+Campos que conviene precisar:
+
+- `precision`: unidad de la última cifra que dijo la persona. En «2,6 millones» es 100.000; en «10 %», 1.
+- `qualifier`: matiz de la cifra («casi», «más de», «menos de», «unos»).
+- `comparison_target`: con qué se compara, por ejemplo «la media nacional».
+- `relation`: sentido de la comparación o del récord («menos que», «la más baja»).
+- `ambiguous_fields`: campos que el texto no aclara.
+- `text_date`: fecha del texto. Sirve para resolver expresiones como «el último trimestre».
+
+No todos los tipos necesitan lo mismo:
+
+| Tipo | Campos propios obligatorios |
+|---|---|
+| Valor puntual | `claimed_value`, `precision` |
+| Variación | `claimed_value`, `precision`, `baseline_period` |
+| Comparación | `comparison_target`, `relation`. La cifra es opcional |
+| Récord o posición | `baseline_period` (desde cuándo), `relation`. La cifra es opcional |
+
+La **magnitud** se anota siempre y separa lo que más se confunde:
 
 - valor absoluto (personas, euros);
 - tasa (%);
 - variación relativa (%);
 - diferencia en puntos porcentuales.
 
-Si el texto no aclara un campo, se marca como **ambiguo**. No se rellena por intuición.
+Si el texto no aclara un campo, se marca como **ambiguo**. No se rellena por intuición. Un campo ambiguo no lleva por sí solo a «No verificable»: si el catálogo permite enumerar las lecturas razonables, se comparan todas (punto 1.4).
 
 ### 1.3 Fijar la escala de veredictos
 
 | Veredicto | Regla operativa |
 |---|---|
-| **Cierto** | La cifra coincide con el dato oficial, con el redondeo que usó quien habla, y no falta contexto relevante |
-| **Mayormente cierto** | El sentido y el orden de magnitud son correctos. La cifra se desvía poco y la conclusión no cambia |
-| **Engañoso** | La cifra existe, pero la definición, la base de comparación o el periodo elegidos llevan a una conclusión equivocada |
+| **Cierto** | La afirmación coincide con el dato oficial, con el redondeo que usó quien habla, en la lectura que fija el texto o en todas las razonables. No falta contexto relevante |
+| **Mayormente cierto** | La cifra se desvía poco, solo cuadra en alguna lectura o le falta un matiz, pero la conclusión no cambia |
+| **Engañoso** | La cifra cuadra o se acerca en alguna lectura, pero la definición, la base de comparación o el periodo elegidos llevan a una conclusión equivocada |
 | **Falso** | El dato oficial contradice la afirmación en todas las lecturas razonables |
-| **No verificable** | No hay dato oficial, o la afirmación es demasiado ambigua para elegir una lectura |
+| **No verificable** | No hay dato oficial comparable, o la afirmación es tan ambigua que no se pueden enumerar sus lecturas |
 
 En el código, los valores de `Verdict` van en inglés y la interfaz muestra la etiqueta en español: `TRUE`, `MOSTLY_TRUE`, `MISLEADING`, `FALSE` y `UNVERIFIABLE`, en el mismo orden de la tabla.
 
 ### 1.4 Crear la matriz de veredictos admisibles
 
-El código compara la cifra y limita lo que el agente puede proponer:
+El código compara la cifra y limita lo que el agente puede proponer.
 
-| Resultado de la comparación | Veredictos que el agente puede proponer |
+**Paso 1. Enumerar las lecturas.** Son razonables el indicador identificado y sus lecturas alternativas del catálogo, para el periodo y el territorio de la afirmación. Si el texto nombra la magnitud y el indicador sin ambigüedad («la tasa de paro»), esa es la **lectura fijada**. Si no, ninguna es la principal: ni el código ni el agente eligen una.
+
+**Paso 2. Comparar cada lectura.** Primero se comprueba si la cifra es compatible, es decir, si el dato oficial redondea a lo declarado. Si no lo es, se considera cercana cuando tiene el mismo signo y la diferencia no supera este margen:
+
+> margen = el mayor entre el **mínimo de la magnitud** y la **precisión declarada**, esta última con un tope del 10 % del dato oficial
+
+| Magnitud | Mínimo del margen |
 |---|---|
-| Compatible en la lectura principal | Cierto, Mayormente cierto, Engañoso |
-| Cercana (dentro del margen) | Mayormente cierto, Engañoso |
-| Solo compatible en otra lectura | Mayormente cierto, Engañoso |
-| Incompatible en todas las lecturas | Falso |
-| Sin dato comparable | No verificable |
+| Valor absoluto | 2 % del dato oficial |
+| Tasa | 0,2 puntos |
+| Variación relativa | 0,3 puntos |
+| Diferencia en puntos porcentuales | 0,2 puntos |
 
-«No verificable» siempre está permitido. Propuesta inicial para «cercana»: desviación relativa de hasta el 5 %. Se ajusta con los casos de desarrollo, nunca con los de test.
+Son valores iniciales. Se ajustan con los casos de desarrollo, nunca con los de test. Ejemplos con cifras ilustrativas:
+
+| Declarado | Oficial | Margen | Resultado |
+|---|---|---|---|
+| «bajó un 10 %» | 9,7 % | — | Compatible: redondea a 10 |
+| «bajó un 9 %» | 9,7 % | 0,97 puntos | Cercana |
+| «subió un 2,0 %» | 2,2 % | 0,3 puntos | Cercana |
+| «2,5 millones» | 2,6 millones | 100.000 | Cercana |
+| «49 millones» | 47 millones | 1 millón | Incompatible |
+
+Casos especiales:
+
+- **«Casi» y «menos de»:** compatible si el dato queda por debajo de la cifra. Con «casi», además, dentro del margen.
+- **«Más de»:** compatible si el dato supera la cifra.
+- **«Unos»:** lo cercano cuenta como compatible.
+- **Comparaciones y récords sin cifra:** compatible si el orden o la posición se cumple en los datos oficiales e incompatible si no. Un empate con los decimales publicados es «cercana». Si la serie no cubre todo el periodo, no hay dato comparable.
+
+**Paso 3. Combinar las lecturas.** Se aplica la primera fila que se cumpla:
+
+| `ComparisonResult` | Cuándo se da | Veredictos que el agente puede proponer |
+|---|---|---|
+| `NO_DATA` | Falta el dato de la lectura fijada. Sin lectura fijada: falta alguno y ninguna de las demás cuadra ni se acerca | No verificable |
+| `COMPATIBLE` | Compatible en la lectura fijada o, si no la hay, en todas | Cierto, Mayormente cierto, Engañoso |
+| `CLOSE` | Cercana en la lectura fijada o, si no la hay, todas son compatibles o cercanas | Mayormente cierto, Engañoso |
+| `PARTIAL` | Compatible o cercana solo en alguna lectura | Mayormente cierto, Engañoso |
+| `INCOMPATIBLE` | Incompatible en todas las lecturas con dato | Falso |
+
+«No verificable» siempre está permitido.
+
+**Paso 4. Elegir entre los admisibles.** La **conclusión cambia** si, en alguna lectura razonable o al aplicar una advertencia del catálogo, ocurre algo de esto:
+
+1. Cambia el sentido: lo que se dice que baja, sube o no varía.
+2. Se invierte el orden de la comparación o deja de cumplirse el récord.
+3. El dato oficial, en la misma unidad que la cifra declarada, es más del doble o menos de la mitad.
+
+Con esa respuesta se decide:
+
+| ¿Cambia la conclusión? | Situación | Veredicto |
+|---|---|---|
+| Sí | `COMPATIBLE`, `CLOSE` o `PARTIAL` | Engañoso |
+| No | `CLOSE` o `PARTIAL` | Mayormente cierto |
+| No | `COMPATIBLE`, pero el texto omite una advertencia del catálogo que le afecta | Mayormente cierto |
+| No | `COMPATIBLE`, sin advertencias omitidas | Cierto |
+
+«Contexto relevante» significa exactamente eso: una advertencia del catálogo que afecta a la afirmación y que el texto no menciona.
+
+**Caso guía.** «El paro juvenil bajó un 10 % en 2024» no fija la lectura. Cuadra en número de parados (-9,7 %), pero no en la tasa (-12,6 % o -3,6 puntos): `PARTIAL`. El paro baja en las tres lecturas y la conclusión no cambia: **Mayormente cierto**, con confianza media.
 
 ### 1.5 Definir la confianza con reglas
 
+Se aplica el nivel más bajo cuya condición se cumpla:
+
 | Nivel | Condición |
 |---|---|
-| **Alta** | Indicador, periodo y territorio exactos, y una sola lectura razonable |
-| **Media** | Hubo que elegir entre lecturas o transformar el dato |
-| **Baja** | Solo hay evidencia textual, sin serie oficial |
+| **Alta** | Indicador, periodo y territorio exactos, y una sola lectura razonable o fijada por el texto |
+| **Media** | Hay varias lecturas sin una fijada, o hubo que agregar datos oficiales, por ejemplo para obtener una media anual |
+| **Baja** | Falta el dato de alguna lectura razonable, o el dato oficial no coincide del todo en definición o población |
+
+«No verificable» no lleva confianza: muestra el motivo. Si solo hay evidencia textual, sin serie oficial, el veredicto es «No verificable» y los textos se enseñan como contexto.
 
 No se muestra un porcentaje, porque nada garantiza que un «87 %» dicho por un LLM signifique algo.
 
 ### 1.6 Empezar el conjunto de oro
 
 - 120 afirmaciones: **40 de desarrollo** y **80 de test**.
+- En este hito se recogen los 40 de desarrollo y 20 de test. Los 60 restantes se completan antes de empezar el hito 9.
 - Al menos 12 casos por veredicto en el test.
 - Guardar por caso: texto, campos, veredicto, serie oficial, enlace, fecha de consulta y razonamiento.
-- Una segunda persona etiqueta al menos 30 casos sin ver el primer veredicto. Se mide el acuerdo con la kappa de Cohen. Si queda por debajo de 0,6, se reescriben las reglas.
-- El conjunto de test se cierra y no se consulta hasta el hito 9.
+- Las personas etiquetan con las definiciones del punto 1.3 y las preguntas del paso 4, **sin ver el resultado del comparador ni de la matriz**. Si no, la evaluación premiaría a la configuración que usa la matriz.
+- Una segunda persona etiqueta al menos 30 casos **de desarrollo** sin ver el primer veredicto. Se mide el acuerdo con la kappa de Cohen y se informa de su intervalo de confianza, que con 30 casos es amplio. Si queda por debajo de 0,6, se reescriben las reglas y se repite el etiquetado.
+- Los casos de test no se usan para ajustar reglas, márgenes ni prompts. El conjunto se cierra al completarse y no se ejecuta hasta el hito 9.
 
 ## Arquitectura
 
@@ -85,10 +162,12 @@ En este hito se define el **núcleo del dominio**, sin ninguna dependencia técn
 domain/
 ├── claim.py          Claim, Magnitude, Period
 ├── evidence.py       Evidence (dato oficial o fragmento)
-├── comparison.py     ComparisonResult
+├── comparison.py     Reading, ComparisonResult
 ├── verdict.py        Verdict, Confidence, matriz de admisibles
 └── report.py         Report, VerdictProposal, HumanDecision
 ```
+
+Basta con un proyecto Python mínimo con `pytest`. El hito 2 lo integra en `backend/src/fact_checker/domain/`. La obtención de datos y el comparador completo llegan en el hito 3; aquí se fijan los tipos, la combinación de lecturas y la matriz.
 
 Decisión clave: `VerdictProposal` (la hace el sistema) y `HumanDecision` (la toma el periodista) son **tipos distintos**. Nunca comparten campo ni tabla.
 
@@ -105,11 +184,14 @@ Decisión clave: `VerdictProposal` (la hace el sistema) y `HumanDecision` (la to
 
 Son los primeros del proyecto y se escriben antes que el código:
 
-- Una afirmación sin magnitud se marca como ambigua.
+- Una afirmación sin magnitud se marca como ambigua, y eso no la convierte en «No verificable».
+- Una comparación sin cifra es válida; sin `comparison_target`, no.
 - Un periodo con fin anterior al inicio se rechaza.
 - La matriz no admite «Cierto» si la comparación es incompatible.
-- «No verificable» se admite con cualquier resultado.
-- Una ficha sin evidencias no puede tener confianza alta.
+- «No verificable» se admite con cualquier resultado y no lleva confianza.
+- Sin lectura fijada, si unas lecturas cuadran y otras no, el resultado es `PARTIAL` y no admite «Cierto».
+- Si falta el dato de la lectura fijada, el resultado es `NO_DATA`.
+- Una ficha sin evidencias solo puede ser «No verificable».
 - Una `VerdictProposal` no se puede usar donde se espera una `HumanDecision`.
 
 ```python
@@ -132,7 +214,7 @@ def test_incompatible_does_not_admit_true():
 ## Criterios de aceptación
 
 - [ ] Guía de verificación con reglas y dos ejemplos por veredicto.
-- [ ] Matriz de veredictos implementada y con tests en verde.
+- [ ] Combinación de lecturas y matriz de veredictos implementadas y con tests en verde.
 - [ ] 40 casos de desarrollo completos y al menos 20 de test recogidos.
 - [ ] Acuerdo entre anotadores medido y documentado.
 - [ ] Primera versión del modelo de amenazas.

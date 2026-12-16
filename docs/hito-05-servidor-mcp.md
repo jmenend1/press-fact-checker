@@ -14,7 +14,7 @@ Ofrecer a los agentes un conjunto pequeño de herramientas bien descritas, que s
 |---|---|
 | `search_indicator(text)` | Candidatos del catálogo, con su definición y advertencias |
 | `get_official_data(indicator_id, period, territory)` | Valores, unidad, URL y fecha de consulta |
-| `compare_figures(claimed, indicator_id, period, baseline_period)` | Tabla de lecturas y resultado de la comparación |
+| `compare_figures(claim, indicator_id)` | Tabla de lecturas, `ComparisonResult` y señal `conclusion_changes` |
 | `search_evidence(query, period, source_type)` | Hasta 5 fragmentos con identificador |
 | `search_previous_fact_checks(claim)` | Casos parecidos ya publicados *(extra)* |
 
@@ -23,6 +23,46 @@ Cambios respecto al README:
 - **Sale `record_verdict`.** Guardar la decisión es cosa del periodista, a través de la API.
 - **Entra `search_indicator`.** Separa «entender a qué se refiere» de «pedir el dato».
 - **`compare_figures` ya no recibe la cifra oficial.** La obtiene el servidor. Si la pasara el agente, podría copiarla mal.
+- **`compare_figures` recibe la afirmación estructurada**, no valores sueltos. Las reglas del hito 1 necesitan más que la cifra y el periodo.
+
+Campos de `claim`, con los nombres del hito 1:
+
+| Campo | Contenido | Obligatorio |
+|---|---|---|
+| `type` | `point_value`, `change`, `comparison` o `record` | Sí |
+| `claimed_value` | Decimal en texto, sin abreviar y con signo: `"2600000"`, `"-10"` | En valor puntual y variación |
+| `precision` | Decimal en texto: `"100000"`, `"1"` | Si hay `claimed_value` |
+| `qualifier` | `almost`, `more_than`, `less_than` o `about` | No |
+| `magnitude` | `absolute_value`, `rate`, `relative_change` o `point_difference` | Sí, salvo que sea ambigua |
+| `period` | Periodo de la afirmación | Sí |
+| `baseline_period` | Periodo de partida | En variación y récord |
+| `territory` | Código del territorio | Sí |
+| `comparison_target` | Código del territorio con el que se compara | En comparación |
+| `relation` | `less_than`, `greater_than`, `lowest` o `highest` | En comparación y récord |
+| `ambiguous_fields` | Campos que el texto no aclara. Puede ir vacío | Sí |
+
+- **Lectura fijada:** lo está si ni el indicador ni `magnitude` aparecen en `ambiguous_fields`. Si no, se comparan `indicator_id` y todas sus lecturas alternativas.
+- **Qué no se puede pasar:** ni la cifra oficial, ni el margen, ni la lista de lecturas. Los pone el servidor, para que el agente no pueda ampliar el margen ni omitir una lectura.
+- **Copia fiel:** el servidor no guarda estado y no puede saber si el agente ha cambiado la afirmación. El workflow del hito 6 sustituye `claim` por la que se extrajo antes de cada llamada.
+
+Ejemplo con el caso guía:
+
+```json
+{
+  "indicator_id": "unemployed_under_25",
+  "claim": {
+    "type": "change",
+    "claimed_value": "-10",
+    "precision": "1",
+    "period": "2024-Q4",
+    "baseline_period": "2023-Q4",
+    "territory": "ES",
+    "ambiguous_fields": ["indicator", "magnitude"]
+  }
+}
+```
+
+Devuelve `status: ok`, las tres lecturas, `PARTIAL` y `conclusion_changes: false`.
 
 ### 5.2 Escribir las descripciones pensando en el modelo
 
@@ -31,6 +71,8 @@ Cada descripción explica cuándo usar la herramienta, cuándo no y un ejemplo. 
 ### 5.3 Normalizar las respuestas
 
 Todas tienen la misma forma: `status` (`ok`, `no_data`, `ambiguous` o `error`), `data`, `evidence` y `message`. «Sin datos» es una respuesta correcta, no un error.
+
+En `compare_figures`, que haya varias lecturas no es `ambiguous`: se comparan todas y el estado es `ok`. Solo devuelve `no_data` si el resultado es `NO_DATA`, y la tabla indica qué lectura no tiene dato.
 
 ### 5.4 Asignar identificadores de evidencia
 
@@ -93,7 +135,10 @@ Si algún día el servidor se abre a Internet, el token fijo no basta: habría q
 **De comportamiento:**
 
 - Un indicador inexistente devuelve `no_data`, no una excepción.
-- «Paro juvenil» devuelve `ambiguous`, con dos candidatos.
+- `search_indicator("paro juvenil")` devuelve `ambiguous`, con dos candidatos.
+- `compare_figures` con el caso guía devuelve tres lecturas y `PARTIAL`.
+- Si faltan datos obligatorios para el tipo, como `precision` en una variación, devuelve `error` y dice cuál.
+- Una comparación con `relation` y sin cifra es válida.
 - Un periodo no publicado devuelve `no_data` y explica el motivo.
 - Una caída del INE devuelve `error` sin mostrar detalles internos.
 
@@ -101,6 +146,7 @@ Si algún día el servidor se abre a Internet, el token fijo no basta: habría q
 
 - Sin token, o con un token incorrecto, la petición se rechaza.
 - Un `indicator_id` como `../../etc/passwd` o una URL se rechaza.
+- `compare_figures` rechaza campos extra, como una cifra oficial o un margen.
 - Superar el límite de llamadas corta la verificación.
 
 ```python

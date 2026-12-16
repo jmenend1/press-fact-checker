@@ -35,20 +35,26 @@ Un cuadro de texto grande, un botón «Verificar» y un ejemplo que se carga con
 │                              │                                     │
 │                              │ ─────────────────────────────────   │
 │                              │ PROPUESTA DE LA IA                  │
-│                              │ Cierto si habla de personas.        │
-│                              │ Confianza media: hay dos lecturas   │
+│                              │ ◐ Mayormente cierto                 │
+│                              │ Baja en las tres lecturas, pero el  │
+│                              │ 10 % solo cuadra en nº de parados.  │
+│                              │ Confianza media: hay tres lecturas  │
 │                              │                                     │
 │                              │ [Aceptar]  [Corregir]  [Descartar]  │
 └──────────────────────────────┴─────────────────────────────────────┘
 ```
+
+La columna «¿Cuadra?» admite «Sí», «Casi», «No» y «Sin dato». Si el texto fija una lectura, esa fila se señala. Si no, todas tienen el mismo peso visual. En comparaciones y récords sin cifra, la tabla muestra los valores que se comparan.
+
+La propuesta es siempre uno de los cinco veredictos, sin condiciones del tipo «Cierto si…». Los matices van en el motivo.
 
 ### 8.3 Orden de la ficha
 
 1. Afirmación literal.
 2. Datos oficiales y cálculo.
 3. Contexto a favor y en contra.
-4. Lo que no se pudo comprobar.
-5. Propuesta de la IA, con confianza y motivo.
+4. Lo que no se pudo comprobar. Si la frase atribuía una causa, se avisa aquí de que no se ha verificado.
+5. Propuesta de la IA, con confianza y motivo. «No verificable» muestra solo el motivo.
 6. Decisión.
 
 **La propuesta va después de las evidencias, a propósito.** Si el veredicto aparece primero, la persona tiende a buscar solo lo que lo confirma.
@@ -112,6 +118,8 @@ frontend/src/
 - `HighlightedText` marca la frase exacta, también con emojis, tildes y afirmaciones repetidas.
 - `VerdictBadge` muestra siempre texto e icono, no solo color.
 - `ClaimReport` sitúa las evidencias antes que la propuesta.
+- `ClaimReport` no muestra confianza si la propuesta es «No verificable».
+- `ReadingsTable` señala la lectura fijada y, si no la hay, no destaca ninguna.
 - `DecisionPanel` no permite corregir sin motivo ni enviar dos veces.
 - Una evidencia con `<script>` se muestra como texto.
 - El almacén ignora eventos repetidos y ordena los que llegan desordenados.
