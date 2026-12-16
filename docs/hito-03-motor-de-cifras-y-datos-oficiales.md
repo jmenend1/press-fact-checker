@@ -19,7 +19,7 @@ Dada una afirmación ya estructurada, obtener el dato oficial y decir si la cifr
 | «casi 500.000», «más de 2 millones» | Valor con matiz: aproximado, mínimo |
 | «uno de cada cuatro» | 25 % |
 
-Se guarda la **precisión con la que habló la persona**. «10 %» admite 9,7; «10,0 %» no.
+Se guardan por separado la cifra, la **precisión con la que habló la persona** y el matiz (`claimed_value`, `precision` y `qualifier`, del hito 1). «10 %» admite 9,7; «10,0 %» no.
 
 ### 3.2 Interpretar periodos
 
@@ -60,7 +60,17 @@ Las series se revisan y Eurostat no conserva versiones anteriores. Cada consulta
 
 ### 3.6 Comparar todas las lecturas
 
-El comparador evalúa la lectura principal y las alternativas, y devuelve una tabla con todas. Código probado:
+El comparador aplica los pasos 1 a 3 del punto 1.4 del hito 1:
+
+1. Enumera las lecturas razonables con `alternative_readings` y señala cuál fija el texto, si fija alguna. Nunca elige una por su cuenta.
+2. Clasifica cada lectura como compatible, cercana, incompatible o sin dato.
+3. Las combina en un único `ComparisonResult`.
+
+Devuelve la tabla con todas las lecturas, ese resultado y una señal, `conclusion_changes`, que responde a las tres preguntas del paso 4 sobre los datos comparados. Valorar las advertencias del catálogo queda para el juez (hito 6).
+
+Las comparaciones y los récords sin cifra siguen otro camino: se comprueba si el orden o la posición se cumple en la serie. Si la serie no cubre todo el periodo, no hay dato.
+
+Código probado:
 
 ```python
 def change(initial: Decimal, final: Decimal, magnitude: Magnitude) -> Decimal:
@@ -70,13 +80,30 @@ def change(initial: Decimal, final: Decimal, magnitude: Magnitude) -> Decimal:
         raise ValueError("variación relativa indefinida con base cero")
     return (final - initial) / initial * 100
 
-def is_compatible(claimed: Decimal, official: Decimal) -> bool:
+def is_compatible(claimed: Decimal, official: Decimal, precision: Decimal) -> bool:
     """¿Redondea la cifra oficial a la declarada con la precisión que usó el hablante?"""
-    step = Decimal(1).scaleb(claimed.as_tuple().exponent)
-    return abs(claimed - official) <= step / 2
+    return abs(claimed - official) <= precision / 2
+
+# Mínimos del margen en puntos (hito 1). Se ajustan solo con los casos de desarrollo
+MIN_MARGIN = {
+    Magnitude.RATE: Decimal("0.2"),
+    Magnitude.RELATIVE_CHANGE: Decimal("0.3"),
+    Magnitude.POINT_DIFFERENCE: Decimal("0.2"),
+}
+
+def is_close(
+    claimed: Decimal, official: Decimal, precision: Decimal, magnitude: Magnitude
+) -> bool:
+    """¿Se desvía poco? Solo se consulta si la cifra no es compatible."""
+    if claimed * official <= 0:
+        return False
+    size = abs(official)
+    minimum = MIN_MARGIN.get(magnitude, size * Decimal("0.02"))
+    margin = max(minimum, min(precision, size * Decimal("0.10")))
+    return abs(claimed - official) <= margin
 ```
 
-Se usa `Decimal` y no `float`, para que los redondeos sean exactos y explicables.
+La precisión se pasa aparte porque no se puede deducir del número: 2 600 000 no dice si la persona habló de «2,6 millones» o de «2.600.000». Se usa `Decimal` y no `float`, para que los redondeos sean exactos y explicables.
 
 ## Arquitectura
 
@@ -121,11 +148,21 @@ def test_same_data_three_readings():
     assert round(rate, 1) == D("-12.6")
     assert points == D("-3.6")
 
-@pytest.mark.parametrize("claimed,expected", [
-    ("-10", True), ("-9.7", True), ("-9", False), ("-10.0", False),
+@pytest.mark.parametrize("claimed,precision,expected", [
+    ("-10", "1", True), ("-9.7", "0.1", True), ("-9", "1", False), ("-10.0", "0.1", False),
 ])
-def test_rounding_follows_claimed_precision(claimed, expected):
-    assert is_compatible(D(claimed), D("-9.69")) is expected
+def test_rounding_follows_claimed_precision(claimed, precision, expected):
+    assert is_compatible(D(claimed), D("-9.69"), D(precision)) is expected
+
+@pytest.mark.parametrize("claimed,official,precision,magnitude,expected", [
+    ("-9", "-9.7", "1", Magnitude.RELATIVE_CHANGE, True),
+    ("2.0", "2.2", "0.1", Magnitude.RELATIVE_CHANGE, True),
+    ("2500000", "2600000", "100000", Magnitude.ABSOLUTE_VALUE, True),
+    ("49000000", "47000000", "1000000", Magnitude.ABSOLUTE_VALUE, False),
+    ("0.1", "-0.1", "0.1", Magnitude.RELATIVE_CHANGE, False),
+])
+def test_close_margin_depends_on_magnitude(claimed, official, precision, magnitude, expected):
+    assert is_close(D(claimed), D(official), D(precision), magnitude) is expected
 ```
 
 También hay que cubrir:
@@ -133,6 +170,9 @@ También hay que cubrir:
 - separadores de miles y decimales, en formato español e inglés;
 - números escritos con letras y matices como «casi» o «más de»;
 - base cero, cifras negativas y cambios de signo;
+- cada fila de `ComparisonResult` del hito 1, con y sin lectura fijada, y con alguna lectura sin dato;
+- `conclusion_changes` cuando cambia el sentido, se invierte el orden o el dato es más del doble o menos de la mitad;
+- comparaciones y récords sin cifra: se cumple, no se cumple, empate y serie incompleta;
 - «bajó un 10 %» frente a «subió un -10 %»;
 - comparación de trimestre con trimestre y de media anual con media anual;
 - periodo que todavía no se ha publicado;
@@ -145,7 +185,7 @@ Una vez por semana, un trabajo aparte llama a las API reales para detectar cambi
 
 La salida del comparador es lo que leerá el periodista, así que se diseña aquí:
 
-- Tabla de lecturas: qué se compara, dato oficial, cifra declarada y si cuadra.
+- Tabla de lecturas: qué se compara, dato oficial, cifra declarada y si cuadra («Sí», «Casi», «No» o «Sin dato»). Si el texto fija una lectura, se señala.
 - Fórmula visible: «(434,4 − 481,0) / 481,0 = −9,7 %».
 - Nombre oficial del indicador, enlace a la fuente, periodo y fecha de consulta.
 - Advertencias del catálogo en una frase, junto al dato.
@@ -153,7 +193,7 @@ La salida del comparador es lo que leerá el periodista, así que se diseña aqu
 
 ## Criterios de aceptación
 
-- [ ] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las tres lecturas con datos del INE.
+- [ ] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las tres lecturas con datos del INE y el resultado `PARTIAL`.
 - [ ] Al menos 15 indicadores, cada uno con su código comprobado a mano en INEbase.
 - [ ] Cobertura del 95 % o más en el dominio.
 - [ ] Todos los tests unitarios pasan sin conexión a Internet.
