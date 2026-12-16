@@ -1,6 +1,6 @@
 # Hito 1. Definir qué se verifica y cómo se decide
 
-**Depende de:** nada · **Esfuerzo:** 16 h · **MVP:** sí
+**Depende de:** nada · **Esfuerzo:** 30 h · **MVP:** sí
 
 ## Objetivo
 
@@ -147,12 +147,26 @@ No se muestra un porcentaje, porque nada garantiza que un «87 %» dicho por un 
 ### 1.6 Empezar el conjunto de oro
 
 - 120 afirmaciones: **40 de desarrollo** y **80 de test**.
-- En este hito se recogen los 40 de desarrollo y 20 de test. Los 60 restantes se completan antes de empezar el hito 9.
+- En este hito se recogen los 40 de desarrollo y 20 de test. Los 60 restantes se recogen en el hito 3 (punto 3.7).
 - Al menos 12 casos por veredicto en el test.
 - Guardar por caso: texto, campos, veredicto, serie oficial, enlace, fecha de consulta y razonamiento.
 - Las personas etiquetan con las definiciones del punto 1.3 y las preguntas del paso 4, **sin ver el resultado del comparador ni de la matriz**. Si no, la evaluación premiaría a la configuración que usa la matriz.
 - Una segunda persona etiqueta al menos 30 casos **de desarrollo** sin ver el primer veredicto. Se mide el acuerdo con la kappa de Cohen y se informa de su intervalo de confianza, que con 30 casos es amplio. Si queda por debajo de 0,6, se reescriben las reglas y se repite el etiquetado.
 - Los casos de test no se usan para ajustar reglas, márgenes ni prompts. El conjunto se cierra al completarse y no se ejecuta hasta el hito 9.
+
+### 1.7 Repartir el esfuerzo
+
+| Tarea | Horas |
+|---|---|
+| Reglas y guía de verificación con ejemplos | 4 |
+| 60 casos del conjunto de oro, a unos 15 minutos por caso | 15 |
+| Acuerdo entre anotadores: medirlo y resolver discrepancias | 2 |
+| Dominio, matriz y tests | 4 |
+| Modelo de amenazas | 2 |
+| Entrevistas, recorrido y boceto | 3 |
+| **Total** | **30** |
+
+No incluye el tiempo de la segunda persona, unas 5 horas para 30 casos a 10 minutos cada uno. Los 15 minutos por caso son una suposición: mídelos en los 10 primeros y corrige la estimación, también la del hito 3.
 
 ## Arquitectura
 

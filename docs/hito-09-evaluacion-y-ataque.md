@@ -8,9 +8,9 @@ Responder con datos a dos preguntas del tribunal: «¿cuánto acierta?» y «¿q
 
 ## Puntos del hito
 
-### 9.1 Cerrar el conjunto de test
+### 9.1 Abrir el conjunto de test
 
-80 afirmaciones que no se han usado para ajustar nada. Se ejecutan **una sola vez** por configuración final. Si se mira el resultado y se retoca el prompt, deja de ser un test.
+Se comprueba que la huella coincide con la guardada al cerrarlo en el hito 3. Son 80 afirmaciones que no se han usado para ajustar nada. Se ejecutan **una sola vez** por configuración final. Si se mira el resultado y se retoca el prompt, deja de ser un test.
 
 ### 9.2 Medir cada etapa por separado
 

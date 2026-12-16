@@ -1,6 +1,6 @@
 # Hito 3. Construir el motor de cifras y datos oficiales
 
-**Depende de:** hito 2 · **Esfuerzo:** 35 h · **MVP:** sí
+**Depende de:** hito 2 · **Esfuerzo:** 50 h (35 h de motor y 15 h de casos de test) · **MVP:** sí
 
 ## Objetivo
 
@@ -105,6 +105,17 @@ def is_close(
 
 La precisión se pasa aparte porque no se puede deducir del número: 2 600 000 no dice si la persona habló de «2,6 millones» o de «2.600.000». Se usa `Decimal` y no `float`, para que los redondeos sean exactos y explicables.
 
+### 3.7 Completar el conjunto de test
+
+Se recogen los 60 casos de test que faltan, hasta los 80, con las reglas del punto 1.6 del hito 1. Son unas 15 horas, a 15 minutos por caso.
+
+Se hace aquí porque el catálogo ya tiene las series comprobadas y todavía no hay agentes cuyos resultados influyan en qué casos se eligen.
+
+- Se empieza cuando el catálogo esté completo, y se etiqueta sin ejecutar el comparador sobre esos casos.
+- Se eligen los casos que faltan para llegar a 12 por veredicto.
+- Se incluyen afirmaciones sin serie en el catálogo, para medir «No verificable».
+- Al terminar, el conjunto se cierra: se guarda su huella y no se ejecuta hasta el hito 9.
+
 ## Arquitectura
 
 ```
@@ -198,6 +209,7 @@ La salida del comparador es lo que leerá el periodista, así que se diseña aqu
 - [ ] Cobertura del 95 % o más en el dominio.
 - [ ] Todos los tests unitarios pasan sin conexión a Internet.
 - [ ] Cada dato guardado incluye URL, fecha de consulta y huella.
+- [ ] Conjunto de test completo y cerrado: 80 casos, al menos 12 por veredicto y huella guardada.
 
 ## Riesgo principal
 
