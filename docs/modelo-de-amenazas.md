@@ -85,7 +85,7 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 | T5 | La justificación incluye una cifra que no está en ninguna fuente | E6 | Cada número de la justificación debe aparecer en una evidencia citada o en la comparación | 6 | Previsto |
 | T6 | Un veredicto sin evidencias se presenta como comprobado | E6 | Una ficha sin evidencias solo puede ser «No verificable» | 1 | Hecho |
 | T7 | El modelo inventa la confianza | E6 | La confianza la calcula el código con reglas, y el juez no la propone | 1, 6 | Hecho (reglas) / previsto (integración) |
-| T8 | La extracción cambia el sentido de la frase al estructurarla, por ejemplo con el signo o la magnitud | E6 | La frase literal se busca en el original. **Nada comprueba que la cifra estructurada coincida con la del texto** | 6 | Sin cubrir |
+| T8 | La extracción cambia el sentido de la frase al estructurarla, por ejemplo con el signo o la magnitud | E6 | La frase literal se busca en el original, y el analizador de cifras vuelve a leerla y la compara con lo extraído. Si no coincide, la ficha sale como «No verificable» | 3, 6 | Previsto |
 | T9 | Un documento falso que imita al INE entra como dato oficial | E3, E4 | Lista cerrada de dominios y fuentes aprobadas con huella | 3, 4 | Previsto |
 | T10 | Una afirmación verdadera pero tramposa (base de comparación elegida a propósito) sale «Cierto» | E1 | Lecturas alternativas y advertencias del catálogo, y la pregunta de si cambia la conclusión | 1, 3 | Hecho (reglas) / previsto (catálogo) |
 
@@ -152,7 +152,6 @@ Quedan fuera del TFM a propósito:
 
 | ID | Hueco | Propuesta |
 |---|---|---|
-| T8 | Nada comprueba que la cifra estructurada coincida con la del texto | En el hito 3, interpretar la frase literal con el analizador de cifras y comparar con `claimed_value`. Si no coinciden, la ficha se marca para revisión |
 | T15 | No está decidido si hay que avisar al lector de que se usó IA | Analizarlo en el hito 8. El artículo 50 parece eximir el texto que pasa revisión humana con responsabilidad editorial, que es el caso de este sistema, pero conviene confirmarlo con el texto oficial y justificarlo en la memoria |
 | T21 | Condiciones de uso de datos del proveedor del modelo | Revisarlas al elegir proveedor (ADR-004, hito 2) |
 
