@@ -18,7 +18,7 @@ Conectar la interfaz con el motor de verificación y dejar constancia de todo: q
 | `POST /api/fact-checks/{id}/cancel` | Detiene el trabajo |
 | `POST /api/reports/{id}/decisions` | Guarda la decisión del periodista |
 | `GET /api/fact-checks` | Historial *(extra)* |
-| `GET /api/reports/{id}/export` | Markdown o ClaimReview *(extra)* |
+| `GET /api/reports/{id}/export` | Markdown o ClaimReview, solo con decisión humana *(extra)* |
 
 El contrato OpenAPI se cierra al empezar el hito. Con él se genera el cliente TypeScript y arranca el hito 8 con respuestas simuladas.
 
@@ -91,6 +91,7 @@ La entrada por URL es el punto más delicado. Si vas justo de tiempo, quítala: 
 - Aceptar guarda la decisión sin alterar la propuesta.
 - Corregir sin motivo se rechaza.
 - Rectificar conserva la decisión anterior.
+- Exportar una ficha sin decisión, o descartada, devuelve un error y no genera nada (hito 8, punto 8.9).
 - Si otra persona decidió antes, se avisa del conflicto y no se sobrescribe.
 - Al arrancar, las verificaciones a medias pasan a «interrumpida».
 

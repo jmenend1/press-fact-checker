@@ -97,7 +97,7 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 | T12 | Alguien decide en nombre de otro | E5 | Sesión autenticada, y la decisión guarda quién, cuándo y sobre qué versión | 7 | Previsto |
 | T13 | Se borra o modifica la auditoría | E5 | El usuario de la aplicación solo puede insertar en esa tabla | 7 | Previsto |
 | T14 | El periodista acepta sin mirar (exceso de confianza) | — | Evidencias antes que la propuesta, ningún botón preseleccionado y sin «Aceptar todo». Se mide en el hito 9 | 8, 9 | Previsto |
-| T15 | Una propuesta se publica como si fuera el veredicto final | — | La etiqueta es «Propuesta de la IA», nunca «Veredicto». Falta analizar si hay que avisar al lector de que se usó IA (artículo 50 del Reglamento de IA) | 8 | Sin cubrir (aviso al lector) |
+| T15 | Una propuesta se publica como si fuera el veredicto final | — | La etiqueta es «Propuesta de la IA», nunca «Veredicto». Solo se exporta lo que tiene una decisión humana con nombre y medio responsable, de modo que se cumple la excepción del artículo 50.4 del Reglamento de IA. Aviso al lector voluntario | 7, 8 | Previsto. Riesgo residual: copiar a mano sin decidir |
 
 ### Evidencias y evaluación (A3, A4)
 
@@ -152,7 +152,6 @@ Quedan fuera del TFM a propósito:
 
 | ID | Hueco | Propuesta |
 |---|---|---|
-| T15 | No está decidido si hay que avisar al lector de que se usó IA | Analizarlo en el hito 8. El artículo 50 parece eximir el texto que pasa revisión humana con responsabilidad editorial, que es el caso de este sistema, pero conviene confirmarlo con el texto oficial y justificarlo en la memoria |
 | T21 | Condiciones de uso de datos del proveedor del modelo | Revisarlas al elegir proveedor (ADR-004, hito 2) |
 
 ## 8. Cómo se comprueba

@@ -75,11 +75,29 @@ Cada pantalla tiene diseñados todos sus estados: vacío, cargando, parcial, sin
 
 ### 8.6 Historial y exportación *(extra)*
 
-Lista con búsqueda y filtros. La exportación incluye evidencias, fecha de consulta y quién decidió.
+Lista con búsqueda y filtros. La exportación incluye evidencias, fecha de consulta y quién decidió, con las reglas del punto 8.9.
 
 ### 8.7 Prueba con personas
 
 Entre 3 y 5 periodistas, 30 minutos cada uno y 3 afirmaciones, **una de ellas con una propuesta equivocada a propósito**. Se mide el tiempo, si encuentran la fuente y, sobre todo, si detectan el error. Es el dato más valioso para la memoria. Al terminar se les explica el ejercicio.
+
+### 8.8 Avisar de que no se han abierto fuentes
+
+Si el periodista acepta sin haber abierto ninguna fuente de la ficha, se le avisa antes de guardar: «No has abierto ninguna fuente de esta ficha». Puede continuar, pero queda registrado. El hito 9 mide con qué frecuencia ocurre.
+
+### 8.9 Transparencia sobre el uso de IA
+
+**Qué dice la norma.** El artículo 50.4 del Reglamento de IA, aplicable desde el 2 de agosto de 2026, obliga a quien usa un sistema de IA que genera texto publicado para informar sobre asuntos de interés público a avisar de que el texto es artificial. Hay una excepción: no hace falta avisar si el texto ha pasado una revisión humana o un control editorial y una persona física o jurídica tiene la responsabilidad editorial de la publicación (considerando 134). Cuando hay que avisar, el aviso debe ser claro, distinguible y accesible, como tarde en el primer contacto con el contenido (artículo 50.5).
+
+**Decisión.** El sistema se diseña para que siempre se cumpla la excepción. No se exige un aviso al lector, pero:
+
+1. **Nada sale sin decisión humana.** Solo se exportan las afirmaciones aceptadas o corregidas. Las descartadas y las que no tienen decisión no salen.
+2. **La responsabilidad editorial se puede identificar.** Cada ficha exportada lleva quién decidió, cuándo y el medio responsable, que se configura en la aplicación.
+3. **La revisión es real.** Las decisiones no tienen atajos (punto 8.4) y aceptar sin abrir fuentes genera un aviso (punto 8.8). Una aprobación automática no cumpliría la excepción.
+4. **Aviso voluntario.** La exportación puede incluir la línea «Verificación asistida por IA y revisada por la redacción». El medio la activa o la desactiva; viene activada por defecto, porque cuesta poco y da confianza al lector.
+5. **Dentro de la aplicación**, todo texto generado se presenta como «Propuesta de la IA», con texto e icono.
+
+**Límites.** Es un análisis para el TFM, no un asesoramiento jurídico. Antes de usarlo en un medio real conviene contrastarlo con las directrices de la Comisión sobre el artículo 50 y con el servicio jurídico del medio. El sistema tampoco puede impedir que alguien copie una propuesta a mano y la publique sin decidir. Eso queda en manos del medio y de sus normas internas.
 
 ## Arquitectura
 
@@ -124,6 +142,9 @@ frontend/src/
 - `ClaimReport` no muestra confianza si la propuesta es «No verificable».
 - `ReadingsTable` señala la lectura fijada y, si no la hay, no destaca ninguna.
 - `DecisionPanel` no permite corregir sin motivo ni enviar dos veces.
+- `DecisionPanel` avisa al aceptar sin haber abierto ninguna fuente, y permite continuar.
+- La exportación de una afirmación corregida muestra el veredicto del periodista, no el de la propuesta.
+- La exportación incluye quién decidió, cuándo y el medio, y la línea de aviso solo si está activada.
 - Una evidencia con `<script>` se muestra como texto.
 - El almacén ignora eventos repetidos y ordena los que llegan desordenados.
 
@@ -174,6 +195,7 @@ El uso principal es en escritorio. En móvil, el texto y la ficha se muestran en
 - [ ] Se puede usar entero con teclado y sin errores graves de `axe`.
 - [ ] Desde la ficha se llega a la fuente original con un clic.
 - [ ] Todos los estados del punto 8.5 están implementados.
+- [ ] Ninguna afirmación sale de la aplicación sin una decisión humana que nombre a quien decidió.
 - [ ] Prueba con usuarios hecha y con los tres cambios principales aplicados.
 
 ## Riesgo principal
