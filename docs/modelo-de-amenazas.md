@@ -113,7 +113,7 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 
 | ID | Amenaza | Vía | Control | Hito | Estado |
 |---|---|---|---|---|---|
-| T21 | Texto sin publicar llega al proveedor del modelo | E1 | Solo texto público en el TFM, aviso visible y proveedor configurable | 1, 6, 8 | Previsto. **Pendiente:** revisar las condiciones del proveedor |
+| T21 | Texto sin publicar llega al proveedor del modelo | E1 | Solo texto público en el TFM, aviso visible y proveedor configurable. Condiciones del proveedor revisadas en el ADR-004 antes del primer envío, con plan de pago y sin funciones que guarden datos aparte | 1, 2, 6, 8 | Previsto |
 | T22 | Los registros guardan textos completos | E5 | Los registros no guardan el texto ni las claves | 6, 7 | Previsto |
 | T23 | El conjunto de oro incluye a particulares o artículos completos | E8 | Solo declaraciones públicas, y se guardan la frase y el enlace | 1 | Previsto |
 | T24 | Los datos se guardan sin límite | — | Plazo de conservación configurable y borrado a petición | 7 | Previsto |
@@ -150,9 +150,7 @@ Quedan fuera del TFM a propósito:
 
 ## 7. Huecos que hay que resolver
 
-| ID | Hueco | Propuesta |
-|---|---|---|
-| T21 | Condiciones de uso de datos del proveedor del modelo | Revisarlas al elegir proveedor (ADR-004, hito 2) |
+Todas las amenazas tienen ya un control asignado a un hito. Las nuevas que aparezcan se apuntan aquí hasta que lo tengan.
 
 ## 8. Cómo se comprueba
 
