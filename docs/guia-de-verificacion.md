@@ -40,9 +40,11 @@ Si una frase contiene varias afirmaciones, sepáralas y etiqueta cada una. «El 
 
 ## Paso 3. Enumerar las lecturas
 
-Una **lectura** es una forma razonable de entender la afirmación con un indicador concreto. «El paro juvenil bajó un 10 %» admite tres: el número de parados, la variación de la tasa y la diferencia de la tasa en puntos.
+Una **lectura** es una forma razonable de entender la afirmación con un indicador concreto. «El paro juvenil bajó un 10 % en 2024» admite tres por el indicador y la magnitud: el número de parados, la variación de la tasa y la diferencia de la tasa en puntos.
 
-Si el texto nombra el indicador y la magnitud sin dudas («la tasa de paro»), esa es la **lectura fijada**. Si no, no hay lectura fijada y ninguna vale más que las otras. No elijas la que te parezca más probable.
+El periodo también puede ser ambiguo y multiplica las lecturas. «En 2024» puede comparar el cuarto trimestre con el de 2023 o la media anual con la de 2023. En ese caso hay seis lecturas, y todas necesitan su dato oficial. Si te falta alguno, anótalo: la confianza baja (paso 8).
+
+Si el texto nombra el indicador, la magnitud y el periodo sin dudas («la tasa de paro del cuarto trimestre»), esa es la **lectura fijada**. Si no, no hay lectura fijada y ninguna vale más que las otras. No elijas la que te parezca más probable.
 
 ## Paso 4. Comparar cada lectura
 

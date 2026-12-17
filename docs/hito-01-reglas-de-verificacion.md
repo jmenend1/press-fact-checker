@@ -69,7 +69,7 @@ En el código, los valores de `Verdict` van en inglés y la interfaz muestra la 
 
 El código compara la cifra y limita lo que el agente puede proponer.
 
-**Paso 1. Enumerar las lecturas.** Son razonables el indicador identificado y sus lecturas alternativas del catálogo, para el periodo y el territorio de la afirmación. Si el texto nombra la magnitud y el indicador sin ambigüedad («la tasa de paro»), esa es la **lectura fijada**. Si no, ninguna es la principal: ni el código ni el agente eligen una.
+**Paso 1. Enumerar las lecturas.** Son razonables el indicador identificado y sus lecturas alternativas del catálogo, para el periodo y el territorio de la afirmación. Si el texto nombra el indicador, la magnitud y el periodo sin ambigüedad («la tasa de paro del cuarto trimestre»), esa es la **lectura fijada**. Si no, ninguna es la principal: ni el código ni el agente eligen una.
 
 **Paso 2. Comparar cada lectura.** Primero se comprueba si la cifra es compatible, es decir, si el dato oficial redondea a lo declarado. Si no lo es, se considera cercana cuando tiene el mismo signo y la diferencia no supera este margen:
 
@@ -128,7 +128,11 @@ Con esa respuesta se decide:
 
 «Contexto relevante» significa exactamente eso: una advertencia del catálogo que afecta a la afirmación y que el texto no menciona.
 
-**Caso guía.** «El paro juvenil bajó un 10 % en 2024» no fija la lectura. Cuadra en número de parados (-9,7 %), pero no en la tasa (-12,6 % o -3,6 puntos): `PARTIAL`. El paro baja en las tres lecturas y la conclusión no cambia: **Mayormente cierto**, con confianza media.
+**Caso guía.** «El paro juvenil bajó un 10 % en 2024» no fija la lectura: no aclara el indicador, la magnitud ni el periodo. «En 2024» puede comparar el cuarto trimestre con el de 2023 o la media anual con la de 2023. Por eso hay seis lecturas: número de parados, variación de la tasa y diferencia en puntos, cada una con los dos periodos.
+
+- **Con los datos del cuarto trimestre:** cuadra en número de parados (-9,7 %), pero no en la tasa (-12,6 % o -3,6 puntos). El resultado es `PARTIAL`. El paro baja en las tres lecturas y la conclusión no cambia: **Mayormente cierto**.
+- **Confianza:** mientras falten las medias anuales, es **baja**. Con las seis lecturas completas, pasa a **media**.
+- **Medias anuales:** si alguna cambia la conclusión, el veredicto pasa a «Engañoso». Se confirman en el hito 3, con la serie del INE.
 
 ### 1.5 Definir la confianza con reglas
 

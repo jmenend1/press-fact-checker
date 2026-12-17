@@ -41,7 +41,7 @@ Campos de `claim`, con los nombres del hito 1:
 | `relation` | `less_than`, `greater_than`, `lowest` o `highest` | En comparación y récord |
 | `ambiguous_fields` | Campos que el texto no aclara. Puede ir vacío | Sí |
 
-- **Lectura fijada:** lo está si ni el indicador ni `magnitude` aparecen en `ambiguous_fields`. Si no, se comparan `indicator_id` y todas sus lecturas alternativas.
+- **Lectura fijada:** lo está si ni el indicador, ni `magnitude`, ni `period` aparecen en `ambiguous_fields`. Si no, se comparan `indicator_id`, sus lecturas alternativas y, si el periodo es ambiguo, cada una de sus formas (hito 3).
 - **Qué no se puede pasar:** ni la cifra oficial, ni el margen, ni la lista de lecturas. Los pone el servidor, para que el agente no pueda ampliar el margen ni omitir una lectura.
 - **Copia fiel:** el servidor no guarda estado y no puede saber si el agente ha cambiado la afirmación. El workflow del hito 6 sustituye `claim` por la que se extrajo antes de cada llamada.
 
@@ -54,15 +54,15 @@ Ejemplo con el caso guía:
     "type": "change",
     "claimed_value": "-10",
     "precision": "1",
-    "period": "2024-Q4",
-    "baseline_period": "2023-Q4",
+    "period": "2024",
+    "baseline_period": "2023",
     "territory": "ES",
-    "ambiguous_fields": ["indicator", "magnitude"]
+    "ambiguous_fields": ["indicator", "magnitude", "period"]
   }
 }
 ```
 
-Devuelve `status: ok`, las tres lecturas, `PARTIAL` y `conclusion_changes: false`.
+Devuelve `status: ok` y las seis lecturas: tres indicadores o magnitudes, cada uno con el cuarto trimestre y con la media anual. El resultado es `PARTIAL`, porque el número de parados del cuarto trimestre cuadra y la tasa no. `conclusion_changes` depende de las medias anuales.
 
 ### 5.2 Escribir las descripciones pensando en el modelo
 
@@ -136,7 +136,8 @@ Si algún día el servidor se abre a Internet, el token fijo no basta: habría q
 
 - Un indicador inexistente devuelve `no_data`, no una excepción.
 - `search_indicator("paro juvenil")` devuelve `ambiguous`, con dos candidatos.
-- `compare_figures` con el caso guía devuelve tres lecturas y `PARTIAL`.
+- `compare_figures` con el caso guía devuelve seis lecturas y `PARTIAL`.
+- Si falta el dato de una lectura, la tabla la muestra como «sin dato» y el resultado no cambia a `COMPATIBLE`.
 - Si faltan datos obligatorios para el tipo, como `precision` en una variación, devuelve `error` y dice cuál.
 - Una comparación con `relation` y sin cifra es válida.
 - Un periodo no publicado devuelve `no_data` y explica el motivo.

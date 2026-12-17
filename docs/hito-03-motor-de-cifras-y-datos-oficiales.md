@@ -25,6 +25,8 @@ Se guardan por separado la cifra, la **precisión con la que habló la persona**
 
 «En 2024», «el último trimestre», «desde 2008» o «en el último año». Las expresiones relativas se resuelven con la fecha del texto, no con la de hoy.
 
+Si el periodo es ambiguo, se generan todas sus formas posibles según la frecuencia del indicador. Con un indicador trimestral, «en 2024» da dos: el cuarto trimestre frente al de 2023 y la media anual frente a la de 2023. Cada forma es una lectura más.
+
 ### 3.3 Crear el catálogo de indicadores
 
 Entre 15 y 20 indicadores de cuatro temas, en un fichero YAML revisado a mano:
@@ -204,7 +206,7 @@ La salida del comparador es lo que leerá el periodista, así que se diseña aqu
 
 ## Criterios de aceptación
 
-- [ ] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las tres lecturas con datos del INE y el resultado `PARTIAL`.
+- [ ] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las seis lecturas con datos del INE y el resultado `PARTIAL`. Las medias anuales confirman o corrigen el veredicto del caso guía del hito 1.
 - [ ] Al menos 15 indicadores, cada uno con su código comprobado a mano en INEbase.
 - [ ] Cobertura del 95 % o más en el dominio.
 - [ ] Todos los tests unitarios pasan sin conexión a Internet.
