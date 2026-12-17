@@ -1,6 +1,6 @@
 # Hito 9. Evaluar la calidad y atacar el sistema
 
-**Depende de:** hitos 6 y 7 · **Esfuerzo:** 30 h · **MVP:** sí
+**Depende de:** hitos 6 y 7 · **MVP:** sí
 
 ## Objetivo
 

@@ -37,7 +37,7 @@ Están ordenados por impacto.
 | 11 | El texto puede llegar por URL | El servidor descargaría direcciones que elige el usuario (SSRF) | Lista de controles y tests específicos | 7 |
 | 12 | Afirmaciones coloreadas según el veredicto | El color por sí solo no es accesible | Color, icono y texto | 8 |
 | 13 | Riesgos sin autenticación, permisos ni auditoría | No hay modelo de amenazas | Controles en cada hito y prueba de ataque al final | Todos |
-| 14 | Plan sin esfuerzo ni criterios de aceptación | No se sabe cuándo una fase está acabada | Estimación y criterios en cada hito | Todos |
+| 14 | Plan sin criterios de aceptación | No se sabe cuándo una fase está acabada | Criterios de aceptación en cada hito | Todos |
 
 ### El ejemplo del README demuestra el problema
 
@@ -86,21 +86,18 @@ Reglas de la arquitectura:
 
 ## 4. Hitos
 
-| Hito | Título | Depende de | Esfuerzo | ¿En el MVP? |
-|---|---|---|---|---|
-| 1 | Definir qué se verifica y cómo se decide | — | 30 h | Sí |
-| 2 | Montar los cimientos: repositorio, contenedores e integración continua | 1 | 20 h | Sí |
-| 3 | Construir el motor de cifras y datos oficiales | 2 | 50 h | Sí |
-| 4 | Indexar el corpus y montar la búsqueda híbrida | 2 | 30 h | Reducido |
-| 5 | Exponer las herramientas en un servidor MCP | 3 y 4 | 20 h | Sí |
-| 6 | Orquestar los agentes con Google ADK | 5 | 35 h | Sí |
-| 7 | Crear la API, la persistencia y la auditoría | 2 y 6 | 28 h | Sí |
-| 8 | Diseñar la interfaz de revisión del periodista | Contrato del 7 | 40 h | Sí |
-| 9 | Evaluar la calidad y atacar el sistema | 6 y 7 | 30 h | Sí |
-| 10 | Empaquetar, redactar la memoria y preparar la defensa | Todos | 30 h | Sí |
-| | **Total** | | **313 h** | |
-
-Las horas son una estimación orientativa para una persona con experiencia en Python. Incluyen unas 30 h para reunir y etiquetar los 120 casos del conjunto de oro, repartidas entre los hitos 1 y 3, pero no las del segundo anotador. Conviene recalibrarlas al acabar el hito 3.
+| Hito | Título | Depende de | ¿En el MVP? |
+|---|---|---|---|
+| 1 | Definir qué se verifica y cómo se decide | — | Sí |
+| 2 | Montar los cimientos: repositorio, contenedores e integración continua | 1 | Sí |
+| 3 | Construir el motor de cifras y datos oficiales | 2 | Sí |
+| 4 | Indexar el corpus y montar la búsqueda híbrida | 2 | Reducido |
+| 5 | Exponer las herramientas en un servidor MCP | 3 y 4 | Sí |
+| 6 | Orquestar los agentes con Google ADK | 5 | Sí |
+| 7 | Crear la API, la persistencia y la auditoría | 2 y 6 | Sí |
+| 8 | Diseñar la interfaz de revisión del periodista | Contrato del 7 | Sí |
+| 9 | Evaluar la calidad y atacar el sistema | 6 y 7 | Sí |
+| 10 | Empaquetar, redactar la memoria y preparar la defensa | Todos | Sí |
 
 **Camino crítico:** 1 → 2 → 3 → 5 → 6 → 7 → 9 → 10. El hito 8 puede empezar en cuanto esté cerrado el contrato de la API, con respuestas simuladas.
 
@@ -128,7 +125,6 @@ Las horas son una estimación orientativa para una persona con experiencia en Py
 
 1. **Proveedor del modelo.** ADK encaja de forma natural con Gemini. Antes de enviar texto sin publicar, revisa las condiciones de uso de datos del plan contratado.
 2. **Temas del catálogo de indicadores.** Propongo empleo, precios, población y vivienda.
-3. **Fecha de entrega y horas semanales.** Con eso se puede convertir la tabla en un calendario.
 
 ## 7. Versiones comprobadas
 
