@@ -182,7 +182,7 @@ Decisión clave: `VerdictProposal` (la hace el sistema) y `HumanDecision` (la to
 | Datos personales en el conjunto de oro | Solo declaraciones públicas. Se excluyen particulares |
 | Material con derechos de autor | Se guarda la frase y el enlace, no el artículo completo |
 | Texto sin publicar enviado a terceros | Clasificar las entradas: público, interno y confidencial. El TFM solo admite público |
-| Amenazas no previstas | Primer modelo de amenazas: qué se protege, quién ataca y por dónde entra |
+| Amenazas no previstas | [Modelo de amenazas](modelo-de-amenazas.md): qué se protege, quién ataca y por dónde entra |
 
 ## Tests unitarios
 
@@ -221,7 +221,7 @@ def test_incompatible_does_not_admit_true():
 - [ ] Combinación de lecturas y matriz de veredictos implementadas y con tests en verde.
 - [ ] 40 casos de desarrollo completos y al menos 20 de test recogidos.
 - [ ] Acuerdo entre anotadores medido y documentado.
-- [ ] Primera versión del modelo de amenazas.
+- [ ] Primera versión del [modelo de amenazas](modelo-de-amenazas.md).
 
 ## Riesgo principal
 
