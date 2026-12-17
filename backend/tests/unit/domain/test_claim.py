@@ -1,0 +1,81 @@
+from dataclasses import replace
+from datetime import date
+from decimal import Decimal
+
+import pytest
+
+from fact_checker.domain.claim import Claim, ClaimType, Magnitude, Period, Relation
+
+YEAR_2024 = Period(date(2024, 1, 1), date(2024, 12, 31))
+YEAR_2023 = Period(date(2023, 1, 1), date(2023, 12, 31))
+
+
+def guide_claim(**changes) -> Claim:
+    claim = Claim(
+        literal_text="El paro juvenil bajó un 10 % en 2024",
+        type=ClaimType.CHANGE,
+        indicator="paro juvenil",
+        claimed_value=Decimal("-10"),
+        precision=Decimal("1"),
+        magnitude=Magnitude.RELATIVE_CHANGE,
+        period=YEAR_2024,
+        baseline_period=YEAR_2023,
+        territory="ES",
+    )
+    return replace(claim, **changes)
+
+
+def test_claim_without_magnitude_is_ambiguous():
+    assert "magnitude" in guide_claim(magnitude=None).ambiguous
+
+
+def test_declared_ambiguity_is_kept_even_if_the_field_has_a_value():
+    claim = guide_claim(ambiguous_fields=frozenset({"period"}))
+    assert claim.ambiguous == {"period"}
+
+
+def test_complete_claim_has_no_ambiguous_fields():
+    assert guide_claim().ambiguous == frozenset()
+
+
+def test_filling_a_missing_field_removes_its_ambiguity():
+    claim = replace(guide_claim(magnitude=None), magnitude=Magnitude.RATE)
+    assert "magnitude" not in claim.ambiguous
+
+
+def test_period_ending_before_start_is_rejected():
+    with pytest.raises(ValueError):
+        Period(date(2024, 12, 31), date(2024, 1, 1))
+
+
+def test_comparison_without_figure_is_valid():
+    claim = guide_claim(
+        type=ClaimType.COMPARISON,
+        claimed_value=None,
+        precision=None,
+        baseline_period=None,
+        comparison_target="ES",
+        relation=Relation.LESS_THAN,
+    )
+    assert claim.claimed_value is None
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        pytest.param({"claimed_value": None, "precision": None}, id="change-without-figure"),
+        pytest.param({"baseline_period": None}, id="change-without-baseline"),
+        pytest.param({"precision": None}, id="figure-without-precision"),
+        pytest.param({"precision": Decimal("0")}, id="zero-precision"),
+        pytest.param({"type": ClaimType.COMPARISON, "relation": Relation.LESS_THAN},
+                     id="comparison-without-target"),
+        pytest.param({"type": ClaimType.COMPARISON, "comparison_target": "ES"},
+                     id="comparison-without-relation"),
+        pytest.param({"type": ClaimType.RECORD}, id="record-without-relation"),
+        pytest.param({"type": ClaimType.POINT_VALUE, "claimed_value": None, "precision": None},
+                     id="point-value-without-figure"),
+    ],
+)
+def test_claim_missing_a_required_field_is_rejected(changes):
+    with pytest.raises(ValueError):
+        guide_claim(**changes)
