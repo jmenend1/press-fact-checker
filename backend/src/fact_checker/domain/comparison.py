@@ -38,19 +38,24 @@ def combine(readings: Sequence[Reading]) -> ComparisonResult:
     fixed = [r for r in readings if r.fixed]
     if len(fixed) > 1:
         raise ValueError("solo puede haber una lectura fijada")
-    main = fixed[0] if fixed else None
     outcomes = {r.outcome for r in readings}
 
-    if main is not None and main.outcome is ReadingOutcome.NO_DATA:
-        return ComparisonResult.NO_DATA
-    if main is None and (not readings or (ReadingOutcome.NO_DATA in outcomes
-                                          and not outcomes & SUPPORTING)):
-        return ComparisonResult.NO_DATA
-    if (main.outcome if main else outcomes) in (ReadingOutcome.COMPATIBLE,
-                                                {ReadingOutcome.COMPATIBLE}):
-        return ComparisonResult.COMPATIBLE
-    if (main.outcome is ReadingOutcome.CLOSE) if main else outcomes <= SUPPORTING:
-        return ComparisonResult.CLOSE
+    if fixed:
+        main = fixed[0].outcome
+        if main is ReadingOutcome.NO_DATA:
+            return ComparisonResult.NO_DATA
+        if main is ReadingOutcome.COMPATIBLE:
+            return ComparisonResult.COMPATIBLE
+        if main is ReadingOutcome.CLOSE:
+            return ComparisonResult.CLOSE
+    else:
+        if not outcomes or (ReadingOutcome.NO_DATA in outcomes and not outcomes & SUPPORTING):
+            return ComparisonResult.NO_DATA
+        if outcomes == {ReadingOutcome.COMPATIBLE}:
+            return ComparisonResult.COMPATIBLE
+        if outcomes <= SUPPORTING:
+            return ComparisonResult.CLOSE
+
     if outcomes & SUPPORTING:
         return ComparisonResult.PARTIAL
     return ComparisonResult.INCOMPATIBLE
