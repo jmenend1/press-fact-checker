@@ -90,7 +90,7 @@ evaluation/
 ## Validaciones de seguridad
 
 - Repaso de OWASP Top 10 para LLM 2026: por cada riesgo, control aplicado, test que lo demuestra o motivo por el que no aplica.
-- Revisión del modelo de amenazas del hito 1, con los riesgos que quedan abiertos.
+- Revisión del [modelo de amenazas](modelo-de-amenazas.md) del hito 1, con los riesgos que quedan abiertos.
 - Análisis dinámico de la API (OWASP ZAP) en el entorno de pruebas.
 - Escaneo final de dependencias, imágenes y secretos.
 - Los ataques se ejecutan solo contra el entorno propio.
