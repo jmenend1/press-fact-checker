@@ -118,6 +118,27 @@ Se hace aquí porque el catálogo ya tiene las series comprobadas y todavía no 
 - Se incluyen afirmaciones sin serie en el catálogo, para medir «No verificable».
 - Al terminar, el conjunto se cierra: se guarda su huella y no se ejecuta hasta el hito 9.
 
+### 3.8 Comprobar la cifra extraída
+
+El modelo estructura la afirmación y podría cambiarle el sentido sin que se note: convertir «bajó» en una subida, «3,6 puntos» en un porcentaje o «casi» en una cifra exacta. Para detectarlo, el analizador del punto 3.1 vuelve a leer la frase literal y la compara con lo extraído. No usa ningún LLM.
+
+| Se comprueba | Cómo | Si no coincide |
+|---|---|---|
+| Cifra y precisión | Alguna cifra de la frase da los mismos `claimed_value` y `precision`, en valor absoluto | No coincide |
+| Signo | Si la frase tiene un verbo de sentido («bajó», «cayó», «subió», «creció»…), el signo debe corresponderle. Si no lo tiene, no se comprueba | No coincide |
+| Magnitud | «%» admite tasa o variación relativa; «puntos», diferencia en puntos; sin unidad, valor absoluto. Si la magnitud es ambigua, no se comprueba | No coincide |
+| Matiz | «casi», «más de», «menos de» o «unos» en la frase debe aparecer en `qualifier`, y al revés | No coincide |
+
+La función devuelve uno de tres resultados:
+
+- **Coincide:** la verificación sigue.
+- **No coincide:** la afirmación no se compara. La ficha sale como «No verificable», con el motivo y los campos que no cuadran, para que el periodista lo vea.
+- **Sin cifra legible:** la afirmación tiene `claimed_value`, pero el analizador no encuentra ninguna cifra en la frase. Se trata igual que «no coincide», porque no se puede confirmar. Cada caso así indica una forma de escribir cifras que el analizador todavía no entiende.
+
+Las comparaciones y los récords sin cifra no pasan por esta comprobación.
+
+La función vive en el dominio y la llama el workflow del hito 6, en el paso «Separar», antes de investigar.
+
 ## Arquitectura
 
 ```
@@ -145,6 +166,7 @@ Las llamadas externas llevan tiempo máximo, reintentos con espera creciente y u
 | Código de serie manipulado | Solo se aceptan identificadores del catálogo. El usuario y el agente nunca construyen la URL |
 | Respuesta gigante o mal formada | Límite de tamaño y validación con esquema antes de usarla |
 | YAML con código | `yaml.safe_load` y validación estricta |
+| Cifra extraída que no corresponde a la frase (amenaza T8) | El analizador vuelve a leer la frase literal y la compara con lo extraído (punto 3.8) |
 | Cifras absurdas o expresiones costosas | Longitud máxima y expresiones regulares sin retroceso exponencial |
 | Alteración de una copia guardada | Comprobación de la huella al leer |
 
@@ -189,6 +211,14 @@ También hay que cubrir:
 - «bajó un 10 %» frente a «subió un -10 %»;
 - comparación de trimestre con trimestre y de media anual con media anual;
 - periodo que todavía no se ha publicado;
+- comprobación de la cifra extraída (punto 3.8):
+  - «bajó un 10 %» coincide con -10 y precisión 1, y no coincide con +10, con -1 ni con precisión 0,1;
+  - «2,6 millones» coincide con 2 600 000 y precisión 100 000, y no con 260 000;
+  - «3,6 puntos» no coincide con una variación relativa;
+  - «casi 500.000» no coincide si falta el matiz;
+  - con dos cifras en la frase, basta con que coincida una;
+  - sin verbo de sentido, el signo no se comprueba;
+  - sin cifra legible, el resultado no es «coincide»;
 - **contrato:** respuestas reales del INE y Eurostat guardadas como ficheros de prueba;
 - **propiedades** (`hypothesis`): formatear una cifra y volver a leerla devuelve la misma cifra.
 
@@ -211,6 +241,7 @@ La salida del comparador es lo que leerá el periodista, así que se diseña aqu
 - [ ] Cobertura del 95 % o más en el dominio.
 - [ ] Todos los tests unitarios pasan sin conexión a Internet.
 - [ ] Cada dato guardado incluye URL, fecha de consulta y huella.
+- [ ] La comprobación de la cifra extraída detecta los cambios de cifra, precisión, signo, magnitud y matiz.
 - [ ] Conjunto de test completo y cerrado: 80 casos, al menos 12 por veredicto y huella guardada.
 
 ## Riesgo principal

@@ -13,7 +13,7 @@ Convertir un texto en fichas de verificación. Los agentes entienden el lenguaje
 | Paso | ¿Quién? | Qué hace |
 |---|---|---|
 | Extraer | `ExtractorAgent` | Localiza afirmaciones, separa las compuestas y rellena sus campos. Marca como ambiguo lo que el texto no aclara |
-| Separar | Código | Comprueba que cada frase existe en el texto, calcula su posición y quita duplicados |
+| Separar | Código | Comprueba que cada frase existe en el texto y que la cifra extraída corresponde a la frase (hito 3, punto 3.8). Calcula su posición y quita duplicados |
 | Investigar | `ResearcherAgent`, con herramientas MCP | Busca el indicador, pide datos y contexto. Si hay varias lecturas razonables, las conserva todas |
 | Juzgar | `JudgeAgent`, sin herramientas | Valora si las advertencias del catálogo afectan a la afirmación. Propone veredicto y justificación con las evidencias recogidas |
 | Validar | Código | Comprueba citas, cifras y matriz de veredictos. Calcula la confianza con las reglas del hito 1 |
@@ -139,6 +139,7 @@ Todos usan un **modelo simulado** con respuestas fijas. No hay llamadas al LLM r
 **Anti-alucinación:**
 
 - Una frase que no está en el texto original se descarta.
+- Una cifra extraída con el signo cambiado acaba en «No verificable», con el motivo, y no llega al investigador.
 - Una cita a una evidencia inexistente invalida el veredicto.
 - Una cita a la evidencia de **otra afirmación** también lo invalida.
 - Un número que no está en ninguna evidencia invalida la justificación.
