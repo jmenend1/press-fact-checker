@@ -66,11 +66,35 @@ Un documento breve por decisión, con contexto, opciones, elección y consecuenc
 - ADR-001: arquitectura hexagonal.
 - ADR-002: `Workflow` de ADK 2.x en lugar de `SequentialAgent`.
 - ADR-003: el servidor MCP es de solo lectura.
-- ADR-004: proveedor del modelo.
+- ADR-004: proveedor del modelo (punto 2.7).
 
 ### 2.6 Entregar un «esqueleto andante»
 
 Una petición que cruza todas las capas y devuelve una ficha fija. Sin inteligencia, pero con frontend, API y base de datos conectados.
+
+### 2.7 Revisar las condiciones del proveedor del modelo
+
+El proveedor recibe todo el texto que se verifica, así que sus condiciones de uso de datos se revisan **antes del primer envío** y se recogen en el ADR-004, con el enlace y la fecha de las condiciones consultadas. El ADR responde a seis preguntas:
+
+| Pregunta | Exigencia |
+|---|---|
+| ¿Usa las entradas y respuestas para entrenar o mejorar sus productos? | No |
+| ¿Las pueden leer personas del proveedor? | No, salvo para investigar abusos |
+| ¿Cuánto tiempo guarda los registros y para qué? | Plazo y finalidad por escrito |
+| ¿Dónde se procesan y guardan? ¿Hay contrato de encargado del tratamiento? | Contrato de encargado firmado o aceptado |
+| ¿Qué exige para ofrecer el sistema a usuarios del Espacio Económico Europeo? | Cumplirlo |
+| ¿Qué funciones guardan datos aparte, como búsquedas integradas o ficheros subidos? | Desactivadas |
+
+Si alguna respuesta no cumple, el proveedor se descarta o se limita a texto ya publicado. Aunque solo se envíen declaraciones públicas, las de cargos identificados son datos personales, así que el contrato de encargado hace falta igualmente.
+
+**Punto de partida con Gemini**, revisado el 17 de diciembre de 2026 sobre las condiciones en vigor desde el 23 de marzo de 2026:
+
+- **Plan gratuito:** fuera de Europa, Google usa las entradas para mejorar sus productos y pueden leerlas revisores. En el Espacio Económico Europeo, Suiza y el Reino Unido se aplican las condiciones de pago también al plan gratuito.
+- **Plan de pago:** no se usan para mejorar productos. Google guarda registros «durante un tiempo limitado», sin plazo concreto, solo para detectar abusos y por obligaciones legales. Se tratan con su contrato de encargado del tratamiento, y pueden guardarse de forma transitoria en cualquier país donde Google tenga instalaciones.
+- **Usuarios en Europa:** para ofrecer el sistema a usuarios del Espacio Económico Europeo solo se pueden usar los servicios de pago, es decir, un proyecto de Google Cloud con facturación activa. Hace falta como tarde para la prueba con periodistas del hito 8.
+- **Búsqueda de Google integrada:** guarda entradas y resultados 30 días. No se activa; el sistema usa sus propias fuentes.
+
+Quedan por resolver en el ADR el plazo exacto de los registros y si se puede fijar la región donde se procesan los datos, por ejemplo con Vertex AI.
 
 ## Arquitectura
 
@@ -103,6 +127,7 @@ Un test de arquitectura (`import-linter`) falla si `domain` importa algo de fuer
 | Contenedores sin privilegios | Usuario no root, sistema de ficheros de solo lectura y sin capacidades extra |
 | Red segmentada | `frontend` no alcanza `postgres` ni `opensearch` |
 | OpenSearch protegido | Autenticación activada también en desarrollo |
+| Texto enviado al proveedor del modelo (amenaza T21) | ADR-004 con las seis preguntas del punto 2.7 respondidas antes del primer envío. La búsqueda integrada del proveedor está desactivada, y un test del hito 6 lo comprueba |
 | Cadena de suministro (OWASP LLM04:2026) | Registro de paquetes, modelos e imágenes con versión y licencia |
 
 ## Tests unitarios
@@ -128,7 +153,7 @@ Un test de arquitectura (`import-linter`) falla si `domain` importa algo de fuer
 - [ ] La CI completa tarda menos de 10 minutos.
 - [ ] El esqueleto andante funciona de punta a punta.
 - [ ] Solo hay un puerto accesible desde fuera.
-- [ ] Los cuatro primeros ADR están escritos.
+- [ ] Los cuatro primeros ADR están escritos. El ADR-004 responde a las seis preguntas del punto 2.7.
 
 ## Riesgo principal
 
