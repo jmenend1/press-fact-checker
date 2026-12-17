@@ -188,7 +188,7 @@ La calidad del modelo real se mide en el hito 9, como métrica y no como test.
 
 ## Criterios de aceptación
 
-- [ ] El caso guía del paro juvenil produce una ficha con las tres lecturas, citas válidas, la propuesta «Mayormente cierto» y confianza media.
+- [ ] El caso guía del paro juvenil produce una ficha con las seis lecturas, citas válidas, y la propuesta y la confianza que fija el hito 1 con los datos confirmados en el hito 3.
 - [ ] Ninguna ficha puede mostrar una cita que no se haya recuperado.
 - [ ] El comparador recibe siempre la afirmación extraída, comprobado con el workflow completo.
 - [ ] Todos los tests pasan sin clave de API.

@@ -21,30 +21,33 @@ Un cuadro de texto grande, un botón «Verificar» y un ejemplo que se carga con
 │ El ministro aseguró que      │  en 2024»                           │
 │ ▌el paro juvenil bajó un     │                                     │
 │ ▌10 % en 2024▐ ① ◐           │ DATOS OFICIALES                     │
-│ y que ▌la inflación…▐ ② ✓    │ Lectura            Dato   ¿Cuadra?  │
-│                              │ Nº de parados      -9,7 %    Sí     │
-│                              │ Tasa, variación   -12,6 %    No     │
-│                              │ Tasa, diferencia  -3,6 pts   No     │
-│                              │ INE, EPA 4T 2024 · consultado hoy   │
+│ y que ▌la inflación…▐ ② ✓    │ Lectura          4.º trim.  Media   │
+│                              │ Nº de parados    -9,7 % Sí  Sin dato│
+│                              │ Tasa, variación  -12,6 % No Sin dato│
+│                              │ Tasa, puntos     -3,6 pt No Sin dato│
+│                              │ INE, EPA 2024 · consultado hoy      │
 │                              │                                     │
 │                              │ CONTEXTO                            │
 │                              │ [1] Qué mide la EPA…                │
 │                              │                                     │
 │                              │ NO SE HA PODIDO COMPROBAR           │
-│                              │ A qué indicador se refería          │
+│                              │ A qué indicador y periodo se refería│
+│                              │ Las medias anuales de 2024          │
 │                              │                                     │
 │                              │ ─────────────────────────────────   │
 │                              │ PROPUESTA DE LA IA                  │
 │                              │ ◐ Mayormente cierto                 │
-│                              │ Baja en las tres lecturas, pero el  │
-│                              │ 10 % solo cuadra en nº de parados.  │
-│                              │ Confianza media: hay tres lecturas  │
+│                              │ Baja en las lecturas del 4.º        │
+│                              │ trimestre, pero el 10 % solo cuadra │
+│                              │ en el número de parados.            │
+│                              │ Confianza baja: faltan las medias   │
+│                              │ anuales.                            │
 │                              │                                     │
 │                              │ [Aceptar]  [Corregir]  [Descartar]  │
 └──────────────────────────────┴─────────────────────────────────────┘
 ```
 
-La columna «¿Cuadra?» admite «Sí», «Casi», «No» y «Sin dato». Si el texto fija una lectura, esa fila se señala. Si no, todas tienen el mismo peso visual. En comparaciones y récords sin cifra, la tabla muestra los valores que se comparan.
+Cada lectura muestra el dato y si cuadra: «Sí», «Casi», «No» o «Sin dato». Si el periodo es ambiguo, hay una columna por cada forma del periodo. Si el texto fija una lectura, esa fila se señala. Si no, todas tienen el mismo peso visual. En comparaciones y récords sin cifra, la tabla muestra los valores que se comparan.
 
 La propuesta es siempre uno de los cinco veredictos, sin condiciones del tipo «Cierto si…». Los matices van en el motivo.
 
