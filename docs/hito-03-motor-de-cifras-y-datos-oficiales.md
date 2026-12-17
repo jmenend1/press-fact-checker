@@ -1,6 +1,6 @@
 # Hito 3. Construir el motor de cifras y datos oficiales
 
-**Depende de:** hito 2 · **Esfuerzo:** 50 h (35 h de motor y 15 h de casos de test) · **MVP:** sí
+**Depende de:** hito 2 · **MVP:** sí
 
 ## Objetivo
 
@@ -107,7 +107,7 @@ La precisión se pasa aparte porque no se puede deducir del número: 2 600 000 n
 
 ### 3.7 Completar el conjunto de test
 
-Se recogen los 60 casos de test que faltan, hasta los 80, con las reglas del punto 1.6 del hito 1. Son unas 15 horas, a 15 minutos por caso.
+Se recogen los 60 casos de test que faltan, hasta los 80, con las reglas del punto 1.6 del hito 1.
 
 Se hace aquí porque el catálogo ya tiene las series comprobadas y todavía no hay agentes cuyos resultados influyan en qué casos se eligen.
 

@@ -1,6 +1,6 @@
 # Hito 8. Diseñar la interfaz de revisión del periodista
 
-**Depende de:** contrato del hito 7 · **Esfuerzo:** 40 h · **MVP:** sí
+**Depende de:** contrato del hito 7 · **MVP:** sí
 
 ## Objetivo
 

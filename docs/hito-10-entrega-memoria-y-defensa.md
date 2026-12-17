@@ -1,6 +1,6 @@
 # Hito 10. Empaquetar, redactar la memoria y preparar la defensa
 
-**Depende de:** todos · **Esfuerzo:** 30 h · **MVP:** sí
+**Depende de:** todos · **MVP:** sí
 
 ## Objetivo
 

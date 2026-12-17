@@ -1,6 +1,6 @@
 # Hito 2. Montar los cimientos: repositorio, contenedores e integración continua
 
-**Depende de:** hito 1 · **Esfuerzo:** 20 h · **MVP:** sí
+**Depende de:** hito 1 · **MVP:** sí
 
 ## Objetivo
 

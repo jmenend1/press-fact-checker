@@ -1,6 +1,6 @@
 # Hito 4. Indexar el corpus y montar la búsqueda híbrida
 
-**Depende de:** hito 2 · **Esfuerzo:** 30 h · **MVP:** reducido (solo notas metodológicas)
+**Depende de:** hito 2 · **MVP:** reducido (solo notas metodológicas)
 
 ## Objetivo
 

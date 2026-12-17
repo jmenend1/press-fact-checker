@@ -1,6 +1,6 @@
 # Hito 7. Crear la API, la persistencia y la auditoría
 
-**Depende de:** hitos 2 y 6 · **Esfuerzo:** 28 h · **MVP:** sí
+**Depende de:** hitos 2 y 6 · **MVP:** sí
 
 ## Objetivo
 

@@ -1,6 +1,6 @@
 # Hito 5. Exponer las herramientas en un servidor MCP
 
-**Depende de:** hitos 3 y 4 · **Esfuerzo:** 20 h · **MVP:** sí
+**Depende de:** hitos 3 y 4 · **MVP:** sí
 
 ## Objetivo
 

@@ -1,6 +1,6 @@
 # Hito 1. Definir qué se verifica y cómo se decide
 
-**Depende de:** nada · **Esfuerzo:** 30 h · **MVP:** sí
+**Depende de:** nada · **MVP:** sí
 
 ## Objetivo
 
@@ -154,20 +154,6 @@ No se muestra un porcentaje, porque nada garantiza que un «87 %» dicho por un 
 - Una segunda persona etiqueta al menos 30 casos **de desarrollo** sin ver el primer veredicto. Se mide el acuerdo con la kappa de Cohen y se informa de su intervalo de confianza, que con 30 casos es amplio. Si queda por debajo de 0,6, se reescriben las reglas y se repite el etiquetado.
 - Los casos de test no se usan para ajustar reglas, márgenes ni prompts. El conjunto se cierra al completarse y no se ejecuta hasta el hito 9.
 
-### 1.7 Repartir el esfuerzo
-
-| Tarea | Horas |
-|---|---|
-| Reglas y guía de verificación con ejemplos | 4 |
-| 60 casos del conjunto de oro, a unos 15 minutos por caso | 15 |
-| Acuerdo entre anotadores: medirlo y resolver discrepancias | 2 |
-| Dominio, matriz y tests | 4 |
-| Modelo de amenazas | 2 |
-| Entrevistas, recorrido y boceto | 3 |
-| **Total** | **30** |
-
-No incluye el tiempo de la segunda persona, unas 5 horas para 30 casos a 10 minutos cada uno. Los 15 minutos por caso son una suposición: mídelos en los 10 primeros y corrige la estimación, también la del hito 3.
-
 ## Arquitectura
 
 En este hito se define el **núcleo del dominio**, sin ninguna dependencia técnica:
@@ -227,7 +213,7 @@ def test_incompatible_does_not_admit_true():
 
 ## Criterios de aceptación
 
-- [ ] Guía de verificación con reglas y dos ejemplos por veredicto.
+- [ ] [Guía de verificación](guia-de-verificacion.md) con reglas y dos ejemplos por veredicto.
 - [ ] Combinación de lecturas y matriz de veredictos implementadas y con tests en verde.
 - [ ] 40 casos de desarrollo completos y al menos 20 de test recogidos.
 - [ ] Acuerdo entre anotadores medido y documentado.

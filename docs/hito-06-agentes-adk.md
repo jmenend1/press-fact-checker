@@ -1,6 +1,6 @@
 # Hito 6. Orquestar los agentes con Google ADK
 
-**Depende de:** hito 5 · **Esfuerzo:** 35 h · **MVP:** sí
+**Depende de:** hito 5 · **MVP:** sí
 
 ## Objetivo
 
