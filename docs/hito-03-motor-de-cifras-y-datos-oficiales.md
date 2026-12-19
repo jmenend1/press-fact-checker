@@ -274,7 +274,7 @@ La salida del comparador es lo que leerá el periodista, así que se diseña aqu
 ## Criterios de aceptación
 
 - [x] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las seis lecturas con datos del INE y el resultado `PARTIAL`. Las medias anuales confirman o corrigen el veredicto del caso guía del hito 1.
-- [ ] Al menos 15 indicadores, cada uno con su código comprobado a mano en INEbase. Hay 20 y todos responden; falta la [comprobación a mano](catalogo-de-indicadores.md).
+- [x] Al menos 15 indicadores, cada uno con su código comprobado a mano en INEbase. Hay 20, con su [comprobación](catalogo-de-indicadores.md).
 - [x] Cobertura del 95 % o más en el dominio.
 - [x] Todos los tests unitarios pasan sin conexión a Internet.
 - [x] Cada dato guardado incluye URL, fecha de consulta y huella.
