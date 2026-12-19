@@ -1,3 +1,7 @@
+import os
+import subprocess
+import sys
+
 import numpy as np
 import pytest
 
@@ -20,3 +24,22 @@ def test_e5_tells_questions_and_passages_apart():
     for name, model in MODELS.items():
         prefixes = (model.query_prefix, model.passage_prefix)
         assert prefixes == (("query: ", "passage: ") if "e5" in name else ("", ""))
+
+
+def test_the_telemetry_of_the_runtime_is_off_before_it_loads():
+    script = """
+import builtins, os
+real = builtins.__import__
+def spy(name, *args, **kwargs):
+    if name == "onnxruntime":
+        print(os.environ.get("ORT_DISABLE_TELEMETRY"))
+        raise SystemExit
+    return real(name, *args, **kwargs)
+builtins.__import__ = spy
+import fact_checker.adapters.embeddings
+"""
+    environment = {k: v for k, v in os.environ.items() if k != "ORT_DISABLE_TELEMETRY"}
+    run = subprocess.run(  # noqa: S603
+        [sys.executable, "-c", script], env=environment, capture_output=True, text=True, check=True
+    )
+    assert run.stdout.strip() == "1"
