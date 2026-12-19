@@ -106,7 +106,7 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 | T16 | El organismo revisa una serie y la ficha deja de cuadrar | E4 | Copia fechada de cada dato, con URL y huella | 3 | Previsto |
 | T17 | Se altera una copia guardada | — | Comprobación de la huella al leer | 3 | Previsto |
 | T18 | El conjunto de test se usa para ajustar reglas o prompts | E8 | Conjunto cerrado con huella, que se comprueba al abrirlo en el hito 9 | 1, 3, 9 | Previsto |
-| T19 | La etiqueta humana depende del sistema que se evalúa | — | Se etiqueta sin ver el comparador ni la matriz, y se mide el acuerdo con una segunda persona | 1 | Previsto |
+| T19 | La etiqueta humana depende del sistema que se evalúa | — | Se etiqueta sin ver el comparador ni la matriz, y no las pone una IA. Se mide la constancia del anotador en dos rondas; falta el acuerdo con otra persona | 1 | Previsto |
 | T20 | Un caso aparece a la vez en desarrollo y en test | E8 | Test que lo comprueba | 9 | Previsto |
 
 ### Confidencialidad y datos personales (A5)
