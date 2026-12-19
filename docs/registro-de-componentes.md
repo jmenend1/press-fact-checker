@@ -11,7 +11,7 @@ Fijadas por *digest* en `compose.yaml`, los `Dockerfile` y la CI.
 | `python` | 3.13-slim | API y servidor MCP | PSF-2.0 |
 | `ghcr.io/astral-sh/uv` | 0.14.0 | Construcción | MIT o Apache-2.0 |
 | `node` | 24-slim | Construcción | MIT |
-| `nginxinc/nginx-unprivileged` | 1.30.6-alpine-slim | Servir la web | BSD-2-Clause |
+| `nginxinc/nginx-unprivileged` | 1.31.7-alpine-slim | Servir la web | BSD-2-Clause |
 | `postgres` | 18.7-alpine | Base de datos | PostgreSQL |
 | `opensearchproject/opensearch` | 3.10.1 | Búsqueda | Apache-2.0 |
 | `aquasec/trivy` | 0.77.0 | CI | Apache-2.0 |
