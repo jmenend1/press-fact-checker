@@ -44,6 +44,8 @@ No todos los tipos necesitan lo mismo:
 | Comparación | `comparison_target`, `relation`. La cifra es opcional |
 | Récord o posición | `baseline_period` (desde cuándo), `relation`. La cifra es opcional |
 
+Si el texto no dice el periodo de partida, la afirmación no se rechaza: `baseline_period` se marca como ambiguo. Ocurre a menudo, como en «tenemos 38.000 parados más». Sin los demás campos de la tabla no hay nada que comparar y la afirmación se rechaza.
+
 La **magnitud** se anota siempre y separa lo que más se confunde:
 
 - valor absoluto (personas, euros);
