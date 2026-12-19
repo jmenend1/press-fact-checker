@@ -46,7 +46,7 @@ def filters_in(value):
     """Todos los filtros de la consulta, estén donde estén."""
     if isinstance(value, dict):
         found = [value["filter"]] if "filter" in value else []
-        return found + [f for v in value.values() for f in filters_in(v)]
+        return found + [f for k, v in value.items() if k != "filter" for f in filters_in(v)]
     if isinstance(value, list):
         return [f for v in value for f in filters_in(v)]
     return []
