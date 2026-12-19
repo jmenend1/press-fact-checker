@@ -1,9 +1,11 @@
 from datetime import UTC, date, datetime
 
+import pytest
+
 from fact_checker.domain.claim import Period
 from fact_checker.domain.document import DocumentType, Suspicion
 from fact_checker.domain.evidence import Evidence, EvidenceKind, Passage
-from fact_checker.indexer.search import describe, period_of
+from fact_checker.indexer.search import describe, year
 from tests.corpus import LAST_QUARTER_2024
 
 
@@ -31,11 +33,13 @@ def passage(**changes):
 
 
 def test_a_year_narrows_the_search_to_that_year():
-    assert period_of(2024) == Period(date(2024, 1, 1), date(2024, 12, 31))
+    assert year("2024") == Period(date(2024, 1, 1), date(2024, 12, 31))
 
 
-def test_without_a_year_every_document_is_searched():
-    assert period_of(None) == Period(date.min, date.max)
+@pytest.mark.parametrize("text", ["99999", "0", "el año pasado"])
+def test_an_impossible_year_is_rejected(text):
+    with pytest.raises(ValueError):
+        year(text)
 
 
 def test_a_result_shows_its_text_with_its_origin():

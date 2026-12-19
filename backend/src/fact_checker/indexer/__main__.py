@@ -29,6 +29,7 @@ from fact_checker.indexer.evaluation import (
     load_questions,
     measure,
 )
+from fact_checker.indexer.search import EVERY_YEAR, describe, year
 
 
 class AdminSettings(BaseSettings):
@@ -106,6 +107,15 @@ def _evaluate(options: argparse.Namespace) -> int:
     return 0
 
 
+def _search(options: argparse.Namespace) -> int:
+    password = ReaderSettings().corpus_reader_password  # type: ignore[call-arg]
+    client = OpenSearchClient(READER, password.get_secret_value(), options.url)
+    searcher = OpenSearchEvidenceSearcher(client, OnnxEmbedder(options.model, options.model_dir))
+    passages = searcher.search(options.query, options.year)
+    print("\n\n".join(describe(n, p) for n, p in enumerate(passages, 1)) or "Sin resultados")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="python -m fact_checker.indexer")
     parser.add_argument("--url", default=URL)
@@ -118,6 +128,10 @@ def main() -> int:
     evaluate = commands.add_parser("evaluate")
     evaluate.add_argument("questions", type=Path)
     evaluate.set_defaults(run=_evaluate)
+    search = commands.add_parser("search")
+    search.add_argument("query")
+    search.add_argument("--year", type=year, default=EVERY_YEAR)
+    search.set_defaults(run=_search)
     options = parser.parse_args()
     run: int = options.run(options)
     return run

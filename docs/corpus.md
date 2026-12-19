@@ -31,6 +31,7 @@ La lista de páginas aprobadas está en `backend/src/fact_checker/adapters/corpu
 |---|---|
 | Reconstruir el índice desde la copia | `scripts/index-corpus.sh` |
 | Descargar antes las páginas (necesita `uv`) | `scripts/index-corpus.sh --download` |
+| Buscar desde la terminal | `scripts/search-corpus.sh "quién cuenta como parado" --year 2024` |
 | Repetir la evaluación | `docker compose run --rm corpus-evaluation` |
 
 Para añadir una nota de prensa nueva, se mueve la fecha `last` de su serie, se descarga y se revisa el cambio con `git diff`. Los documentos marcados como sospechosos llevan el campo `suspicions`.
