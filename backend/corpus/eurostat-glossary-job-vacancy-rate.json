@@ -1,0 +1,43 @@
+{
+ "id": "eurostat-glossary-job-vacancy-rate",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Job vacancy rate",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Job_vacancy_rate",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:53.158681Z",
+ "sections": [
+  {
+   "title": "Glossary. Job vacancy rate",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A job vacancy is defined as a paid post that is newly created, unoccupied, or about to become vacant:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "for which the employer is taking active steps and is prepared to take further steps to find a suitable candidate from outside the enterprise concerned; and"
+    },
+    {
+     "kind": "paragraph",
+     "text": "which the employer intends to fill either immediately or within a specific period of time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The job vacancy rate, abbreviated as JVR, is calculated as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "JVR = number of job vacancies / (number of occupied posts + number of job vacancies) * 100 An occupied post means a paid post within the organisation to which an employee has been assigned."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

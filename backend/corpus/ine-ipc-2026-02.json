@@ -1,0 +1,123 @@
+{
+ "id": "ine-ipc-2026-02",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Febrero 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0226.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-02-01",
+  "end": "2026-02-28"
+ },
+ "published_at": "2026-03-13",
+ "retrieved_at": "2026-12-19T15:04:01.350497Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de febrero se situó en el 2,3%, la misma que la registrada en enero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente aumentó una décima, hasta el 2,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,5%, una décima por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Febrero 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de febrero fue del 2,3%, la misma que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El grupo que más destacó por su influencia negativa en la tasa anual fue:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que situó su variación anual en el 1,9%, ocho puntos por debajo de la del mes pasado. Este comportamiento se debió a la bajada de los precios de la electricidad, que subieron en febrero de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre los grupos con influencia positiva destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Restaurantes y servicios de alojamiento, cuya tasa anual aumentó tres décimas, hasta el 4,8%. Este incremento fue debido a la subida de precios de los restaurantes y de los servicios de alojamiento, mayor que la registrada en febrero del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentación y bebidas no alcohólicas, con una tasa del 3,2%, dos décimas superior a la del mes anterior. Esta evolución se debió, en su mayor parte, a la estabilidad de los precios de los aceites y grasas y del pescado y marisco, frente a las bajadas del mismo mes de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se situó en el 2,7%, una décima superior a la del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En febrero la tasa de variación mensual del IPC general fue del 0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Restaurantes y servicios de alojamiento, con una variación mensual del 0,9%, debida a las subidas de precios de los restaurantes y de los servicios de alojamiento. Este grupo repercutió 0,162 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una tasa del 0,8%, consecuencia, principalmente, al aumento de precios de los combustibles y lubricantes para vehículos personales. Este grupo repercutió 0,122 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, con una tasa del 0,6% y una repercusión de 0,101 debida a la subida de los precios de las frutas y frutos de cáscara y a las hortalizas, legumbres y patatas."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en febrero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunidad de Madrid presentó la tasa más elevada (2,9%) y Principado de Asturias, Castilla-La Mancha, Cataluña y La Rioja las más bajas (2,0% todas)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de febrero la tasa de variación anual del IPCA se situó en el 2,5%, una décima más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,4%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

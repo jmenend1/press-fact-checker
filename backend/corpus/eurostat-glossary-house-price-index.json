@@ -1,0 +1,27 @@
+{
+ "id": "eurostat-glossary-house-price-index",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. House price index (HPI)",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:House_price_index_(HPI)",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:54.789461Z",
+ "sections": [
+  {
+   "title": "Glossary. House price index (HPI)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The house price index, abbreviated as HPI, is an index that measures the changes in the transaction prices of dwellings purchased by households."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

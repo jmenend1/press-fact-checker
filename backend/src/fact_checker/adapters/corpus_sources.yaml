@@ -1,0 +1,293 @@
+# Páginas aprobadas para el corpus. Nada que no salga de aquí llega al índice.
+# Condiciones de uso, comprobadas el 19 de diciembre de 2026: CC BY 4.0 en las dos fuentes.
+#   INE: https://www.ine.es/dyngs/AYU/es/index.htm?cid=125
+#   Eurostat: https://ec.europa.eu/eurostat/help/copyright-notice
+
+# El INE publica las notas como página web desde los datos de finales de 2023.
+# Para añadir una nueva, basta con mover «last».
+press_releases:
+  - operation: epa
+    title: Encuesta de Población Activa (EPA)
+    file: EPA{quarter}T{year}
+    frequency: quarterly
+    first: 2023-10-01
+    last: 2026-07-01
+  - operation: ipc
+    title: Índice de Precios de Consumo (IPC)
+    file: IPC{month}{year}
+    frequency: monthly
+    first: 2023-12-01
+    last: 2026-11-01
+  - operation: ecp
+    title: Estadística Continua de Población (ECP)
+    file: ECP{quarter}T{year}
+    frequency: quarterly
+    first: 2023-10-01
+    last: 2026-07-01
+    includes_next_day: true
+  - operation: ipv
+    title: Índice de Precios de Vivienda (IPV)
+    file: IPV{quarter}T{year}
+    frequency: quarterly
+    first: 2023-10-01
+    last: 2026-07-01
+  - operation: ipva
+    title: Índice de Precios de Vivienda en Alquiler (IPVA)
+    file: IPVA{full_year}
+    frequency: yearly
+    first: 2022-01-01
+    last: 2024-01-01
+    # No tiene informe metodológico ni preguntas frecuentes
+    keep_method_note: true
+  - operation: etdp
+    title: Estadística de Transmisiones de Derechos de la Propiedad (ETDP)
+    file: ETDP{month}{year}
+    frequency: monthly
+    first: 2023-12-01
+    last: 2026-10-01
+  - operation: hipotecas
+    title: Estadística de Hipotecas (H)
+    file: H{month}{year}
+    frequency: monthly
+    first: 2023-12-01
+    last: 2026-10-01
+  - operation: eh
+    title: Estadística sobre Ejecuciones Hipotecarias (EH)
+    file: EH{quarter}T{year}
+    frequency: quarterly
+    first: 2023-10-01
+    last: 2026-07-01
+
+# «valid_from» es el comienzo de la serie comparable que describe cada página, según su
+# apartado 3.8 o 15.2. El glosario de Eurostat no lo dice: se usa el de sus series más antiguas.
+methodology:
+  - id: ine-epa-informe
+    title: Encuesta de Población Activa (EPA). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30308
+    valid_from: 2001-01-01
+  - id: ine-epa-preguntas
+    title: Encuesta de Población Activa (EPA). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736176918&idp=1254735976595
+    valid_from: 2001-01-01
+  - id: ine-efpa-informe
+    title: Estadística de Flujos de la Población Activa (EFPA). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30310
+    valid_from: 2005-04-01
+  - id: ine-ipc-informe
+    title: Índice de Precios de Consumo (IPC). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30138
+    valid_from: 2002-01-01
+  - id: ine-ipc-preguntas
+    title: Índice de Precios de Consumo (IPC). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736176802&idp=1254735976607
+    valid_from: 2002-01-01
+  - id: ine-ipca-informe
+    title: Índice de Precios de Consumo Armonizado (IPCA). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30180
+    valid_from: 1997-01-01
+  - id: ine-ecp-informe
+    title: Estadística Continua de Población (ECP). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30282
+    valid_from: 2002-01-01
+  - id: ine-ecp-preguntas
+    title: Estadística Continua de Población (ECP). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736177095&idp=1254735572981
+    valid_from: 2002-01-01
+  - id: ine-ipv-informe
+    title: Índice de Precios de Vivienda (IPV). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30457
+    valid_from: 2007-01-01
+  - id: ine-ipv-preguntas
+    title: Índice de Precios de Vivienda (IPV). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736152838&idp=1254735976607
+    valid_from: 2007-01-01
+  - id: ine-etdp-informe
+    title: Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30168
+    valid_from: 2007-01-01
+  - id: ine-etdp-preguntas
+    title: Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736171438&idp=1254735576606
+    valid_from: 2007-01-01
+  - id: ine-hipotecas-informe
+    title: Estadística de Hipotecas (H). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30149
+    valid_from: 2003-01-01
+  - id: ine-hipotecas-preguntas
+    title: Estadística de Hipotecas (H). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736170236&idp=1254735576606
+    valid_from: 2003-01-01
+  - id: ine-eh-informe
+    title: Estadística sobre Ejecuciones Hipotecarias (EH). Informe metodológico
+    format: ine_report
+    url: https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30153
+    valid_from: 2014-01-01
+  - id: ine-eh-preguntas
+    title: Estadística sobre Ejecuciones Hipotecarias (EH). Preguntas frecuentes
+    format: ine_faq
+    url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736176993&idp=1254735576606
+    valid_from: 2014-01-01
+  - id: eurostat-une-rt-m
+    title: Unemployment by sex and age, monthly data. Metadata
+    format: eurostat_metadata
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/une_rt_m_esms.htm
+    valid_from: 1983-01-01
+  - id: eurostat-employ
+    title: Employment and unemployment (Labour force survey). Metadata
+    format: eurostat_metadata
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/employ_esms.htm
+    valid_from: 1983-01-01
+  - id: eurostat-prc-hicp
+    title: Harmonised index of consumer prices (HICP). Metadata
+    format: eurostat_metadata
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm
+    valid_from: 1996-01-01
+  - id: eurostat-prc-hpi
+    title: House price and sales. Metadata
+    format: eurostat_metadata
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/prc_hpi_esms.htm
+    valid_from: 2005-01-01
+  - id: eurostat-demo-pop
+    title: Population (national level). Metadata
+    format: eurostat_metadata
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm
+    valid_from: 1960-01-01
+  - id: eurostat-migr-immi
+    title: Immigration. Metadata
+    format: eurostat_metadata
+    url: https://ec.europa.eu/eurostat/cache/metadata/en/migr_immi_esms.htm
+    valid_from: 1990-01-01
+  - id: eurostat-glossary-unemployment
+    title: Glossary. Unemployment
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Unemployment
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-unemployment-rate
+    title: Glossary. Unemployment rate
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Unemployment_rate
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-youth-unemployment
+    title: Glossary. Youth unemployment
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Youth_unemployment
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-labour-force
+    title: Glossary. Labour force
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Labour_force
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-labour-market-slack
+    title: Glossary. Labour market slack
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Labour_market_slack
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-employed-person
+    title: Glossary. Employed person
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Employed_person
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-employee
+    title: Glossary. Employee
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Employee
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-employment-rate
+    title: Glossary. Employment rate
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Employment_rate
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-activity-rate
+    title: Glossary. Activity rate
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Activity_rate
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-temporary-employment
+    title: Glossary. Temporary employment
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Temporary_employment
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-job-vacancy-rate
+    title: Glossary. Job vacancy rate
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Job_vacancy_rate
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-labour-force-survey
+    title: Glossary. Labour force survey (LFS)
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Labour_force_survey_(LFS)
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-seasonal-adjustment
+    title: Glossary. Seasonal adjustment
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Seasonal_adjustment
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-percentage-point
+    title: Glossary. Percentage point
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Percentage_point
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-percentage-change
+    title: Glossary. Percentage change
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Percentage_change
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-inflation
+    title: Glossary. Inflation
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Inflation
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-consumer-price-index
+    title: Glossary. Consumer price index (CPI)
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Consumer_price_index_(CPI)
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-harmonised-index-of-consumer-prices
+    title: Glossary. Harmonised index of consumer prices (HICP)
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Harmonised_index_of_consumer_prices_(HICP)
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-house-price-index
+    title: Glossary. House price index (HPI)
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:House_price_index_(HPI)
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-population-figure
+    title: Glossary. Population figure
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Population_figure
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-foreign-population
+    title: Glossary. Foreign population
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Foreign_population
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-citizenship
+    title: Glossary. Citizenship
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Citizenship
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-immigrant
+    title: Glossary. Immigrant
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Immigrant
+    valid_from: 1983-01-01
+  - id: eurostat-glossary-migration
+    title: Glossary. Migration
+    format: eurostat_glossary
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Migration
+    valid_from: 1983-01-01

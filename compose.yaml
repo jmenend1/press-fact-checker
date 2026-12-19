@@ -60,6 +60,39 @@ services:
       <<: *healthcheck
       test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8001/health')"]
 
+  # Órdenes manuales sobre el corpus: no arrancan con la aplicación. Cada una recibe solo la
+  # contraseña que necesita, y ninguna tiene salida a Internet
+  corpus-users: &corpus
+    <<: *hardened
+    build: { context: backend, target: indexer }
+    image: press-fact-checker-indexer
+    profiles: [corpus]
+    restart: "no"
+    command: ["users"]
+    networks: [search]
+    tmpfs: [/tmp]
+    mem_limit: 3g
+    environment:
+      OPENSEARCH_PASSWORD: ${OPENSEARCH_PASSWORD:?falta en .env}
+      CORPUS_READER_PASSWORD: ${CORPUS_READER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+      CORPUS_WRITER_PASSWORD: ${CORPUS_WRITER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+    depends_on:
+      opensearch: { condition: service_healthy }
+
+  # El único proceso que escribe en el índice
+  corpus-indexer:
+    <<: *corpus
+    command: ["index"]
+    environment:
+      CORPUS_WRITER_PASSWORD: ${CORPUS_WRITER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+
+  corpus-evaluation:
+    <<: *corpus
+    command: ["evaluate", "/data/retrieval-questions.yaml"]
+    volumes: ["./evaluation/data/retrieval-questions.yaml:/data/retrieval-questions.yaml:ro"]
+    environment:
+      CORPUS_READER_PASSWORD: ${CORPUS_READER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+
   opensearch:
     <<: *hardened
     image: opensearchproject/opensearch:3.10.1@sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108

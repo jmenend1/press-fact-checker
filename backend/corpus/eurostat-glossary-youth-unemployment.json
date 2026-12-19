@@ -1,0 +1,31 @@
+{
+ "id": "eurostat-glossary-youth-unemployment",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Youth unemployment",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Youth_unemployment",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:51.567659Z",
+ "sections": [
+  {
+   "title": "Glossary. Youth unemployment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Youth unemployment refers to people aged 15 to 24 years or 15 to 29 years who are unemployed."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The youth unemployment rate is the percentage of the unemployed in the age group 15 to 24 years or 15 to 29 years, compared to the total labour force (the sum of employed and unemployed) of the same age. However, it should be noted that a large share of people of these ages are outside the labour market, such as youths who are studying full-time and are not available for work. This explains why youth unemployment rates are generally higher than the overall unemployment rates of people aged 15-74 years. To address this, an alternative indicator is calculated for analytical purposes: youth unemployment ratio. This ratio represents the proportion of unemployed young people within the total population of the same age, including people outside the labour force."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

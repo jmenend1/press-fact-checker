@@ -1,0 +1,798 @@
+{
+ "id": "ine-epa-informe",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Encuesta de Población Activa (EPA). Informe metodológico",
+ "url": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30308",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2001-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-10-27",
+ "retrieved_at": "2026-12-19T15:04:36.716292Z",
+ "sections": [
+  {
+   "title": "3.1. Descripción de los datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Encuesta de Población Activa (EPA) ofrece datos trimestrales y anuales sobre el mercado laboral en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Principales características medidas por la encuesta:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Empleo según variables demográficas (sexo, edad, nacionalidad, estado civil, nivel educativo), situación profesional, subempleo, horas de trabajo, tipo de jornada, tipo de contrato, pluriempleo, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Paro según variables demográficas, características del empleo anterior, métodos de búsqueda, duración de la búsqueda, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De todas estas variables se ofrece información trimestral y en forma de media anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además de lo mencionado con anterioridad, anualmente se publica información sobre las llamadas ‘variables de submuestra’: sector de estudios, condiciones de trabajo específicas (turnos, trabajo en fines de semana, personas que trabajan en el establecimiento, responsabilidades de supervisión, etc) y las características del último empleo de las personas no ocupadas con experiencia profesional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A partir de 2009, se incorpora a la encuesta como variable adicional de submuestra el decil de salarios del empleo principal, procedente de la vinculación de la muestra seleccionada con las fuentes administrativas de la seguridad social y administración fiscal (AEAT, Hacienda Foral de Navarra a través del Instituto de Estadística de Navarra)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se proporciona además información complementaria adicional de diversa índole, en particular, cabe destacar los distintos módulos anuales añadidos a la encuesta desde 1999."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Cobertura por sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se cubren todas las categorías de la CNAE, CNO y CNED."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Conceptos y definiciones estadísticos",
+   "blocks": [
+    {
+     "kind": "definition",
+     "text": "Actividad económica del establecimiento donde trabaja el individuo: Actividad económica del establecimiento en el que una persona ocupada (o parada habiendo trabajado antes) ejerce su ocupación principal, entendiendo como tal a la que haya dedicado más horas (durante la semana de referencia)."
+    },
+    {
+     "kind": "definition",
+     "text": "Asalariados o trabajadores por cuenta ajena: Aquellas personas que trabajan a cambio de un sueldo, salario, remuneración, comisión o cualquier otra retribución en metálico o en especie, para un empresario (persona física o jurídica). Según el empleador sea público o privado se puede hablar de asalariados del sector público o del sector privado."
+    },
+    {
+     "kind": "definition",
+     "text": "Dedicado a las labores del hogar (situación autopercibida/autodeclarada): Personas que declaran que sin ejercer alguna actividad económica, se dedican a cuidar su propio hogar sin contraprestación económica alguna"
+    },
+    {
+     "kind": "definition",
+     "text": "Edad: La edad en años cumplidos se refiere al número de aniversarios del nacimiento transcurridos en la fecha de referencia, es decir, a la edad en el último cumpleaños."
+    },
+    {
+     "kind": "definition",
+     "text": "Empleo: Conjunto de tareas y cometidos desempeñados por una persona, o que se prevé que esta pueda desempeñar en su puesto de trabajo."
+    },
+    {
+     "kind": "definition",
+     "text": "Empleo indefinido: Si no existen criterios objetivos para la finalización de un contrato o relación laboral, éste debe ser considerado como indefinido, incluso si se desarrollan solo durante determinados períodos del año pero con la seguridad de que se repetirá cada año (fijos-discontinuos)."
+    },
+    {
+     "kind": "definition",
+     "text": "Empleo principal: Si una persona mantiene simultáneamente más de una relación laboral durante la semana de referencia, una sola de ellas determinara el empleo principal, en tanto que la o las demás relaciones se considerarán empleo secundario. La elección del empleo principal la hará el entrevistado a su criterio. En caso de duda se optará por aquel al que dedique habitualmente más horas de trabajo o por la que le proporcione mayor renta o beneficio."
+    },
+    {
+     "kind": "definition",
+     "text": "Empleo temporal: En el empleo temporal el fin de la relación laboral o del contrato queda determinado por condiciones objetivas, tales como la expiración de cierto plazo, la realización de una tarea determinada, la reincorporación de un empleado al que se había reemplazado temporalmente, la realización de un período de prácticas o formación o la sustitución de la parte de trabajo no desarrollada por los parcialmente jubilados. En el caso de un contrato de trabajo de duración limitada, las condiciones correspondientes para su terminación se mencionan generalmente en el contrato."
+    },
+    {
+     "kind": "definition",
+     "text": "Estado civil legal: El estado civil legal se define como aquel que tiene cada individuo de acuerdo con la legislación matrimonial (o los usos matrimoniales) del país (es decir, la situación legal)."
+    },
+    {
+     "kind": "definition",
+     "text": "Estudiante (situación autopercibida/autodeclarada): Se considera estudiante a toda persona que declara que su actividad única (o principal) consiste en la adquisición de una instrucción sistemática de cualquier nivel y tipo de estudio, incluyendo como tal la preparación de oposiciones."
+    },
+    {
+     "kind": "definition",
+     "text": "Hogar según criterio de residencia: Grupo humano formado por una o varias personas que residen habitualmente en una vivienda familiar todo el año o la mayor parte del mismo, no teniendo por qué existir necesariamente vínculos familiares entre los miembros del grupo."
+    },
+    {
+     "kind": "definition",
+     "text": "Horas de trabajo efectivas: Comprenderá, las horas trabajadas durante el tiempo normal de trabajo, el tiempo empleado en el lugar de trabajo esperando o permaneciendo disponible, así como los cortos períodos de descanso en el centro de trabajo, incluidas las pausas para el bocadillo inferiores a una hora. No se incluyen las vacaciones, días festivos, ausencias por enfermedad y otros motivos pagados, así como el tiempo no trabajado por estar afectado por una regulación de empleo; tampoco se incluye el tiempo invertido en desplazamientos al o desde el lugar de trabajo ni las interrupciones para las comidas superiores a una hora."
+    },
+    {
+     "kind": "definition",
+     "text": "Horas de trabajo habituales: Tiempo semanal en horas que, por norma general, se dedica al empleo principal. Si se hacen horas extraordinarias de forma habitual, también se incluirán como horas habituales. No se incluye el tiempo empleado en desplazarse al o desde el lugar de trabajo ni las interrupciones para comer superiores a una hora."
+    },
+    {
+     "kind": "definition",
+     "text": "Incapacidad laboral permanente (situación autopercibida/autodeclarada): Personas que declaran que se encuentran indefinidamente incapacitadas, tanto si han trabajado o no anteriormente e independientemente de si reciben una pensión por incapacidad."
+    },
+    {
+     "kind": "definition",
+     "text": "Jubilado (situación autopercibida/autodeclarada): Persona que declaran no trabajar y disfrutar de una pensión de jubilación vitalicia o retiro, obtenidos por su actividad económica anterior al cesar en el trabajo a causa de su edad."
+    },
+    {
+     "kind": "definition",
+     "text": "Métodos de búsqueda de empleo activos.: Se consideran activos los siguientes métodos de búsqueda de empleo: - Haberse puesto en contacto con una Oficina Pública de empleo con alguno de los siguientes fines: inscribirse con el fin de encontrar empleo, informarse de posibles ofertas de empleo y por haber recibido una propuesta de trabajo de la oficina. - Haberse puesto en contacto con una oficina privada de empleo o se ha apuntado a una bolsa de trabajo - Haber solicitado empleo a directamente al empresario o presentado su currículum - Haber buscado empleo a través de amigos, parientes o un sindicato - Haber puesto o haber contestado algún anuncio u oferta de empleo (incluido Internet) - Haber mirado o escuchado algún anuncio u oferta de empleo (incluido Internet) - Haber buscado terrenos, locales o material para establecerse por su cuenta - Haber buscado financiación o haber realizado gestiones para obtener permisos o licencias para establecerse por su cuenta - Haber realizado un examen o una entrevista de trabajo"
+    },
+    {
+     "kind": "definition",
+     "text": "Métodos de búsqueda de empleo no activos.: Se consideran no activos los siguientes métodos de búsqueda de empleo: 1.- Se ha puesto en contacto con una Oficina Pública de empleo con alguno de los siguientes fines: -Renovar o actualizar la inscripción -Otros motivos distintos de: inscribirse con el fin de encontrar empleo, informarse de posibles ofertas de empleo, haber recibido una propuesta de trabajo de la oficina y Renovar o actualizar la inscripción 2.- Espera los resultados de una solicitud de trabajo 3.- Espera los resultados de una oposición 4.- Espera la llamada de una Oficina Pública de empleo 5.- Otros métodos"
+    },
+    {
+     "kind": "definition",
+     "text": "Nacionalidad: Vínculo jurídico particular entre un individuo y su Estado, adquirido mediante nacimiento, naturalización, declaración, opción, matrimonio y otras fórmulas acordes con la legislación nacional."
+    },
+    {
+     "kind": "definition",
+     "text": "Ocupados: Los ocupados son todas aquellas personas de 16 años o más que, según los criterios OIT, durante la semana de referencia tuvieron un empleo por cuenta ajena, asalariado, o ejercieron una actividad por cuenta propia, trabajadores por cuenta propia. En relación a este empleo o actividad, pudieron haberse encontrado en la semana de referencia: - trabajando al menos una hora en el citado período a cambio de una remuneración, salario, beneficio empresarial o ganancia familiar, etc., o - ausentes del mismo pero con un fuerte vínculo con dicho empleo."
+    },
+    {
+     "kind": "definition",
+     "text": "Ocupados (situación autopercibida/autodeclarada): Los ocupados son todas aquellas personas de 16 años o más que, durante un período de referencia dado (semana de referencia, período actual...) declararon tener un empleo por cuenta ajena, asalariado, o ejercieron una actividad por cuenta propia, trabajadores por cuenta propia."
+    },
+    {
+     "kind": "definition",
+     "text": "Parados: Parados son todas aquellas personas de 16 años o más que, según los criterios OIT, durante la semana de referencia, se encontraran en las tres situaciones siguientes simultáneamente: a) sin trabajo, es decir, no tenían un empleo asalariado o por cuenta propia, b) disponibles para trabajar, es decir, disponibles para un empleo como asalariado o un empleo por cuenta propia dentro de las dos semanas posteriores a la semana de referencia, c) buscando activamente un trabajo durante el mes precedente al domingo de la semana de referencia. Este último requisito no se precisa en el caso de haber encontrado un empleo al que se incorporará dentro de los tres meses posteriores a la semana de referencia."
+    },
+    {
+     "kind": "definition",
+     "text": "Parados (situación autopercibida/autodeclarada): Parados son todas aquellas personas de 16 años o más que, durante un período de referencia dado (semana de referencia, período actual...), declararon encontrarse desempleados o buscando un empleo."
+    },
+    {
+     "kind": "definition",
+     "text": "Perceptores de ingresos: Comprende a todas aquellas personas que: - Están ocupadas o - Están jubiladas o prejubiladas o cobran otro tipo de pensión o - Perciben algún tipo de prestación o subsidio por desempleo"
+    },
+    {
+     "kind": "definition",
+     "text": "Población activa o activos: La población activa comprende las personas ocupadas y paradas durante la semana de referencia, según los criterios OIT."
+    },
+    {
+     "kind": "definition",
+     "text": "Población inactiva o inactivos: Abarca a todas las personas de 16 o más años, no clasificadas como ocupadas ni paradas ni población contada aparte durante la semana de referencia, según los criterios OIT."
+    },
+    {
+     "kind": "definition",
+     "text": "Población residente: Se define como población residente en un determinado ámbito geográfico a aquellas personas que en la fecha de referencia tienen establecida su residencia habitual en el mismo."
+    },
+    {
+     "kind": "definition",
+     "text": "Sexo: El sexo se refiere al sexo biológico de la persona. Según la OMS, el \"sexo\" hace referencia a las características biológicas y fisiológicas que definen a hombres y mujeres, mientras que el \"género\" se refiere a los roles, conductas, actividades y atributos construidos socialmente que una cultura determinada considera apropiados para hombres y mujeres. De acuerdo con esta descripción, la OMS considera que \"hombre\" y \"mujer\" son categorías de sexo, mientras que \"masculino\" y \"femenino\" son categorías de género."
+    },
+    {
+     "kind": "definition",
+     "text": "Situación en relación con la actividad económica: Se refiere a la situación en que queda clasificada cada persona según su relación con la actividad económica: activo (ocupado o parado) o inactivo (jubilado, estudiando, incapacitado para trabajar, etc.), basada en los criterios OIT."
+    },
+    {
+     "kind": "definition",
+     "text": "Situación principal autopercibida/autodeclarada en relación con la actividad económica.: Se refiere a la situación principal en que se clasificaría cada persona según la propia percepción de su relación con la actividad económica: ocupado, parado, jubilado, estudiante, incapacitado para trabajar, dedicado a las labores del hogar u otras situaciones."
+    },
+    {
+     "kind": "definition",
+     "text": "Situación profesional: La definición se basa en la resolución de la OIT relativa a la Clasificación Internacional de la Situación en el Empleo (15ª CISE, 1993). Las dos dimensiones que son esenciales para el concepto de la situación profesional son el riesgo económico y la autoridad. La distinción básica es la existente entre los asalariados y los trabajadores por cuenta propia. Los asalariados son todos los trabajadores que tienen el tipo de empleo definido como empleo remunerado: empleos en los que los titulares tienen contratos de trabajo implícitos o explícitos (orales o escritos), por los que reciben una remuneración básica que no depende directamente de los ingresos de la unidad para la que trabajan (esta unidad puede ser una corporación, una institución sin fines de lucro, una unidad gubernamental o un hogar). Algunos o todos los instrumentos, bienes de capital, sistemas de información y/o locales utilizados por los titulares son propiedad de terceras personas, y los titulares pueden trabajar bajo la supervisión directa o de acuerdo con directrices estrictas establecidas por el propietario o las personas empleadas por éste. (Las personas con empleo asalariado se remuneran habitualmente con sueldos u salarios, pero también pueden remunerarse por medio de comisiones de ventas, pagos a destajo, primas o pagos en especie tales como comida, habitación o formación).. Los empleos por cuenta propia son aquellos empleos en los que la remuneración depende directamente de los beneficios (o del potencial para realizar beneficios) derivados de los bienes y servicios producidos (en estos empleos se considera que el consumo propio forma parte de los beneficios). Los trabajadores por cuenta propia toman las decisiones operacionales que afectan a la empresa, o delegan tales decisiones, pero mantienen la responsabilidad del bienestar de la empresa. (En este contexto, la empresa incluye a las operaciones de una única persona.) Los trabajadores asalariados con un trabajo/contrato de duración determinada son los empleados cuyo trabajo principal terminará transcurrido un período de tiempo determinado por anticipado, o después de un período de tiempo no conocido por anticipado, pero definido mediante criterios objetivos, como la conclusión de una tarea o del período de ausencia del trabajador al que se está sustituyendo de forma temporal."
+    },
+    {
+     "kind": "definition",
+     "text": "Subempleo por insuficiencia de horas: El subempleo se define como el conjunto de ocupados que desea trabajar más horas, que está disponible para hacerlo y cuyas horas efectivas de trabajo en la semana de referencia son inferiores a las horas semanales que habitualmente trabajan los ocupados a tiempo completo en la rama de actividad en la que el subempleado tiene su empleo principal."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa de actividad: La tasa de actividad se define como el cociente entre el total de activos y la población de 16 y más años."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa de (a)salarización: Es el cociente entre el número de asalariados y el número total de ocupados."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa de empleo: Es el cociente entre el total de ocupados y la población de 16 y más años."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa de paro: Es el cociente entre el número de parados y el de activos. Se calcula para ambos sexos y para cada uno de ellos por separado."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa de temporalidad: Es el cociente entre el número de asalariados con contrato temporal y el número total de asalariados."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa de trabajo a tiempo parcial: Es el cociente entre el número de ocupados a tiempo parcial y el número total de ocupados."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa específica de actividad: La tasa específica de actividad para un intervalo de edad determinado es el cociente entre el número de activos de esas edades y la población correspondiente al intervalo. Ti (actividad) = Ai/ Pi, i >= 16 [i,i + k) intervalo de edad de amplitud k Ti= tasa de actividad específica del intervalo [i,i + k) Ai= número de activos en el intervalo [i,i + k) Pi= población en el intervalo [i,i + k)"
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa específica de empleo: La tasa específica de empleo para un intervalo de edad determinado es el cociente entre el número de ocupados de esas edades y la población correspondiente al intervalo. Ti(empleo) = Oi/ Pi, i >= 16 [i,i + k) intervalo de edad de amplitud k Ti= tasa de empleo específica del intervalo [i,i + k) Oi= número de ocupados en el intervalo [i,i + k) Pi= población en el intervalo [i,i + k)"
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa específica de paro: La tasa específica de paro para un intervalo de edad determinado, es el cociente entre los parados de edades comprendidas entre los extremos del intervalo y los activos de dicho intervalo. Ti(paro) = Di/ Ai, i <= 16 [i, i+k) intervalo de edad de amplitud k Ti= tasa de paro específica del intervalo [i,i + k) Di= número de parados en el intervalo [i,i + k) Ai= número de activos en el intervalo [i,i + k)"
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa global de actividad: Es el cociente entre el número total de activos y la población total. Se calcula para ambos sexos y para cada uno de ellos por separado."
+    },
+    {
+     "kind": "definition",
+     "text": "Tasa global de empleo: Es el cociente entre el número total de ocupados y la población total. Se calcula para ambos sexos y para cada uno de ellos por separado."
+    },
+    {
+     "kind": "definition",
+     "text": "Tipo de jornada: La jornada semanal habitual en el trabajo puede ser a tiempo completo o a tiempo parcial. La distinción se basa en la apreciación del entrevistado, si bien hay que tener en cuenta que el trabajo a tiempo parcial siempre debe ser igual o inferior a 35 horas habituales semanales y el trabajo a tiempo completo ha de ser igual o superior a 30 horas habituales a la semana."
+    },
+    {
+     "kind": "definition",
+     "text": "Tipo de contrato o relación laboral: Un contrato o relación laboral puede ser indefinido o temporal. 1. Si no existen criterios objetivos para la finalización de un contrato o relación laboral, éste debe ser considerado como indefinido, incluso si se desarrollan solo durante determinados períodos del año pero con la seguridad de que se repetirá cada año (fijos -discontinuos). En el caso de asalariados que trabajan a domicilio, como puedan ser las asistentas externas, profesores particulares, masajistas, peluqueras, etc. y que se desplazan al domicilio del que recibe el servicio se tendrá en cuenta lo siguiente: - Si el asalariado trabaja en una sola vivienda y se ha acordado una duración fija o una fecha de finalización, se considerará que el tipo de contrato o relación laboral es temporal. - Si trabaja en varias viviendas o no se ha acordado una duración fija o una fecha de finalización se considerará que el contrato es indefinido. Se tendrán en cuenta las situaciones laborales sin contrato. Se considerarán asimismo, dentro de los contratos temporales, los del Programa de Fomento del Empleo Agrario (antes Plan de Empleo Rural) y los creados en virtud de los convenios de colaboración entre el INEM y demás organismos públicos. 2. Con carácter general, se puede definir un empleo como temporal cuando el fin de la relación laboral o del contrato queda determinado por condiciones objetivas, tales como la expiración de cierto plazo, la realización de una tarea determinada, la reincorporación de un empleado al que se había reemplazado temporalmente, la realización de un período de prácticas o formación o la sustitución de la parte de trabajo no desarrollada por los parcialmente jubilados. En el caso de un contrato de trabajo de duración limitada, las condiciones correspondientes para su terminación se mencionan generalmente en el contrato."
+    },
+    {
+     "kind": "definition",
+     "text": "Trabajadores por cuenta propia: Aquellas personas que llevan su propia empresa o ejercen por su cuenta y con autonomía una profesión liberal, para lo cual pueden a su vez contratar empleados a los que remuneran mediante un sueldo."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda familiar principal: Una vivienda familiar se considera principal cuando es utilizada toda o la mayor parte del año como residencia habitual"
+    },
+    {
+     "kind": "definition",
+     "text": "Jubilado: Persona que no trabaja y disfruta de una pensión de jubilación vitalicia o retiro, obtenidos por su actividad económica anterior al cesar en el trabajo a causa de su edad."
+    },
+    {
+     "kind": "definition",
+     "text": "Provincia: La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado. Cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Unidad estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Viviendas familiares principales en España y personas residentes en las mismas"
+    }
+   ]
+  },
+  {
+   "title": "3.6. Población estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Comprende tanto el conjunto de viviendas familiares en España como todas las personas que residen en las mismas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No se incluyen, pues, los hogares colectivos si bien, las personas que viven en un hogar colectivo y tienen un vínculo con un hogar privado, sí se consideran parte de la población estadística."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los extranjeros se incluyen si van a vivir en España durante más de un año (con excepción de los militares y diplomáticos extranjeros)."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Ambito geográfico",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A efectos de la encuesta constituyen objeto de investigación todas las unidades estadísticas ubicadas en el territorio del estado español."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se facilitan datos tanto a nivel nacional como autonómico o provincial."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Cobertura temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La encuesta de población activa española se publicó por primera vez en 1964, haciendo referencia a algunos trimestres de cada año hasta 1968. Entre 1969 y 1974 fue semestral, y trimestral a partir de 1975. En 1999, la encuesta fue rediseñada como una encuesta continua que proporcionará resultados trimestrales. Desde 2005, la encuesta ofrece, aparte de resultados trimestrales y medias anuales de los cuatro trimestres, resultados anuales de variables de carácter estructural analizadas en una submuestra de la encuesta, distribuida a lo largo de todo el año."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados trimestrales disponibles en formato electrónico se remontan a 1976 en ’Principales resultados’ de la encuesta y a 1987 en ‘Resultados detallados’."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Período base",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El último gran cambio metodológico de la EPA se produjo en el primer trimestre de 2002, momento en el que se modificó la interpretación de la búsqueda activa de empleo. Aparte de esto, en 2021 cambió la consideración de hogar en función del presupuesto del grupo humano que reside en él. Por lo tanto, a partir de ese momento una vivienda puede estar formada por varios hogares."
+    }
+   ]
+  },
+  {
+   "title": "4.1. Unidad de medida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La mayor parte de los datos publicados se presentan en valores absolutos y se miden en miles (personas u horas) salvo los relativos a número medio de horas, que se miden en horas, y los salarios, que se miden en euros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "También se publican datos en porcentajes y tasas."
+    }
+   ]
+  },
+  {
+   "title": "5.1. Período de referencia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "1. Período de referencia de publicación de los resultados de la Encuesta: Trimestres y años (medias anuales, variables submuestra y los módulos ad hoc)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Período de referencia de recogida de la información: La EPA mide la situación de una persona en la semana de referencia (es decir, en la semana anterior a la semana teórica de la entrevista). No obstante, hay preguntas con períodos de referencia especiales, tales como:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "-Los métodos de búsqueda, las peculiaridades de la jornada de trabajo y las relativas a estudios en curso, que se refieren a las cuatro semanas anteriores a la entrevista."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- La disponibilidad para trabajar, que se refiere a las dos semanas posteriores al domingo de la semana de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- La edad del entrevistado o la de inscripción en la oficina de empleo, que se refieren al domingo de la semana de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos referidos al periodo: Trimestral A: 2026 TRI: III"
+    }
+   ]
+  },
+  {
+   "title": "12.1. Necesidades del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Entre los usuarios de la encuesta hay que destacar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ministerios (Economía, Trabajo, Educación, etc.) y otros organismos públicos (Banco de España, Consejo Económico y Social, observatorios, etc.)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Administraciones territoriales (comunidades autónomas, diputaciones provinciales, ayuntamientos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Investigadores y mundo académico"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Empresas e instituciones sin fines de lucro (servicios de estudio de empresas, fundaciones, asociaciones, etc.), sindicatos y organizaciones patronales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Prensa y medios especializados"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Particulares"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bien a través de la vinculación de la EPA con la EFT o bien directamente, son numerosos los usuarios extranjeros tanto institucionales como particulares. Entre los primeros destacan Eurostat, OCDE, Naciones Unidas, FMI, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las necesidades de los distintos usuarios son de amplio espectro, desde el conocimiento de la evolución general del mercado de trabajo (inserción laboral, segmentación del mercado de trabajo, etc.) hasta temas específicos de interés (igualdad de mujeres y hombres, indicadores educativos, etc.)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El mantenimiento de series homogéneas y la medición de la repercusión de los cambios en la encuesta son otros aspectos muy demandados por los usuarios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se satisfacen todas las peticiones relativas a información trimestral o anual siempre que el tamaño de la muestra lo permita."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Satisfacción del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    },
+    {
+     "kind": "paragraph",
+     "text": "No existe encuesta de satisfacción de usuarios específica para la EPA si bien, en la Encuesta de Satisfacción de Usuarios (ESU) se señala el grado de satisfacción de los usuarios del grupo del mercado laboral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las peticiones de datos de la EPA se tratan de manera puntual y se satisfacen en tiempo y forma en su práctica totalidad, siempre que la muestra permita los desgloses solicitados."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Exhaustividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA satisface todos los requerimientos establecidos en la normativa nacional e internacional relacionada con la estadística del mercado de trabajo dirigida a los hogares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La Encuesta de Población Activa se incluye en la Encuesta de Fuerza del Trabajo de la Unión Europea, que se rige por los Reglamentos n º 577/98 del 9 de marzo de 1998 y N º 2257/2003 de 25 de noviembre de 2003 y por los reglamentos de la Comisión N º 1897/2000 7 de septiembre de 2000 y 430/2005 de 15 de marzo de 2005. También cumple los reglamentos correspondientes de los módulos los ad-hoc anuales"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En definitiva, la encuesta proporciona toda la información requerida por los reglamentos, por lo que el ratio de estadísticos europeos disponibles es R1= 100%."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Acuracidad global",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE hace públicos los informes que permiten valorar a los usuarios los problemas asociados a los errores que se presentan en el proceso estadístico, tales como las incidencias del trabajo de campo, las tasas de respuesta, la evaluación de los entrevistadores, los resultados de encuestas de evaluación, etc. Para más información ver “Informe estándar de calidad del producto - Evaluación de la calidad – Acuracidad” y ver también “Evaluación de calidad de la EPA” ."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Normalmente, por las características intrínsecas de la EPA, se obtiene una menor respuesta relativa de los colectivos más difíciles de encontrar en un domicilio estable. Así, por ejemplo, la muestra de personas de edad avanzada está sobrerrepresentada en la muestra; las personas de nacionalidad española también responden en mayor proporción que los extranjeros, etc. La aplicación de técnicas de calibrado a partir de 2005 ha solucionado, en buena parte, este problema"
+    }
+   ]
+  },
+  {
+   "title": "13.2. Errores de muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los coeficientes de variación de las variables principales se difunden en la publicación de la encuesta así como en los correspondientes informes de calidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El indicador de errores de muestreo referido a las estimaciones del cuarto trimestre de 2025 es:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocupados: A1 = 0,32%"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Parados: A1 = 1,84%"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Activos: A1 = 0,25%"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para más detalles, véase el punto de errores de muestreo dentro del apartado de Resultados de la página web de la EPA ."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Errores ajenos al muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El indicador asociado a la no respuesta por unidades en el cuarto trimestre de 2025 es A4=21,25%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para más información en relación con la valoración de los errores ajenos al muestreo se remite al usuario interesado al ya citado informe anual de evaluación de la encuesta."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparabilidad geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El uso de las definiciones de la Organización Internacional del Trabajo (OIT) y la estricta aplicación de las definiciones y conceptos de la Encuesta de Fuerza de Trabajo de la Unión Europea, que se recoge en los reglamentos, permite comparar los resultados de la EPA desagregados territorialmente por Comunidades Autónomas y Provincias, con los de encuestas similares de otros países."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparabilidad temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA española se llevó a cabo por primera vez en el 2º trimestre de 1964. Hasta el 2º trimestre de 1976, la encuesta se sometió a diferentes cambios (en el diseño, la periodicidad,...). Hay una ruptura en la serie entre el 2º y 3er trimestre de 1976. Desde 1964 hasta el 2º trimestre 1976 sólo están disponibles los datos publicados en papel."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde el tercer trimestre de 1976 pueden considerarse homogéneos los principales indicadores ya que los antecedentes metodológicos básicos han sido los mismos a pesar de los cambios ocurridos en la encuesta a lo largo de más de 40 años. Asimismo, se han proporcionado enlaces para las principales variables cuando los cambios metodológicos implementados han producido rupturas en las series."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las series trimestrales de ocupados son comparables desde el tercer trimestre de 1976. Las series de parados, activos y personas fuera del mercado laboral, debido al cambio en la definición de paro que tuvo lugar en 2001, son comparables desde el primer trimestre de ese año (2001)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tanto el indicador asociado a la longitud de las series temporales comparables para el cuarto trimestre de 2025 es:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocupados: CC2 = 198"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Parados: CC2 = 100"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Activos: CC2 = 100"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Personas fuera del mercado laboral: CC2 = 100."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las bases de datos de Internet del INE difunden las series trimestrales de datos a partir del tercer trimestre de 1976"
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherencia - cruce de sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA sigue los conceptos y definiciones establecidos por la Organización Internacional del Trabajo y la Oficina Europea de Estadística (EUROSTAT). Existes otras fuentes de información sobre el mercado de trabajo en España, como la afiliación de trabajadores a la Seguridad Social o el número de parados registrados en los servicios públicos de empleo, a partir de las cuales se ofrecen estimaciones alternativas de la ocupación y del paro, respectivamente. Los resultados de estas fuentes de origen administrativo difieren de los obtenidos por la EPA, como consecuencia de su distinta naturaleza y de la metodología aplicada en cada caso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No obstante, las estimaciones de empleo son generalmente consistentes con los datos de los registros de la seguridad social, una vez que las diferencias entre ambas fuentes se tienen en cuenta. Normalmente, las estimaciones de la EPA ofrecen un mayor nivel de ocupados. Ello es coherente con los conceptos aplicados en la encuesta, dado que la ocupación en la EPA trata de medirse de forma exhaustiva (haber trabajado una hora en la semana de referencia es suficiente para ser clasificado como ocupado) y sin embargo, no todas las personas que han trabajado unas pocas horas se encuentran afiliadas a la Seguridad Social."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El cambio metodológico de 2005 mejoró la medición de empleos de pocas horas a la semana. Ello supuso un incremento en la estimación del número de ocupados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La comparación entre cifras del paro registrado y el paro estimado por la encuesta, si bien proporcionan un patrón similar de la evolución en el tiempo, ofrece discrepancias considerables en las estimaciones totales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estas discrepancias son debidas fundamentalmente a las diferentes definiciones asociadas al paro registrado (Orden Ministerial de 11de marzo de 1985 - B.O.E. de 14/3/85) y al paro EPA (Definiciones y conceptos OIT/ Eurostat)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para más detalle, remitimos al apartado de Comparación de datos de empleo y paro en la carpeta Análisis y estudios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El uso de los diversos resultados proporcionados por las distintas fuentes estadísticas no indica un problema de coherencia, sino que más bien presenta mediciones de la realidad desde puntos de vista distintos."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherencia - interna",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las estimaciones de los “Principales indicadores EPA\" tienen completa coherencia interna, ya que se basan en el mismo corpus de microdatos y se calculan utilizando los mismos métodos de estimación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados anuales calculados como la media de los resultados trimestrales por lo tanto son plenamente consistentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En cuanto a las variables de submuestra anual, los datos son reponderados a fin de garantizar la coherencia de los indicadores principales que se obtienen como promedios trimestrales de ocupados, parados y personas fuera del mercado laboral por grupo de edad y el sexo (véase el anexo 1 de Reg.430/2005). Las cifras totales de empleo, paro, personas fuera del mercado laboral y la población extranjera al nivel NUTS2 (Comunidades Autónomas) son también coherentes con los promedios trimestrales en España."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Revisión de datos - Política",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos son definitivos cuando son publicados por primera vez y no están sujetos a revisión."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Revisión de datos - Práctica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos de la EPA son definitivos desde el momento de la publicación oficial de los mismos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si se detectan errores y los datos deben ser modificados, entonces se añade una nota explicativa junto con la información con el fin de advertir a los usuarios que los datos han sido cambiados. Cuando es posible los usuarios son directamente informados sobre estos errores."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Datos de origen",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Encuesta de Población Activa cubre todo el territorio nacional y aproximadamente el 99% de la población. La encuesta está dirigida a viviendas familiares, y por lo tanto no incluye a las personas que viven en hogares colectivos (hoteles, conventos, cárceles, etc.). La encuesta se lleva a cabo de manera continua, a razón de 5.000 entrevistas por semana. La muestra teórica contiene alrededor de 65.000 viviendas por trimestre. La Encuesta de Población Activa sigue la metodología de la OIT."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tamaño y diseño muestral: La muestra comprende alrededor de 49.000 viviendas entrevistadas cada trimestre - una fracción de muestreo del 0,3 por ciento. La unidad de muestra final es la dirección postal de la vivienda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Marco muestral: El marco de la muestra es el listado de las 32.000 zonas censales (o secciones), en que España se organiza con fines estadísticos y electorales, y el listado de direcciones postales de cada sección. Cada sección censal es una parcela de tierra bien definida con sus fronteras perfectamente reconocibles. El tamaño máximo de cada sección son 2.000 votantes. La muestra está compuesta de 5.010 secciones. Desde el primer trimestre de 2026 se incrementa el número de viviendas principales por sección pasando de 14 a 15 viviendas por sección en todas las provincias, y de 286 a 312 viviendas en las ciudades autónomas de Ceuta y Melilla. A partir del tercer trimestre de 2026 se vuelve a incrementar el número de viviendas principales por sección, hasta las 18 en todas las provincias y 14 en las ciudades autónomas de Ceuta y Melilla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Método de actualización del marco muestral: Cuando se dispone de la información del último censo de población, una actualización completa se lleva a cabo (cada diez años). Cada dos años, se hace una actualización parcial con la información del censo electoral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sistema de rotación: Cada trimestre, se cambian 1/6 de las viviendas. Antes de que las nuevas viviendas sean seleccionadas, se hace una actualización de la sección. El solapamiento entre dos trimestres consecutivos es 5/6 y entre los mismos trimestres de dos años consecutivos es 2/6. Un grupo humano es entrevistada durante seis trimestres consecutivos, como máximo."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frecuencia de la recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA es una encuesta trimestral continua"
+    }
+   ]
+  },
+  {
+   "title": "18.3. Recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Recolección de datos: La primera entrevista de la EPA es una entrevista personal. La segunda y siguientes entrevistas se llevan a cabo mediante entrevistas telefónicas, salvo que no sea posible o la vivienda prefiera la entrevista personal. Todas las entrevistas se llevan a cabo con un ordenador portátil o personal. A partir de 2005, se utiliza un sistema CATI en las sucesivas entrevistas. Desde 2020 se permite cumplimentar la encuesta a través de Internet o CAWI."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Organización de la encuesta: Hay 52 oficinas provinciales en toda España que cuentan con personal permanente que hacen el trabajo de ese territorio en relación con las entrevistas personales. También hay siete centros de entrevista telefónica asistidos por ordenador que cubren toda la muestra en sucesivas entrevistas. Cada semana, se envía la información disponible en cada oficina provincial o centro de entrevista telefónica a la oficina central en Madrid. A partir del tercer trimestre de 2025 se deja de realizar la recogida de muestra adicional del Instituto Gallego de Estadística por resolución del convenio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Duración del trabajo de campo: La mayoría de las entrevistas se llevan a cabo en la semana siguiente a la semana de referencia. Para aquellos hogares ausentes, hay un período máximo de seis semanas para obtener la información."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Validación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se emplea un sistema de depuración en la entrada de datos que detecta errores e inconsistencias. Luego se aplica una segunda depuración en cada centro de recogida y por último, se lleva a cabo una depuración centralizada, en la que se realiza una corrección manual de los errores detectados en las principales variables y una depuración automática del resto de variables."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Compilación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Hasta el año 2001 se han utilizado estimadores de razón tomando como variable auxiliar las cifras de población residente en viviendas familiares principales, deducidas de las \"Estimaciones de la Población actual\" (nowcasts, en base a los datos del censo y las estadísticas vitales y de migración) elaboradas por el Instituto Nacional de Estadística."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A partir de 2002 se aplican técnicas de reponderación a los estimadores de razón con el fin de ajustar las estimaciones de la encuesta a la información procedente de fuentes externas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las variables auxiliares que se utilizan como fuentes externas desde ese momento son:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población de 16 y más años por grupos de edad y sexo a nivel de comunidad autónoma (22 grupos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población de 16 y más años por provincia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población menor de 16 años por grupos de edad y sexo a nivel de comunidad autónoma (6 grupos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población menor de 16 años por provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A partir de 2005, a estas variables auxiliares se le añade:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población de 16 y más años por nacionalidad española o extranjera a nivel de comunidad autónoma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde 2014 se añaden a la reponderación las variables:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Hogares por tamaño del mismo a nivel de comunidad autónoma (5 grupos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población de 16 y más años por grupos de edad y sexo a nivel de provincia (6 grupos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde 2021 los cambios en las variables auxiliares son los siguientes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Para la población total por grupos de edad y sexo a nivel de comunidad autónoma sigue habiendo 28 grupos pero en este caso las personas de 15 años pasan a formar parte del grupo de 16 a 19, para ambos sexos, en vez de pertenecer al de 10 a 14, como hasta 2020."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Por nacionalidad española y extranjera a nivel de comunidad autónoma se considerará la población de 15 y más en vez de la de 16 y más, como hasta 2020."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Para la población total por grupos de edad y sexo por provincia sigue habiendo 8 grupos pero en este caso las personas de 15 años pasan a formar parte del grupo de 16 a 29, para ambos sexos, en vez de pertenecer al de 0 a 14, como hasta 2020."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Como el concepto de hogar ya no es el mismo que el de vivienda en la EPA desde 2021, pues a partir de entonces se basa en el presupuesto común de los miembros que lo componen, para la reponderación se utiliza, en vez de la variable hogar, la variable vivienda por tamaño de la misma a nivel de comunidad autónoma (4 grupos ya que el de cuatro y el de cinco y más definidos en 2014 se unen en uno que recoge los de tamaño de cuatro y más)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En cuanto al tratamiento de las incidencias:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Desde el segundo trimestre de 2020, en segunda y posteriores entrevistas las negativas, ausentes e inaccesibles ya no se imputan asignándoles la información que hubieran dado en la entrevista precedente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Desde el primer trimestre de 2021, las negativas en primera entrevista ya no se sustituyen por otras viviendas de la misma sección."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Ajuste",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Ajustes estacionales: Se empezaron a aplicar a partir del primer trimestre de 2013 para las series de ocupados y de parados"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Metadatos desestacionalizacion 2026.xls"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

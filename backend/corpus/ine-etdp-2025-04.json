@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2025-04",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Abril 2025. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0425.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-04-01",
+  "end": "2025-04-30"
+ },
+ "published_at": "2025-06-19",
+ "retrieved_at": "2026-12-19T15:04:19.015644Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En abril se inscribieron en los registros de la propiedad 185.546 fincas, un 3,5% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas aumentaron un 2,3% respecto a abril de 2024."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Abril 2025. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de abril fue de 185.546, lo que supuso un 3,5% menos que en el mismo mes de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 106.069, con un crecimiento anual del 1,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Abril 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisiones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 87,4% de las compraventas registradas en abril correspondieron a fincas urbanas y el 12,6% a rústicas. En el caso de las urbanas, el 58,6% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas disminuyó un 4,2% en abril en tasa anual, mientras que el de fincas urbanas aumentó un 2,9%. Dentro de estas últimas, las compraventas de viviendas registraron un incremento anual del 2,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Abril 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 93,0% de las viviendas transmitidas por compraventa en abril eran libres y el 7,0% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa aumentó un 2,3% y el de protegidas un 1,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 21,0% de las viviendas transmitidas por compraventa en abril eran nuevas y el 79,0% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 7,2% respecto a abril de 2024 y el de usadas un 1,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Abril 2025"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Rioja (16,7%), Comunidad de Madrid (14,0%) y Región de Murcia (10,5%) registraron en abril las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Canarias (-23,0%), Cantabria (-17,2%) y Castilla y León (-13,8%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron La Rioja (25,2%), Castilla y León (23,5%) y Extremadura (23,2%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Canarias (-19,3%), Illes Balears (-11,0%) y Principado de Asturias (-9,7%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

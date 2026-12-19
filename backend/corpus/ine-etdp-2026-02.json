@@ -1,0 +1,115 @@
+{
+ "id": "ine-etdp-2026-02",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Febrero 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0226.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-02-01",
+  "end": "2026-02-28"
+ },
+ "published_at": "2026-04-23",
+ "retrieved_at": "2026-12-19T15:04:22.100599Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En febrero se inscribieron en los registros de la propiedad 203.513 fincas, un 0,7% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 0,5% respecto a febrero de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Febrero 2026. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de febrero fue de 203.513, lo que supuso un 0,7% más que en el mismo mes de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 117.889, con un aumento anual del 0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Febrero 2026"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 87,6% de las compraventas registradas en febrero correspondieron a fincas urbanas y el 12,4% a rústicas. En el caso de las urbanas, el 57,8% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas disminuyó un 0,8% en febrero en tasa anual, mientras que el de fincas urbanas aumentó un 0,7%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Febrero 2026"
+    }
+   ]
+  },
+  {
+   "title": "Compraventas de viviendas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 93,7% de las viviendas transmitidas por compraventa en febrero eran libres y el 6,3% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa no varió en febrero en tasa anual, mientras que el de protegidas disminuyó un 7,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 23,1% de las viviendas transmitidas por compraventa en febrero eran nuevas y el 76,9% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas descendió un 1,6% respecto a febrero de 2025 y el de usadas un 0,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Febrero 2026"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Castilla y León (17,6%), Aragón (10,6%) y Cataluña (7,9%) registraron en febrero las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, La Rioja (-14,1%), Región de Murcia (-13,2%) y Cantabria (-11,4%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Comunidad Foral de Navarra (18,7%), Canarias (7,9%) y Cataluña (5,7%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Región de Murcia (-14,8%), La Rioja (-12,5%) y Galicia (-12,0%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

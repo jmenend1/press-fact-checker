@@ -1,0 +1,63 @@
+{
+ "id": "eurostat-glossary-employed-person",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Employed person",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Employed_person",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:52.171413Z",
+ "sections": [
+  {
+   "title": "Glossary. Employed person",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "In the context of the Labour force survey (LFS), an employed person is a person aged 15 to 89 (in completed years at the end of the reference week) who, during the reference week, were in one of the following categories:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) persons who during the reference week worked for at least 1 hour for pay or profit, including contributing family workers;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) persons with a job or business who were temporarily not at work during the reference week but had an attachment to their job, where the following groups have a job attachment:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "persons not at work due to holidays, working time arrangements, sick leave, maternity or paternity leave;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "persons in job-related training;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "persons on parental leave, either receiving and/or being entitled to job-related income or benefits, or whose parental leave is expected to be 3 months or less;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "seasonal workers during the off-season, where they continue to regularly perform tasks and duties for the job or business, excluding fulfilment of legal or administrative obligations;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "persons temporarily not at work for other reasons where the expected duration of the absence is 3 months or less;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) persons that produce agricultural goods whose main part is intended for sale or barter."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This definition follows guidelines of the International Labour Organization (ILO)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,321 @@
+{
+ "id": "ine-ipc-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Índice de Precios de Consumo (IPC). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736176802&idp=1254735976607",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2002-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:41.650099Z",
+ "sections": [
+  {
+   "title": "¿Qué es el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo (IPC) es una medida estadística que refleja la evolución de los precios de los bienes y servicios que consume la población residente en viviendas familiares en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El conjunto de bienes y servicios elegidos para la medición conforman lo que se denomina cesta de la compra. Estos se seleccionan teniendo en cuenta el gasto realizado por los hogares en cada uno de ellos. Además, el gasto realizado determina también la importancia de cada artículo de consumo (tanto si es un bien o un servicio) en el cálculo del IPC."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los bienes y servicios adquiridos para el consumo de los hogares se clasifican según la clasificación europea ECOICOP v2."
+    }
+   ]
+  },
+  {
+   "title": "¿Es la inflación lo mismo que el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La inflación -aumento del nivel general de precios de los bienes y servicios que los hogares adquieren para su consumo- se suele considerar como la evolución anual del IPC -es decir, la variación en porcentaje del índice general entre un mes y el mismo mes del año anterior-."
+    }
+   ]
+  },
+  {
+   "title": "¿Es el IPC un índice del coste de la vida?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No. El IPC mide cuánto varían los precios de una cesta fija de bienes y servicios representativa del consumo de los hogares. Por lo tanto, calcula cuánto han aumentado o disminuido los precios de los mismos productos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por el contrario, un índice de coste de la vida no mide evoluciones de precios, sino la variación del gasto necesario para mantener un mismo nivel de vida a lo largo del tiempo. No sigue, por tanto, una misma cesta de productos a lo largo del tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De hecho, si un producto mejora sus prestaciones o su calidad, el IPC debe corregirlo para estimar cuál sería el precio del producto sin esas mejoras. Sin embargo, en un índice de coste de la vida se incluiría en el cálculo el gasto realizado en el producto, independientemente de si es mejor que el que se venía registrando con anterioridad, ya que es necesario para mantener el nivel de vida predeterminado."
+    }
+   ]
+  },
+  {
+   "title": "¿Para qué se utiliza el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC se emplea como referencia para analizar la evolución de los precios y la inflación, para revisar contratos y rentas que incluyen actualización de importes y para tomar decisiones económicas y de política pública, entre otros usos."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se calcula el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC se calcula comparando la variación del precio de una cesta fija de bienes y servicios representativa del consumo de los hogares a lo largo del tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La medición se basa en la recogida mensual de precios y las ponderaciones de los artículos, que se derivan de la estructura de consumo. Esta estructura se establece según los datos de Gasto en Consumo Final Monetario de los Hogares de la Contabilidad Nacional, que se complementan con información de la Encuesta de Presupuestos Familiares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El IPC español se calcula siguiendo estándares internacionales. Sin embargo, puede haber diferencias en algunos aspectos como la composición de la cesta (cada país consume productos distintos), las ponderaciones (según los hábitos de gasto nacionales), la frecuencia de actualización de la base y el tratamiento de ciertos bienes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el IPCA (Índice de Precios de Consumo Armonizado) aplica una metodología común para que los datos sean comparables entre los países de la UE."
+    }
+   ]
+  },
+  {
+   "title": "¿El IPC mide mi experiencia personal de precios?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC mide la experiencia de precios de un hogar medio. Pero no la de un hogar o una persona concreta. El IPC sirve como referencia general y comparable, pero no refleja la trayectoria de precios de cada hogar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al ser un indicador agregado, utiliza una cesta de bienes y servicios representativa del conjunto de la población. Pero cada hogar o persona consume cosas distintas, en cantidades distintas y en momentos distintos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por eso, la inflación individual puede ser mayor o menor que la oficial. Por ejemplo, si una persona o un hogar gasta más en productos que han subido mucho de precio su sensación de encarecimiento será más alta. Pero si su consumo se concentra en bienes cuyos precios apenas cambian, su percepción de encarecimiento será menor."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué se entiende por IPC general y subyacente?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC general refleja el aumento promedio de los precios considerando todos los componentes, incluidos los más volátiles como la energía y los alimentos no elaborados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa subyacente, en cambio, excluye esos elementos más inestables porque pueden oscilar por factores externos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por eso, la inflación subyacente se utiliza para analizar la tendencia más estructural y persistente de los precios, mientras que la inflación general muestra el impacto inmediato y total de las variaciones de precios sobre el consumidor."
+    }
+   ]
+  },
+  {
+   "title": "¿En qué se diferencian el indicador adelantado del IPC y el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La diferencia principal está en el momento de publicación y el grado de precisión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El indicador adelantado es una estimación provisional que se publica a finales del mes de referencia. Se calcula con información parcial y sirve para ofrecer una primera señal rápida sobre la evolución de la inflación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por todo ello, puede diferir del dato definitivo del IPC, que se publica a mitad del mes siguiente. El IPC se calcula con todos los datos completos y depurados, y es el dato oficial final."
+    }
+   ]
+  },
+  {
+   "title": "¿Cuándo se realizan los cambios de base en el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Cada cinco años se realiza un cambio de base, en el que se revisa toda la cesta de la compra del IPC, dando de baja los artículos que ya no se consumen e incorporando aquellos que han alcanzado un determinado umbral dentro del gasto de los hogares (cifrado en un 0,3 por mil del total)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De esta manera, el IPC se adapta a los cambios en los hábitos de consumo de los hogares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el cambio de base, además, se revisa la muestra de establecimientos en los que se toman precios, se revisan las ponderaciones o pesos de cada artículo en la cesta de la compra y se incluyen modificaciones metodológicas, si son necesarias para mejorar la fiabilidad del IPC."
+    }
+   ]
+  },
+  {
+   "title": "¿Cuándo se incluyen productos nuevos en la cesta del IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Si se detecta que un artículo gana protagonismo de forma rápida y notoria en la cesta del IPC, su incorporación se puede realizar en las actualizaciones anuales del IPC, que se realizan en el mes de enero. En enero de cada año también se revisan las ponderaciones de los artículos en base a la más reciente información sobre su importancia relativa en la cesta del IPC."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo y cuándo se recogen los precios para calcular el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La recogida de precios de los artículos se realiza tanto en provincias como en los servicios centrales, mediante visita personal de los agentes del INE a los establecimientos en fechas determinadas. Y también por teléfono, fax, correo electrónico, catálogo o Internet en algunos artículos centralizados (tarifas, energía, etc.)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la recogida en establecimientos el agente anota los precios efectivos de venta al público con pago al contado. Cada establecimiento es visitado por un solo entrevistador, excepto los hipermercados y las grandes superficies. No se recogen precios de artículos defectuosos, liquidaciones o saldos. Pero sí los de artículos rebajados y en oferta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En general, la recogida de los precios se realiza durante las tres primeras semanas de cada mes. Los artículos perecederos se recogen hasta tres veces al mes, porque varían más rápido, mientras que el resto de los artículos se recoge una vez, salvo los trimestrales, que se recogen cada tres meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La recogida de artículos centralizados se puede extender hasta el final del mes."
+    }
+   ]
+  },
+  {
+   "title": "¿El IPC recoge precios online?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Sí. El IPC incorpora precios obtenidos directamente de páginas web mediante la técnica de webscraping. La extracción puede ser completa (se extrae toda la información de la web) o selectiva (solo de productos equivalentes a los del IPC tradicional)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se toman precios online de apartamentos turísticos, transporte de pasajeros, juegos de azar y alquiler de vehículos sin conductor."
+    }
+   ]
+  },
+  {
+   "title": "¿El IPC se revisa?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC no revisa los datos una vez publicados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos del Indicador Adelantado si pueden variar respecto al dato final del IPC. Pero éste último no se revisa."
+    }
+   ]
+  },
+  {
+   "title": "¿Cuánta gente trabaja para elaborar el IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el IPC trabajan unos 200 entrevistadores-encuestadores en toda España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, en cada provincia hay un inspector de entrevistadores y un inspector de encuesta. Estas dos últimas categorías no trabajan necesariamente a tiempo completo en el IPC."
+    }
+   ]
+  },
+  {
+   "title": "¿Como se calculan las repercusiones mensuales de un grupo/clase/rúbrica/subclase?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se calculan con esta fórmula:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Índice mes actual subclase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Índice mes anterior subclase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Índice del mes anterior del IPC general"
+    },
+    {
+     "kind": "paragraph",
+     "text": "×"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ponderación subclase %"
+    }
+   ]
+  },
+  {
+   "title": "¿Cuál es la muestra de viviendas que usa el IPC en la rúbrica alquiler de vivienda ?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La muestra nacional del IPC de vivienda en alquiler es de unas 5.500 viviendas."
+    }
+   ]
+  },
+  {
+   "title": "¿Dónde puedo encontrar los resultados del IPC?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE difunde resultados mensuales y medias anuales del IPC en múltiples niveles de detalle funcional: índice general, grupos, subgrupos, clases, subclases, además de rúbricas y grupos especiales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En cuanto a la desagregación geográfica, el IPC se publica para el ámbito nacional y por comunidades y ciudades autónomas y provincias, tanto en series mensuales como en medias anuales. Los datos de las comunidades autónomas y provincias se publican hasta el nivel de subgrupo, incluyendo además las rúbricas para las comunidades autónomas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se pueden consultar todos los datos en: https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y las ponderaciones en: Ponderaciones base 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, en el apartado El IPC en un clic se pueden actualizar importes con el IPC general para periodos comprendidos desde marzo de 1954, calcular variaciones hasta el último dato publicado y descargar certificados."
+    }
+   ]
+  },
+  {
+   "title": "¿Cuál es la diferencia entre el IPC y el IPCA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC (Índice de Precios de Consumo) y el IPCA (Índice de Precios de Consumo Armonizado) se elaboran de forma muy similar y, en España, el IPCA se obtiene a partir de la información utilizada para calcular el IPC. Sin embargo, existen dos diferencias metodológicas que hacen que sus resultados no sean exactamente iguales:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El concepto de consumo nacional frente a interior. El IPC calcula sus ponderaciones a partir del gasto en consumo de los hogares residentes en España que realizan tanto en territorio español como fuera de él. Por su parte, las ponderaciones del IPCA se obtienen a partir del gasto que realizan los hogares residentes y no residentes exclusivamente dentro del territorio español. Por tanto, las estructuras de ponderaciones de ambos indicadores son diferentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tratamiento del vestido y el calzado. Se trata de productos estacionales, que desaparecen cuando no están en temporada. El IPC y el IPCA aplican métodos distintos para tratar estos productos cuando dejan de estar disponibles temporalmente en el mercado, lo que puede generar diferencias en los resultados"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para más detalle, pinche aquí."
+    }
+   ]
+  },
+  {
+   "title": "Cálculo de variaciones, Actualización de importes y Certificados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC en un clic"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

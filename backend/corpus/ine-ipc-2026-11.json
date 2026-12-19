@@ -1,0 +1,119 @@
+{
+ "id": "ine-ipc-2026-11",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Noviembre 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC1126.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-11-01",
+  "end": "2026-11-30"
+ },
+ "published_at": "2026-12-15",
+ "retrieved_at": "2026-12-19T15:04:03.147933Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de noviembre se situó en el 4,0%, nueve décimas por debajo de la registrada en octubre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó cinco décimas, hasta el 2,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del -0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 4,1%, ocho décimas por debajo del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Noviembre 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de noviembre fue del 4,0%, nueve décimas inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su repercusión a la baja en la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual disminuyó casi cuatro puntos, hasta el 6,5%. Este comportamiento se debió a los precios de los combustibles y lubricantes para vehículos personales, que bajaron frente a la subida en noviembre de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que situó su variación anual en el -1,5%, lo que supuso más de tres puntos por debajo de la del mes pasado. Este descenso fue debido a que los precios aumentaron menos que en el mismo mes del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Restaurantes y servicios de alojamiento, cuya tasa anual descendió cuatro décimas, hasta el 4,4%. Esta evolución se debió a que las bajadas de los precios de los servicios de alojamiento fueron mayores que en noviembre del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) disminuyó cinco décimas respecto a octubre, y se situó en el 2,6%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En noviembre la tasa mensual del IPC general fue del -0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión negativa en la variación mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una tasa del -3,0% y una repercusión de -0,483, debida a la bajada de los precios de los combustibles y lubricantes para vehículos personales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Restaurantes y servicios de alojamiento, con una variación del -0,8%, a causa de la bajada de los precios de los servicios de alojamiento. Este grupo repercutió -0,143 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividades recreativas, deporte y cultura, con una tasa mensual del -1,2% y una repercusión de -0,084, consecuencia del descenso de precios de los paquetes turísticos."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en noviembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Castilla-La Mancha presentó la tasa más elevada (4,4%) y Aragón y Andalucía las más bajas (3,8% ambas)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de noviembre la tasa de variación anual del IPCA se situó en el 4,1%, ocho décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del -0,8%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

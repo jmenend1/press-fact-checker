@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-07",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Julio 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0724.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-07-01",
+  "end": "2024-07-31"
+ },
+ "published_at": "2024-09-26",
+ "retrieved_at": "2026-12-19T15:04:14.838572Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En julio se inscribieron en los registros de la propiedad 191.192 fincas, un 12,2% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas aumentaron un 19,4% respecto a julio de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Julio 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de julio fue de 191.192, lo que supuso un 12,2% más que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 108.003, con un aumento anual del 17,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Julio 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 87,8% de las compraventas registradas en julio correspondieron a fincas urbanas y el 12,2% a rústicas. En el caso de las urbanas, el 60,4% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas aumentó un 16,2% en julio en tasa anual y el de fincas urbanas un 17,8%. Dentro de estas últimas, las compraventas de viviendas registraron un aumento anual del 19,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Julio 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 92,1% de las viviendas transmitidas por compraventa en julio eran libres y el 7,9% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa aumentó un 18,6% y el de protegidas un 29,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 19,7% de las viviendas transmitidas por compraventa en julio eran nuevas y el 80,3% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 38,6% respecto a julio de 2023 y el de usadas un 15,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Julio 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Comunidad Foral de Navarra (46,9%), Cantabria (23,4%) y Extremadura (21,1%) registraron las tasas anuales de variación más elevadas en julio en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Comunidad de Madrid (1,3%), Illes Balears (2,3%) y Andalucía (8,8%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Comunidad Foral de Navarra (42,3%), Cantabria (32,1%) y La Rioja (31,6%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Illes Balears (-2,5%) registró el único descenso."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

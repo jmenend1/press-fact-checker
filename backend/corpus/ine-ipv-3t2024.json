@@ -1,0 +1,78 @@
+{
+ "id": "ine-ipv-3t2024",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda (IPV). Base 2015. Tercer trimestre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPV3T24.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-07-01",
+  "end": "2024-09-30"
+ },
+ "published_at": "2024-12-05",
+ "retrieved_at": "2026-12-19T15:04:06.351199Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del Índice de Precios de Vivienda se situó en el 8,1%"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la vivienda nueva fue del 9,8%, y la de segunda mano del 7,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda subieron un 2,8% respecto al trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda (IPV). Base 2015. Tercer trimestre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda (IPV) en el tercer trimestre de 2024 aumentó 0,3 puntos, y se situó en el 8,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, la tasa anual de la vivienda nueva bajó 1,4 puntos, hasta el 9,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, la variación de la vivienda de segunda mano se situó en el 7,9%, con un aumento de 0,6 puntos respecto a la registrada el trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución trimestral de los precios de vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación trimestral del IPV general en el tercer trimestre fue del 2,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, tanto los precios de la vivienda nueva como los de vivienda de segunda mano aumentaron un 2,8% en el tercer trimestre de 2024 respecto al segundo."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda presentaron tasas anuales positivas en todas las comunidades en el tercer trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mayores subidas de precios se produjeron en Comunidad Foral de Navarra (10,7%), Andalucía (10,6%) y Aragón (10,3%). Y las menores, en Illes Balears (5,8%), Cataluña (6,8%), Principado de Asturias y Castilla-La Mancha (ambas 6,9%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

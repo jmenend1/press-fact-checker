@@ -1,0 +1,239 @@
+{
+ "id": "ine-epa-1t2026",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Encuesta de Población Activa (EPA). Primer trimestre 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/EPA1T26.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ "published_at": "2026-04-28",
+ "retrieved_at": "2026-12-19T15:03:55.551574Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de ocupados disminuyó en 170.300 personas respecto al trimestre anterior y se situó en 22.293.000. En términos desestacionalizados la tasa de variación trimestral fue del 0,43%. El empleo creció en 527.600 personas en los 12 últimos meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El paro subió en 231.500 personas, hasta 2.708.600. En términos desestacionalizados descendió un 0,40%. En los 12 últimos meses se redujo en 80.600 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de paro fue del 10,83% este trimestre, 90 centésimas más que en el anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de activos creció en 61.200, hasta 25.001.600. En el último año aumentó en 447.000 personas."
+    }
+   ]
+  },
+  {
+   "title": "Encuesta de Población Activa (EPA). Primer trimestre 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de ocupados disminuyó en 170.300 personas en el primer trimestre de 2026 y se situó en 22.293.000. La tasa de variación trimestral fue del -0,76%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sexo, el empleo se redujo este trimestre en 80.100 hombres y en 90.200 mujeres. Por nacionalidad, bajó en 111.300 entre los españoles -incluye doble nacionalidad- y en 59.000 entre los extranjeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sectores, la ocupación aumentó en la Industria (28.100 más), la Construcción (17.500) y la Agricultura (12.500). Y bajó en los Servicios (228.400 menos). Estas diferencias se han calculado de acuerdo con la clasificación CNAE 2009 (ver apartado Revisiones y actualización de datos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El empleo a tiempo completo disminuyó en 116.500 personas y el de tiempo parcial en 53.800. Por su parte, el número de asalariados bajó en 102.900 -los que tenían contrato indefinido se redujeron en 17.600 y los de contrato temporal en 85.400-. El número de trabajadores por cuenta propia descendió en 68.600 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El empleo privado bajó este trimestre en 191.400 personas, hasta 18.630.500, mientras que el empleo público aumentó en 21.100, hasta 3.662.500."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los 12 últimos meses el empleo aumentó en 527.600 personas (un 2,42%), con incrementos de 313.200 hombres y 214.400 mujeres. Por sectores, el mayor crecimiento se dio en los Servicios (253.800 ocupados más) -esta diferencia se ha calculado de acuerdo con la clasificación CNAE 2009 (ver apartado Revisiones y actualización de datos)-."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El empleo a tiempo completo subió en 567.600 personas en los 12 últimos meses, mientras que el empleo a tiempo parcial disminuyó en 40.000. Por su parte, el empleo asalariado indefinido aumentó en 539.700 personas y el temporal en 17.200."
+    }
+   ]
+  },
+  {
+   "title": "Desempleo y tasa de paro",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de parados subió este trimestre en 231.500 personas, hasta 2.708.600. La variación trimestral del desempleo fue del 9,34%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de paro aumentó 90 centésimas y se situó en el 10,83%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sexo, el número de hombres en paro creció en 94.500 este trimestre y el de mujeres en 137.000. La tasa de paro femenina subió 1,11 puntos -hasta el 12,35%- y la masculina en 71 centésimas -hasta el 9,47%-."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por nacionalidad, el paro se incrementó entre los españoles -incluye doble nacionalidad- en 106.700 y entre los extranjeros en 124.800."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El desempleo subió este trimestre en los Servicios (162.100 más), la Industria (13.000) y la Agricultura (9.500). Y disminuyó en la Construcción (11.700 menos). Estas diferencias se han calculado de acuerdo con la CNAE 2009 (ver apartado Revisiones y actualización de datos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El paro aumentó en 39.500 entre los que perdieron su empleo hace más de un año y en 19.200 entre las personas que buscan su primer empleo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los 12 últimos meses la cifra total de desempleados se redujo en 80.600 personas (62.200 hombres y 18.400 mujeres menos). La variación anual fue del -2,89%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sectores, el desempleo disminuyó en el último año en la Construcción (22.700 menos), los Servicios (-6.000) y la Industria (-3.900), y casi no varió en la Agricultura (300). Estas diferencias se han calculado de acuerdo con la clasificación CNAE 2009 (ver apartado Revisiones y actualización de datos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el número de parados que ha perdido su empleo hace más de un año bajó en 42.000 y el de parados que buscan su primer empleo en 6.100."
+    }
+   ]
+  },
+  {
+   "title": "Población activa y tasa de actividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población activa creció en 61.200 personas en el primer trimestre de 2026 y se situó en 25.001.600. El número de mujeres activas se incrementó en 46.700 y el de hombres en 14.400."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por nacionalidad, el número de activos disminuyó en el último trimestre en 4.600 entre los españoles, mientras que aumentó en 65.800 entre los extranjeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de actividad bajó ocho centésimas, hasta el 58,86%. La de los españoles descendió también ocho centésimas, hasta el 57,21% y la de los extranjeros se redujo 25 centésimas, hasta el 68,49%. La diferencia entre ambas se debe, fundamentalmente, a la diferente estructura por edades."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, la población activa aumentó en 447.000 personas. La tasa de variación anual fue del 1,82%."
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los hogares con todos sus miembros activos en paro se incrementaron en 78.500 este trimestre, hasta 850.700. Por su parte, los que tenían a todos sus miembros activos ocupados disminuyeron en 121.300 y se situaron en 12.045.000."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los 12 últimos meses el número de hogares con al menos un activo en los que todos los activos están en paro se redujo en 32.200, mientras que los que tienen a todos sus activos ocupados aumentó en 263.200."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas y datos provinciales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El mayor incremento de empleo este trimestre se dio en Canarias (17.000 más). Y el mayor descenso en Cataluña (-46.300)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos relativos, el mayor aumento también se dio en Canarias (1,63%) -las cifras de empleo se presentan, como el resto de los datos EPA, en función de la comunidad autónoma de residencia de los entrevistados, no en función de la ubicación del centro de trabajo-."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En cuanto al paro, la mayor bajada se registró en Canarias (-14.400). Y el mayor incremento en Cataluña (84.400 más)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cantabria (7,49%) registró la tasa de paro más baja este trimestre. Andalucía (14,66%), la más elevada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A nivel provincial, se puede acceder a un resumen de resultados en este documento y a toda la información disponible desde este enlace."
+    }
+   ]
+  },
+  {
+   "title": "Series desestacionalizadas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación trimestral del empleo en términos desestacionalizados fue del 0,43%."
+    }
+   ]
+  },
+  {
+   "title": "Encuesta de Población Activa (EPA). Primer trimestre 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En cuanto a los resultados desestacionalizados de paro, se observó un descenso del 0,40%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El modelo de desestacionalización y las series de empleo y paro figuran en este enlace."
+    }
+   ]
+  },
+  {
+   "title": "Nota sobre la utilización de la nueva CNAE 2025 en la codificación de la EPA",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La adaptación a la nueva clasificación de actividades económicas de la Unión Europea ha provocado una nueva codificación de las variables de la EPA relativas a la rama de actividad a partir del primer trimestre de 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las variables objeto de esta nueva codificación son las siguientes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividad del empleo principal de las personas ocupadas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividad del segundo empleo (ocupados con más de un empleo)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividad en el último empleo (parados e inactivos que han dejado su último empleo hace menos de un año)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La transición de CNAE-2009 a CNAE-2025 implica una redistribución de algunas ramas de actividad entre los grandes sectores económicos. Así, actividades que antes se clasificaban íntegramente dentro de un sector pasan a dividirse entre varios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por ejemplo, la rama Reparación e instalación de maquinaria y equipo, que en la CNAE-2009 se adscribía al sector de la Industria, se reparte en la CNAE-2025 entre la Industria, la Agricultura y los Servicios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De forma similar, las ramas Construcción de edificios, Ingeniería civil y Actividades de construcción especializada dejan de pertenecer exclusivamente al sector de la Construcción y pasan a distribuirse parcialmente entre este sector y el de los Servicios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y determinadas ramas de Servicios, como Almacenamiento y actividades anexas al transporte, Otras actividades profesionales, científicas y técnicas y Actividades administrativas de oficina y otros servicios auxiliares a las empresas, incorporan ahora componentes que se asignan a los sectores de la Industria y de la Construcción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE figura la información completa sobre todos los cambios que provoca la nueva codificación de ramas de actividad."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

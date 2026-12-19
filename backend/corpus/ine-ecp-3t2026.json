@@ -1,0 +1,116 @@
+{
+ "id": "ine-ecp-3t2026",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística Continua de Población (ECP). 1 de octubre de 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-07-01",
+  "end": "2026-10-01"
+ },
+ "published_at": "2026-11-12",
+ "retrieved_at": "2026-12-19T15:04:05.548908Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población de España aumentó en 130.223 personas durante el tercer trimestre de 2026 y se situó en 49.935.642 habitantes a 1 de octubre de 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes fueron la colombiana, la española y la venezolana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunitat Valenciana (0,48%), Comunidad de Madrid (0,46%) y la ciudad autónoma de Melilla (0,36%) experimentaron los mayores aumentos de población."
+    }
+   ]
+  },
+  {
+   "title": "Evolución de la población en el tercer trimestre de 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población residente en España aumentó en 130.223 personas durante el tercer trimestre del año y se situó en 49.935.642 habitantes a 1 de octubre de 2026. Es el valor máximo de la serie histórica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el crecimiento poblacional estimado fue de 435.551 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el último censo de población, a 1 de enero de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Población por nacionalidad y lugar de nacimiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El crecimiento poblacional de España se debió principalmente al incremento de personas nacidas en el extranjero, que representó el 98,8% del crecimiento total. Esta población nacida en el extranjero -de 10.433.091 personas- fue mayor que la de nacionalidad extranjera, debido a los procesos de adquisiciones de nacionalidad española."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el número de extranjeros aumentó en 86.883 personas durante el trimestre, hasta 7.518.237. La población de nacionalidad española creció en 43.340."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tercer trimestre de 2026"
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hogares se situó en 19.953.529 a 1 de octubre de 2026, con un aumento de 69.162 durante el tercer trimestre del año."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución del número de hogares en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el último censo de viviendas, a 1 de enero de 2021."
+    }
+   ]
+  },
+  {
+   "title": "Migraciones exteriores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes durante el tercer trimestre de 2026 fueron la colombiana (con 33.200 llegadas a España), la española (23.600) y la venezolana (19.000)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las nacionalidades más numerosas de los emigrantes fueron la colombiana (con 9.100 salidas), la marroquí (8.900) y la española (7.500)."
+    }
+   ]
+  },
+  {
+   "title": "Población por comunidades y ciudades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Durante el tercer trimestre de 2026 la población creció en todas las comunidades y ciudades autónomas. Los mayores incrementos se dieron en Comunitat Valenciana (0,48%), Comunidad de Madrid (0,46%) y la ciudad autónoma de Melilla (0,36%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,183 @@
+{
+ "id": "ine-etdp-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736171438&idp=1254735576606",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2007-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:44.073885Z",
+ "sections": [
+  {
+   "title": "¿Qué es la ETDP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Es una estadística que proporciona información mensual sobre las transmisiones de derechos de la propiedad inscritas en los Registros de la Propiedad de España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Su objetivo es ofrecer una visión de la evolución del mercado inmobiliario mediante el análisis de las distintas operaciones de transmisión que afectan a los bienes inmuebles."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información proporciona la ETDP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística ofrece información sobre el número de transmisiones de derechos de la propiedad inscritas durante el periodo de referencia como son compraventas, herencias, donaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados se presentan desagregados según la naturaleza de la finca, el tipo de derecho transmitido, el título de adquisición y el ámbito territorial, lo que permite analizar la evolución de la actividad inmobiliaria en España."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué tipos de transmisiones incluye la ETDP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se incluyen las compraventas, las herencias, las donaciones, las permutas, las adjudicaciones judiciales y otras formas de transmisión previstas por la normativa vigente y que han sido inscritas en los Registros de la Propiedad."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué bienes inmuebles forman parte de la ETDP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística comprende tanto las fincas rústicas como las fincas urbanas inscritas en los Registros de la Propiedad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dentro de las fincas urbanas se distinguen diferentes categorías, como viviendas, solares y otras fincas urbanas (locales, garajes, oficinas, etc.), lo que permite disponer de información detallada sobre cada tipo de inmueble."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué variables analiza la ETDP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística analiza variables relacionadas con las características de las transmisiones y de los bienes inmuebles afectados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre ellas figuran la naturaleza de la finca, el derecho transmitido, el título de adquisición, el número de transmisiones inscritas y su distribución por comunidades autónomas y provincias."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se obtienen los datos?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La información procede de los Registros de la Propiedad de todo el territorio nacional, que facilitan al INE los datos relativos a las transmisiones inscritas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una vez recibida la información, el INE lleva a cabo procesos de validación y depuración para garantizar la calidad y coherencia de los resultados publicados."
+    }
+   ]
+  },
+  {
+   "title": "¿Con qué periodicidad se publican los resultados?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística de Transmisiones de Derechos de la Propiedad es una operación continua cuyos resultados se publican con periodicidad mensual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta frecuencia permite realizar un seguimiento de la evolución del mercado inmobiliario y de las distintas formas de transmisión de la propiedad."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué se entiende por una transmisión de derechos de la propiedad?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Una transmisión de derechos de la propiedad es el acto mediante el cual una persona adquiere o transmite un derecho sobre un bien inmueble y dicha operación queda inscrita en el Registro de la Propiedad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La estadística recoge tanto la transmisión del pleno dominio como la de otros derechos reales sobre los inmuebles."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué diferencias existen entre las transmisiones a título oneroso y a título lucrativo?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las transmisiones a título oneroso son aquellas en las que existe una contraprestación económica o mediante la entrega de otro bien o derecho, como ocurre en las compraventas o las permutas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las transmisiones a título lucrativo son aquellas en las que no existe contraprestación, como sucede en las herencias o las donaciones."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información ofrece la ETDP sobre las compraventas de viviendas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística proporciona información sobre el número de compraventas de viviendas inscritas en los Registros de la Propiedad durante el periodo de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados distinguen entre viviendas nuevas y usadas, libres o protegidas, así como su distribución territorial, lo que facilita el análisis de la evolución del mercado residencial."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo deben interpretarse los resultados de la ETDP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los resultados reflejan las transmisiones inscritas en los Registros de la Propiedad durante el periodo de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para interpretar correctamente la evolución de la estadística conviene tener en cuenta que la fecha considerada es la de la inscripción registral de la transmisión, que puede no coincidir con la fecha en la que se formalizó la operación."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué utilidad tienen estos datos?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La ETDP constituye una fuente de información para conocer la evolución del mercado inmobiliario en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sus resultados son utilizados por investigadores, empresas, ciudadanos y Administraciones Públicas para analizar la actividad inmobiliaria y apoyar la elaboración de estudios y análisis económicos."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo garantiza el INE la calidad y fiabilidad de la información?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE aplica procedimientos de control y validación durante todas las fases del proceso estadístico, desde la recepción de la información hasta la difusión de los resultados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, esta operación estadística se elabora de acuerdo con los principios del Código de Buenas Prácticas de las Estadísticas Europeas, que garantizan la calidad, independencia y fiabilidad de la información estadística oficial."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

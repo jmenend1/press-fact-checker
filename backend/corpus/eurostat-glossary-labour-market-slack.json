@@ -1,0 +1,59 @@
+{
+ "id": "eurostat-glossary-labour-market-slack",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Labour market slack",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Labour_market_slack",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:51.972171Z",
+ "sections": [
+  {
+   "title": "Glossary. Labour market slack",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The labour market slack is the sum of"
+    },
+    {
+     "kind": "paragraph",
+     "text": "unemployed persons,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "underemployed part-time workers,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "persons seeking work but not immediately available to work, and"
+    },
+    {
+     "kind": "paragraph",
+     "text": "persons available to work but not seeking a job."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The labour market slack is expressed as a percentage of the extended labour force. The extended labour force is the total number of"
+    },
+    {
+     "kind": "paragraph",
+     "text": "all employed plus unemployed persons (the labour force),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "plus those seeking work but not immediately available to work,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "plus those available to work but not seeking a job."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

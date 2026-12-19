@@ -5,7 +5,8 @@ from typing import Protocol
 from uuid import UUID
 
 from fact_checker.domain.claim import Period
-from fact_checker.domain.evidence import Evidence
+from fact_checker.domain.document import DocumentType
+from fact_checker.domain.evidence import Evidence, Passage
 from fact_checker.domain.indicator import Indicator
 from fact_checker.domain.report import Report
 
@@ -54,7 +55,11 @@ class IndicatorCatalog(Protocol):
 
 
 class EvidenceSearcher(Protocol):
-    def search(self, query: str, period: Period) -> tuple[Evidence, ...]: ...
+    def search(
+        self, query: str, period: Period, type: DocumentType | None = None
+    ) -> tuple[Passage, ...]:
+        """Los fragmentos que hablan del periodo, del más al menos relevante."""
+        ...
 
 
 class ReportRepository(Protocol):

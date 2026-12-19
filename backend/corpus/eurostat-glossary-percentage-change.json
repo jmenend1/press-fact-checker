@@ -1,0 +1,31 @@
+{
+ "id": "eurostat-glossary-percentage-change",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Percentage change",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Percentage_change",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:53.956950Z",
+ "sections": [
+  {
+   "title": "Glossary. Percentage change",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "When you have data for two or more points in time, you can calculate how much change there was between the first and second point in time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This rate of change, the percentage change, is calculated as follows: (Number at later time ÷ Number at earlier time) - 1] × 100"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

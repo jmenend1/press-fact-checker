@@ -1,0 +1,48 @@
+{
+ "id": "eurostat-glossary-citizenship",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Citizenship",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Citizenship",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:55.385899Z",
+ "sections": [
+  {
+   "title": "Glossary. Citizenship",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Citizenship is the particular legal bond between an individual and his or her State, acquired by birth or naturalisation, either by declaration, choice, marriage or other means under national legislation."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A third country national is any person who is not a citizen of the European Union (EU), including stateless persons - see Art. 2.1 (i) of the Council Regulation (EC) No 862/2007."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A stateless person is not considered as a national by any State under the operation of its law, as set out in Article 1of the 1954 Convention relating to the Status of Stateless Persons[1]."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A recognised non-citizen is a person who is not a citizen of the reporting country nor of any other country, but who has established links to that country which include some but not all rights and obligations of full citizenship. Recognised non-citizens are not included in the number of European Union (EU) citizens."
+    }
+   ]
+  },
+  {
+   "title": "Notes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "For additional information, please consult UNHCR Guidelines on Statelessness No. 1: The definition of \"Stateless Person\" in Article 1(1) of the 1954 Convention relating to the Status of Stateless Persons, 20 February 2012, HCR/GS/12/01; ↑"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

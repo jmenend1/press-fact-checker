@@ -1,0 +1,131 @@
+{
+ "id": "ine-ipc-2025-04",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Abril 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0425.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-04-01",
+  "end": "2025-04-30"
+ },
+ "published_at": "2025-05-14",
+ "retrieved_at": "2026-12-19T15:03:59.349914Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de abril se situó en el 2,2%, una décima por debajo de la registrada en marzo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente aumentó cuatro décimas, hasta el 2,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,2%, la misma que en el mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Abril 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de abril fue del 2,2%, una décima inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual disminuyó un punto y medio, hasta el 4,2%, debido a la bajada de los precios del gas, frente a la subida en abril de 2024, y a que los precios de la electricidad descendieron más que en el año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que situó su variación anual en el -1,6%, lo que supuso siete décimas por debajo de la del mes pasado. Este comportamiento se debió al descenso de los precios de los carburantes y lubricantes para vehículos personales, que subieron en abril de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre los grupos con influencia positiva en la tasa anual destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, cuya tasa anual aumentó tres puntos, hasta el 2,7%. Este comportamiento se debió a la subida de los precios de los paquetes turísticos, frente al descenso en abril de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) aumentó cuatro décimas respecto a marzo, y se situó en el 2,4%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En abril la tasa de variación mensual del IPC general fue del 0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con una tasa mensual del 7,2%, que recogió el comportamiento de los precios de la nueva temporada de primavera-verano. Este grupo repercutió 0,255 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, cuya tasa mensual del 2,6% repercutió 0,214 en el IPC general. Esta evolución fue debida a la subida de los precios de los paquetes turísticos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoteles, cafés y restaurantes, con una variación del 1,2% a causa del aumento de los precios de los servicios de alojamiento y, en menor medida, de la restauración. Este grupo repercutió 0,184 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del -0,9% y una repercusión de -0,113 a causa del descenso de los precios de la electricidad y del gas."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en abril."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Illes Balears presentó la tasa más elevada (2,8%) y Región de Murcia la más baja (1,5%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de abril la tasa de variación anual del IPCA se situó en el 2,2%, la misma que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,6%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

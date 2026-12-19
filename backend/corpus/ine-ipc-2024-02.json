@@ -1,0 +1,131 @@
+{
+ "id": "ine-ipc-2024-02",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Febrero 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0224.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-02-01",
+  "end": "2024-02-29"
+ },
+ "published_at": "2024-03-14",
+ "retrieved_at": "2026-12-19T15:03:56.550284Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de febrero se situó en el 2,8%, seis décimas por debajo de la registrada en enero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó una décima, hasta el 3,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,9%, seis décimas por debajo del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Febrero 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de febrero fue del 2,8%. Esta tasa fue seis décimas inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en la disminución de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual disminuyó 4,2 puntos, hasta el -2,7%. Este comportamiento fue debido a la bajada de los precios de la electricidad, frente al aumento en febrero del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, con una tasa anual del 5,3%, 2,1 puntos por debajo de la del mes anterior y la menor desde enero de 2022. Esta bajada se debió, principalmente, al descenso de los precios de las legumbres y hortalizas y la carne, que aumentaron en febrero de 2023, y a los incrementos de los precios de las frutas, el pan y cereales y el agua mineral, refrescos, zumos de frutas y vegetales, menores este mes que en 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que situó su tasa en el 2,4%, dos puntos y medio por encima de la del mes pasado. Esta subida se debió, en su mayor parte, al aumento de los precios de carburantes y lubricantes para vehículos personales, que disminuyeron en el mismo mes de 2023. También influyó, aunque en menor medida, el aumento de los precios del Transporte combinado de pasajeros, frente al descenso en febrero del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) disminuyó una décima, hasta el 3,5%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En febrero la tasa de variación mensual del IPC general fue del 0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una variación del 1,6% y una repercusión de 0,231 a causa de la subida de los carburantes y lubricantes para vehículos personales, y, en menor medida, del transporte aéreo de pasajeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoteles, cafés y restaurantes, que presentó una variación del 0,9%, debida, principalmente, a la subida de los precios de los servicios de alojamiento y la restauración. Este grupo repercutió 0,130 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, con una variación mensual del 1,1%, debida al aumento de los precios de los paquetes turísticos. Este grupo repercutió 0,090 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del -1,3%, consecuencia de la bajada de precios de la electricidad. La repercusión de este grupo en el IPC general fue -0,156."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que presentó una tasa del -1,8% y una repercusión de -0,064, debidas a las bajadas de precios propias del final del periodo de rebajas de invierno."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en febrero. Extremadura presentó la más elevada (3,3%) y La Rioja y Comunidad Foral de Navarra las más bajas (ambas 2,5%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de febrero la tasa de variación anual del IPCA se situó en el 2,9%, seis décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,4%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

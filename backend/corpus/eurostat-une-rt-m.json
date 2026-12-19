@@ -1,0 +1,528 @@
+{
+ "id": "eurostat-une-rt-m",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Unemployment by sex and age, monthly data. Metadata",
+ "url": "https://ec.europa.eu/eurostat/cache/metadata/en/une_rt_m_esms.htm",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-01-08",
+ "retrieved_at": "2026-12-19T15:04:49.923573Z",
+ "sections": [
+  {
+   "title": "3.1. Data description",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "'Unemployment by sex and age - monthly data' is a dataset with series on a monthly basis which is, where necessary, adjusted and enriched in various ways, in accordance with the specificities of the indicator. The monthly unemployment indicator is calculated with special methods and periodicity which justify the present page."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly and annual unemployment is published in the section 'LFS main indicators', which is a collection of the main statistics on the labour market."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This page focuses on the particularities of the estimation of harmonised unemployment (including unemployment rates). Other information on 'LFS main indicators' can be found in the respective ESMS page, see link in section 'related metadata'."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Statistical concepts and definitions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The definitions of employment and unemployment, as well as other survey characteristics follow the definitions and recommendations of the International Labour Organisation. The definition of unemployment is further precised in Commission Regulation (EC) No 2019/2240."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The relevant definitions are as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Unemployed persons are all persons 15 to 74 years of age who were not employed during the reference week, had actively sought work during the past four weeks and were ready to begin working immediately or within two weeks. Figures show the number of persons unemployed in thousands."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The duration of unemployment is defined as the duration of a search for a job or as the length of the period since the last job was held (if this period is shorter than the duration of search for a job)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Employed persons are all persons who worked at least one hour for pay or profit during the reference week or were temporarily absent from such work. This variable is needed for the calculation of the unemployment rate, the long term unemployment rate and the very long term unemployment rate (see definition below). For the unemployment rate, only persons from 15 to 74 years of age are used."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The unemployment rate is the number of people unemployed as a percentage of the labour force. The labour force is the total number of people employed and unemployed. In the database, unemployment rates can be downloaded by choosing the unit \"PC_ACT\", Percentage of Active Population."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The active population (labour force) is defined as the sum of employed and unemployed persons."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Statistical unit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Persons."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Statistical population",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU LFS results cover the total population usually residing in Member States, except for persons living in collective or institutional households. While demographic data are gathered for all age groups, questions relating to labour market status are restricted to persons in the age group of 15 years or older. For more details and exceptions, please consult please consult the EU-LFS (Statistics Explained) - Methodology."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Reference area",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "European Union, Euro area, EU Member States, Candidate Countries, EFTA Countries (except for Liechtenstein)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for Cyprus refer only to the areas of Cyprus controlled by the Government of the Republic of Cyprus."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for France include the overseas departments (DOM)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for USA and Japan are also disseminated."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Coverage - Time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Available data ranges differ by Member State. Earliest data series available for unemployment rates and averages are by month start from 1983 onwards."
+    }
+   ]
+  },
+  {
+   "title": "4. Unit of measure",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Unemployment rates are expressed in percentage (see definition above in section 3.4), while unemployment levels are thousands of persons."
+    }
+   ]
+  },
+  {
+   "title": "5. Reference Period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The reference periods are the calendar months."
+    }
+   ]
+  },
+  {
+   "title": "12.1. Relevance - User Needs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Relevance is high. Unemployment rates are among the most important socio-economic indicators. Monthly unemployment rates are Eurostat Euro-indicators;"
+    }
+   ]
+  },
+  {
+   "title": "12.2. Relevance - User Satisfaction",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Overall, users are satisfied with the quality of the monthly unemployment statistics disseminated in Eurostat’s website. This is true for all the assessed quality dimensions with no exception. Accessibility and accuracy are the most highly rated quality dimensions, with accuracy being the most important dimension according to users."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Completeness",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The time series are complete from the moment they start."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Accuracy - overall",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The overall accuracy is considered as high. Unemployment is arguably the most important variable collected by EU-LFS, the survey design is optimized to measure unemployment."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Not available on monthly basis."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Non-sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Not available on monthly basis."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparability - geographical",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "For France, the LFS results for the monthly calculations are complemented with the DOM data (départements d'outre-mer)."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparability - over time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "In the monthly dataset, the idea is to keep the time series as comparable in time as possible. It means that possible breaks in the LFS series due to changes in the definitions or in the filtering of the micro data have been adjusted."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherence - cross domain",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Often questions are asked concerning coherence with registered unemployment. Both indicators are not comparable. First they have different definitions, registration rules are not harmonised internationally and they do not correspond to ILO (International Labour Organization) standards. There could be other reasons for differences: different geographical coverage (e.g. regions excluded), different time coverage, etc."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherence - internal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The headline figures published in the monthly Unemployment News Release are seasonally adjusted unemployment rates. The non-seasonally adjusted monthly data are consistent with the published LFS data."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Data revision - policy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "To further specify the general Eurostat revision policy, the following revision policy has been established for the monthly unemployment rate."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Data revision - practice",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "All reported errors (once validated) result in corrections of the disseminated data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reported errors are corrected in the disseminated data as soon as the correct data have been validated."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data are only published once they are deemed to be sufficiently complete for all data providers contributing to the aggregate."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Routine revisions"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whenever new data are provided and validated, the already disseminated data are updated. Aggregates and components are revised at the same time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are routine revisions aiming at adjusting monthly time series to have temporal consistency with the quarterly series."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Every month new not seasonally adjusted figures are added into the process and new estimates are calculated. This might cause a slight revision in the past figures due to the re-execution of the seasonal adjustment procedure."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Seasonal Adjustment models are updated annually. During the years 2020 and 2021, the seasonal coefficients of the months of the year 2019 have been applied due uncertainties in the seasonal figure caused by the Corona crisis. With the January 2023 data release the annual review of models is re-established, using JDemetra+. After each annual review, routine revisions may appear to seasonally adjusted data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whenever new EU-LFS data become available, a potentially larger revision takes place. For countries using registered unemployment counts, data are usually revised for the last 1 to 6 months, upon inclusion of the new LFS data. In addition, for those countries parameters used in the ARIMA models are reviewed every time new EU-LFS quarterly data becomes available. Data are considered to be final after 6 months for routine revisions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The revision calendar for the domain is identical with the dissemination calendar of the monthly unemployment release."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Routine revisions are communicated in the paragraph “Revisions and timetable” of the monthly news release."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The revisions due to the latest inclusion of EU-LFS data are noted in the Monthly Unemployment Release published on 2. December 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Among EU Member States, the rate has been revised by more than 0.1 percentage points (pp) downwards for Latvia (by 0.6 pp), Ireland (by 0.3 pp) and France (by 0.2 pp). The rate has been revised by more than 0.1 percentage points (pp) upwards for Belgium (by 0.6 pp), Lithuania (by 0.5 pp), Greece (by 0.4 pp) as well as for Luxembourg, Poland and Romania (by 0.2 pp each)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Major revisions"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The impact of major revisions is analysed visually. Time series breaks caused by major revisions are flagged until break-free data is provided."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Major revisions are documented below (overview of significant revisions of back data published since October 2023):"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sweden: data revised back to January 2001 due to methodological changes in the Framework Regulation, published on 20 October 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Croatia: data revised for all months of 2022 due to Census 2021 revisions, published on 3 November 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ireland: data revised from July 2016 to September 2023 due to Census 2021 revisions, published on 1 March 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Poland: data revised from January 2019 to June 2023 due to Census 2021 revisions, published on 1 March 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Malta: data revised from January 2018 to January 2024 due to Census 2021 revisions, published on 3 April 2024 and partially updated on 2 October."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Spain: data revised from January 2021 to December 2023 due to Census 2021 revisions, published on 3 May 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Portugal: data revised from February 2011 to June 2023 due to Census 2021 revisions, published on 30 August 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bulgaria: data revised from January 2019 to December 2022 due to Census 2021 revisions, published on 30 August 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cyprus: data revised for all quarters of 2021 due to Census 2021 revisions, published on 2 October 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Germany: data revised back to 2009 due to Census 2021 revisions, published on 3 June 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "France: data revised back to 2003 due to the inclusion of Mayotte, published on 1 October 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Major revisions are communicated via email to the main users such as the EC DG Employment, the ECB and the OECD."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Unscheduled revisions"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lithuania: NSA, SA and Trend series revised for the period October - December 2021 as well as the period October - December 2022 (for the breakdowns Employed Male aged 25-74 as well as Unemployed Male aged 25-74) due to an error in the benchmarking."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lithuania: NSA, SA, Trend series revised for the period July - September 2023 for all breakdowns due to an error in data restrictions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Both revisions for Lithuania were published on 1 March 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A link to the most recent news release can be found at the bottom of the page \"Unemployment Statistics\" in Statistics Explained, section Publications."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For information on EU-LFS data revisions, please consult EU-LFS (Statistics Explained) - Data and publication."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Source data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS is the main data source of the monthly unemployment data. A complete overview of the data sources used, by country, could be found in the paper 'Sources and Methods' available as annex to this metadata."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are legislative acts of the European Council and Parliament and of the European Commission that govern the EU-LFS (see section 6 ‘Institutional Mandate’ as well as the related metadata \"employ_esms\" at the bottom of the page) and result in the production of monthly and quarterly - or only quarterly - labour force statistics."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For the countries where only quarterly statistics is compiled, Eurostat is complementing this quarterly data with a monthly indicator from public employment authority delivered by the Member States. The results of the complementary calculations yield the monthly unemployment data. See annex 'Technical details unemployment calculations' below in this metadata."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The data for US and Japan are produced by the U.S. Bureau of Labor Statistics and the Ministry of Internal Affairs and Communications Government of Japan, respectively. Eurostat disseminates those data without any processing.For additional information please refer to the technical annex below or consult the EU-LFS (Statistics Explained) webpage."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frequency of data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Monthly."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "EU-LFS data are acquired by interviewing the sampled individuals directly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information please consult the overview of the data sources used, that could be found in the paper 'Sources and Methods' available as annex to this metadata. the corresponding LFS quality reports."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most Member States transmit the data via Edamis, while some just send them via email to the monthly unemployment functional mailbox. The files sent via Edamis are automatically stored in a specific folder on the Fame server, while those sent via email are manually copied in the same folder. All files are then treated exactly in the same way."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Data validation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Eurostat performs the seasonal adjustment (SA) for countries delivering monthly unemployment inputs (such as administrative unemployment counts) as detailed in Article 3 of Commission Implementing Regulation (EU) 2019/2241."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For the rest of the countries, delivering monthly unemployment statistics or estimates, the SA data is delivered together with the NSA series."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Data compilation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The following method is used in order to produce monthly unemployment rates: for all countries, the non-seasonally adjusted quarterly averages of the monthly series are benchmarked to the quarterly LFS figures. However, the way the figures for the individual months as well as the provisional figures (for the period when LFS data are not yet available) are calculated depends on the availability and specific characteristics of the sources available in individual Member States. Eurostat aims at harmonizing the calculation process as much as possible. Apart from quarterly figures, in some Member States monthly and/or 3 month moving averages are produced from the LFS as well. Registered unemployment data are used for many Member States as auxiliary source. The length of the series and specific correlation with the unemployment figures as measured with the quarterly LFS varies from country to country."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Czech Republic, Denmark, Germany, Greece, Hungary, Italy, the Netherlands, Austria, Romania, Finland, Sweden, Iceland, Norway and Turkey."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Monthly estimates are available directly from the LFS. For Germany, the Netherlands and Iceland, trend data instead of seasonally adjusted data is published due to the high volatility of the series. For Finland, Sweden and Norway trend data is the headline monthly indicator, while seasonally adjusted data are also available in the online dataset. For Romania, only quarterly LFS figures for youth unemployment are published. For Turkey the age breakdown 25-74 is to be interpreted as 25+ due to the national methodology."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estonia and Portugal"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Three month moving averages are available directly from the LFS, and are published as monthly figures under the middle month. The last of the three months is nowcasted for Denmark, Estonia and Portugal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lithuania"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly LFS data are combined with monthly registered unemployment data using an AR (1) max log approach for temporal disaggregation and forecasting."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Belgium, Bulgaria, Spain, France, Cyprus, Latvia, Poland and Slovakia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly LFS data are combined with monthly registered unemployment data using a temporal disaggregation Denton model. For the most recent months (for which the LFS data are not yet available), the monthly benchmark factors are forecasted using seasonal ARIMA regression models. The provisional estimates are calculated by multiplying these factors by the available registered unemployment figures. See the Annex for technical details. It is important to note that the LFS in Belgium introduced a panel design in Q1 2017. For Belgium, Croatia, Cyprus and Slovenia only quarterly LFS figures for youth unemployment are published."
+    },
+    {
+     "kind": "paragraph",
+     "text": "France"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estimates are calculated using inputs from the French public employment service. An updated national methodology (in French) is in use since January 2025, affecting the time series consistency of the input data. To ensure the comparability of monthly unemployment figures published in this article, Eurostat compiled the evolution between December 2024 and January 2025 youth unemployment figures using statistical models."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Luxembourg, Croatia, Bosnia and Herzegovina, North Macedonia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Benchmarking to moving annual averages of LFS data and linear extrapolation of registered unemployment data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Switzerland"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly LFS data are combined with monthly registered unemployment data using a linear proportional disaggregation. No data are disseminated for the most recent months (for which the LFS data are not yet available)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For all countries data compilation takes place for eight basic series in the levels: (employed and unemployed)x(males and females)x(young and adults)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The levels for the European aggregates are obtained by simply adding up the national data (see below for adjustments on country data)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rates both for each country and for the EU aggregates are subsequently calculated from the data expressed in levels (i.e. number of persons)."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Adjustment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Where available, LFS series adjusted for breaks are used in the production for the monthly unemployment series."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Seasonal adjustment is done by Eurostat for Member States delivering monthly unemployment inputs only, on a disaggregated level (country by gender by age group, indirect approach) using TRAMO/SEATS (and X-13 trend calculation for Germany)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information on the transition to a quarterly continuous survey, see EU-LFS (Statistics Explained) webpage: Development and history."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

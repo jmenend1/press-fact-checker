@@ -1,0 +1,51 @@
+{
+ "id": "eurostat-glossary-harmonised-index-of-consumer-prices",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Harmonised index of consumer prices (HICP)",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Harmonised_index_of_consumer_prices_(HICP)",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:54.568986Z",
+ "sections": [
+  {
+   "title": "Glossary. Harmonised index of consumer prices (HICP)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The harmonised index of consumer prices, abbreviated as HICP, is the consumer price index as it is calculated in the European Union (EU), according to a harmonised approach and a single set of definitions. It is mainly used to measure inflation."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are several types of HICP depending on the geographic area under consideration. The most important ones are:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the Monetary Union index of consumer prices (MUICP) — an aggregate index covering the countries in the euro area;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the European index of consumer prices (EICP) — for the whole European Union, the euro area plus the other Member States;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the national HICPs — for each of the EU Member States."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In addition to the EU HICPs, an additional HICP aggregate index for the European Economic Area (EEA) is calculated:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the European Economic Area index of consumer prices (EEAICP), which in addition to the EU also covers Iceland and Norway."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

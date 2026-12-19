@@ -1,0 +1,638 @@
+{
+ "id": "ine-ipca-informe",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Índice de Precios de Consumo Armonizado (IPCA). Informe metodológico",
+ "url": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30180",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "1997-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-01-15",
+ "retrieved_at": "2026-12-19T15:04:41.677761Z",
+ "sections": [
+  {
+   "title": "3.1. Descripción de los datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) tiene como objetivo proporcionar una medida comparable de la inflación para todos los países de la Unión Europea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es un indicador económico que mide la evolución de los precios de los bienes y servicios de consumo adquiridos por los hogares y se calcula de forma armonizada para todos los países, siguiendo un conjunto de reglas comunes."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Cobertura por sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPCA cubre todos los hogares, residentes y no residentes en España, que efectúan su gasto en consumo en el territorio económico, más concretamente los bienes y servicios adquiridos por esos hogares."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Conceptos y definiciones estadísticos",
+   "blocks": [
+    {
+     "kind": "definition",
+     "text": "Ajuste por cambio de calidad: Estimación de la parte de la diferencia de precios entre el producto nuevo (sustituto) y el antiguo (sustituido) que se debe a la diferencia de calidad entre ambos."
+    },
+    {
+     "kind": "definition",
+     "text": "Cambio de calidad: Cambio que se produce cuando un producto de la cesta se sustituye por otro con características diferentes que implican un cambio en la utilidad del mismo."
+    },
+    {
+     "kind": "definition",
+     "text": "Cesta: Conjunto de artículos (bienes y servicios) para los que se recoge mensualmente el precio."
+    },
+    {
+     "kind": "definition",
+     "text": "Datos de escáner: Datos detallados sobre ventas de bienes de consumo obtenidos mediante el escaneo de los códigos de barras de los productos en los establecimientos de venta al por menor. Estos datos proporcionan información detallada sobre cantidades, características y valores de los bienes vendidos, así como sus precios. Los Datos de escáner constituyen una fuente con un potencial considerable para los objetivos del IPC, y por ello, muchos países los están incluyendo en el cálculo de sus IPC."
+    },
+    {
+     "kind": "definition",
+     "text": "Especificación: Conjunto de características que definen, identifican y determinan cada artículo concreto."
+    },
+    {
+     "kind": "definition",
+     "text": "Índice agregado: Media aritmética ponderada de índices elementales."
+    },
+    {
+     "kind": "definition",
+     "text": "Índice elemental: Cociente entre el precio medio del mes actual y el precio medio de diciembre del año anterior (multiplicado por 100). Los índices no tienen unidad de medida y muestran la variación de los precios desde el periodo base hasta el mes actual."
+    },
+    {
+     "kind": "definition",
+     "text": "Ponderación de un producto o agregado: La ponderación de un producto o agregado es la importancia que tiene con respecto al resto de productos o agregados que componen la cesta en función del gasto/ingreso"
+    },
+    {
+     "kind": "definition",
+     "text": "Precios de consumo: Los precios considerados para el cálculo del IPC y el IPCA son precios efectivos de venta al público, con pago al contado, incluyendo impuestos y netos de subvenciones."
+    },
+    {
+     "kind": "definition",
+     "text": "Repercusión: La repercusión de un producto o agregación mide cuánto variaría el índice general si únicamente variase el precio de dicho producto o agregación (es decir, si los demás mantuviesen el mismo precio)."
+    },
+    {
+     "kind": "definition",
+     "text": "Variaciones: Muestra la evolución de una variable entre dos periodos de tiempo."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Unidad estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La unidad informante es el establecimiento de comercio al por menor. El IPCA estudia la evolución de los precios de los bienes y servicios de consumo adquiridos por los hogares residentes y no residentes que efectúan su gasto en consumo dentro del territorio económico español."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Población estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población objetivo son todos los hogares que efectúan su gasto en consumo dentro del territorio español, tanto hogares urbanos como rurales, individuales o colectivos, e independientemente de sus ingresos y su lugar de residencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se excluyen por tanto los gastos que tienen lugar fuera del territorio económico español."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Ambito geográfico",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El ámbito geográfico lo constituye todo el territorio nacional (las 52 provincias)."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Cobertura temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La encuesta se lleva a cabo con carácter mensual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La serie de índices IPCA en base 2015 comienza en enero de 1997."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Período base",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Periodo base"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El periodo base o período de referencia del índice es el año 2015 (2015=100)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Periodo de referencia de los precios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es el periodo con cuyos precios se comparan los precios corrientes, es decir, el periodo elegido para el cálculo de los índices elementales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con la fórmula de cálculo empleada para el IPCA base 2015 – Laspeyres encadenado – el período de referencia de los precios varía cada año y es el mes de diciembre del año inmediatamente anterior al considerado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Periodo de referencia de las ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es el periodo al que están referidos los datos de los que se obtienen las ponderaciones que sirven de estructura del IPCA."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A partir de enero de 2023, para el año t, el cálculo de las ponderaciones del IPCA, base 2015, se ha realizado a partir de la información proveniente de la Contabilidad Nacional (CN) correspondiente al año (t-2). Posteriormente, estas ponderaciones se han actualizado con información de precios y cantidades para referenciarlas a diciembre de (t-1)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ponderaciones se actualizan anualmente."
+    }
+   ]
+  },
+  {
+   "title": "4.1. Unidad de medida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "- Índices"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los índices se calculan como cociente de los precios del mes corriente entre el del mes de referencia (diciembre del año anterior) multiplicado por 100. Por tanto los índices no tienen unidad de medida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tasas de variación"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Todas las tasas de variación se suelen expresar como variaciones porcentuales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para cada artículo o grupo de artículos, la ponderación representa la correspondiente parte porcentual del gasto total."
+    }
+   ]
+  },
+  {
+   "title": "5.1. Período de referencia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El período de referencia de los datos es el mes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos referidos al periodo: Mensual A: 2025 MES: 12"
+    }
+   ]
+  },
+  {
+   "title": "12.1. Necesidades del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los principales usuarios del IPCA son el Banco Central Europeo, el Banco de España, el Ministerio de Economía y Competitividad, organismos europeos, instituciones financieras y analistas economicos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La aplicación fundamental del IPCA es la comparación de la inflación entre los países de la Unión Monetaria y de la Unión Europea."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Satisfacción del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El IPCA es una de las encuestas mejor valoradas por los usuarios, en términos de satisfacción."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Exhaustividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se elaboran índices para todos los niveles de desagregación de la ECOICOP, desde 2 hasta 5 dígitos, según lo establecido en el Reglamento (UE) 2016/792 del Parlamento Europeo y del Consejo, de 11 de mayo de 2016."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de resultados estadísticos obligatorios disponibles para el IPCA, base 2015, es R1=100%."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Acuracidad global",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El procedimiento de recogida de precios y la selección de establecimientos (los más representativos del municipio) y de la cesta de la compra (los artículos más consumidos) permite obtener un alto grado de precisión y fiabilidad de la estadística."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Errores de muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se calculan errores de muestreo para el IPCA porque la muestra está basada en métodos no probabilísticos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para minimizar los posibles errores, se utiliza una muestra de precios lo más grande posible."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Errores ajenos al muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En todo el proceso estadístico se lleva a cabo un control de los errores ajenos al muestreo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el IPC no existe tasa de no respuesta por unidad ya que los precios se recogen mediante visitas a los establecimientos por personal del INE."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En cambio, sí existe la tasa de no respuesta por item, debido a una falta ocasional de precio (el producto no está disponible en el establecimiento en el momento de la recogida); en esos casos se recurre a procedimientos de estimación. La estimación de datos se realiza aplicando al precio del periodo anterior la misma variación que tienen el resto de precios del mismo producto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el año 2025 la tasa media de no respuesta por item es A5= 4,08%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, se han desarrollado aplicaciones para detectar y reducir los posibles errores en el proceso de recogida y grabación de precios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el año 2025 la tasa media de imputación es A7=1,71%."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparabilidad geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El grado de comparabilidad del IPCA entre los países de la Unión Europea es muy alto. Las principales definiciones y clasificaciones están armonizadas y recogidas en distintos reglamentos europeos, para garantizar su cumplimiento en todos los Estados miembros."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparabilidad temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos del IPCA son totalmente comparables en el tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde la creación del IPCA, se han introducido diversos cambios para mejorar su fiabilidad y comparabilidad. Estos cambios en algunos casos han producido una ruptura de la serie, pero se han calculado datos retrospectivos aplicando las nuevas metodologías siempre que ha sido posible disponer de los datos apropiados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La serie de índices IPCA empieza en enero de 1997 y existen datos hasta la actualidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Así, a diciembre de 2025, la longitud de la serie de datos comparables es CC2=348 meses."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherencia - cruce de sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPCA es coherente con el Índice de Precios de Consumo (IPC), elaborado también por el INE."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No obstante, estos dos indicadores están concebidos con distintos propósitos y no se rigen por la misma normativa, por lo que presentan algunas diferencias metodológicas y de cobertura:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tanto el gasto en consumo de los residentes en hogares colectivos o instituciones (conventos, residencias de ancianos, prisiones, etc.) como el efectuado dentro del territorio económico por personas no residentes se incluyen en el IPCA pero no en el IPC nacional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El gasto en consumo efectuado por los residentes fuera del territorio nacional se incluye en el IPC pero está excluido del IPCA."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para los artículos estacionales de vestido y calzado, en los meses fuera de temporada se estiman los precios para el IPCA, pero no para el IPC."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherencia - interna",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los IPCA son internamente coherentes. Las agregaciones se realizan desde el nivel más bajo de información hasta el más alto, tanto geográfico como funcional."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Revisión de datos - Política",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las series IPCA, incluyendo datos retrospectivos, se pueden revisar en los términos establecidos en el Reglamento (CE) Nº 1921/2001 de la Comisión, de 28 de septiembre de 2001 (DOCE L 261/49). Así, los datos IPCA publicados se pueden revisar si hay errores, nueva información, mejoras o cambios en el sistema de reglas armonizadas."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Revisión de datos - Práctica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPCA español no se revisa, salvo que las modificaciones introducidas por la aplicación de un nuevo reglamento produzcan incomparabilidad, en cuyo caso se revisan los índices del año anterior para obtener tasas anuales consistentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hasta la fecha el IPCA se ha revisado tres veces: en enero de 2002 con la introducción de los precios rebajados, en enero de 2011 por el cambio de tratamiento de los artículos estacionales y en enero de 2015 por la reubicación de algunos artículos en la nueva clasificación ECOICOP (hasta 5 dígitos)."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Datos de origen",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos utilizados para la elaboración del IPC se obtienen de la recogida directa de precios en los establecimientos y de scanner data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tamaño de muestra es de 462 bienes y servicios de consumo mediante recogida directa en establecimientos, para los que se recogen alrededor de 220.000 precios en aproximadamente 33.000 establecimientos de toda España, y de 737 bienes de consumo, cuyos precios se obtienen mediante scanner data."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frecuencia de la recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios se recogen una vez al mes, entre los días 1 y 22 del mes de referencia, para la mayoría de los artículos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para los productos frescos (fruta, verdura, carne y pescado frescos, huevos y patatas) los precios se recogen tres veces al mes en los municipios capitales y dos veces al mes en los no capitales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, los precios de algunos artículos se recogen durante todo el mes, como por ejemplo: gasolinas, tabaco, billetes de avión, etc."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La recogida de precios para el IPCA se realiza principalmente mediante cuestionario cargado en dispositivos electrónicos. A partir de enero de 2020 se incorpora el scanner data para algunos artículos, es decir, datos detallados sobre las ventas realizadas de cada uno de los productos en la línea de caja de todos los establecimientos de la cadena. Las empresas proporcionan directamente estas bases de datos al INE."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para algunos artículos se emplean otros métodos de recogida (internet, llamadas telefónicas, etc.)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al realizarse la recogida por parte de entrevistadores del INE no existe falta de respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el cuestionario aparecen los artículos de los que se recogerá el precio en cada establecimiento, con una descripción detallada de sus características (especificaciones), que permite al entrevistador identificar el producto exacto. También incluye información sobre el precio del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Validación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La grabación y depuración de los cuestionarios se realiza en las propias delegaciones provinciales, estableciéndose las normas de control necesarias para garantizar un nivel adecuado en la calidad de todo el proceso. Esto permite controlar, ya en esta fase, errores de grabación o de anotación (la aplicación de grabación detecta variaciones por encima o por debajo de un umbral)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tras la recogida y grabación de los datos, existe un primer proceso de depuración en delegaciones, donde se debe dar validez a aquellos precios que presentan variaciones por encima o por debajo de unos umbrales determinados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, se llevan a cabo procesos de entrevista repetida, para asegurar la calidad y veracidad de la información recogida."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Compilación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "- Depuración"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los Servicios Centrales se depuran los precios enviados de las delegaciones provinciales y se confirman todas las variaciones por encima o por debajo de unos umbrales determinados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Artículos centralizados"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Existen algunos artículos cuyo seguimiento de precios se realiza desde los Servicios Centrales del INE. Forman parte de este tipo de artículos aquellos bienes y servicios que tienen una o varias de las siguientes características:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- sus precios son los mismos en una amplia zona geográfica,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- sus precios están sujetos a tarifas publicadas en el BOE,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- existen pocas empresas que comercializan el artículo,- se dispone de un directorio perfectamente definido de informantes,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- son artículos con cambios de calidad habituales (como los artículos tecnológicos ), lo que conlleva dificultad para realizar ajustes de calidad; al hacerse su recogida de forma centralizada se homogeneiza el tratamiento de estos ajustes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos artículos se conocen como artículos de recogida centralizada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Cálculo de índices"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En primer lugar se calculan los índices elementales como el cociente de la media geométrica de los precios recogidos en el mes entre los precios recogidos en diciembre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Posteriormente, los índices elementales se agregan utilizando una media aritmética ponderada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las fuentes principales de las ponderaciones del IPCA son la Contabilidad Nacional y la Encuesta de Presupuestos Familiares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El gasto utilizado para el cálculo de las ponderaciones es el gasto en consumo monetario final de los hogares, según el Sistema Europeo de Cuentas (SEC)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, para la información más desagregada se utilizan otras fuentes, como la oferta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hay ponderaciones para cada artículo en cada provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tratamiento de artículos estacionales"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el IPCA español se consideran estacionales los artículos de vestido y calzado y las frutas frescas y legumbres y hortalizas frescas que no están disponibles para la venta todo el año."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El método de cálculo empleado para medir las variaciones de precios de estos productos consiste en utilizar una cesta mensual fija con todos los productos, y estimar el precio de aquellos que están fuera de temporada con la variación media de los precios del resto de productos que sí están disponibles."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tratamiento de las ofertas y rebajas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el IPCA se recogen los precios con descuento, tanto ofertas puntuales como rebajas de temporada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tratamiento de la falta de precio ocasional"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuando un artículo puntualmente no está disponible para la venta en el momento de la recogida, su precio se estima a partir de las variaciones del resto de precios del artículo recogidos en la provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tratamiento de la falta de artículo y sustituciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tras dos faltas ocasionales de precio de un artículo o cuando este desaparece del mercado, se debe sustituir por otro tan pronto como sea posible. El nuevo producto se escogerá en el mismo establecimiento y con el mismo rango de calidad, salvo que cambios en el mercado aconsejen seleccionar un producto de distinta calidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La selección inicial de productos y establecimientos se realiza de modo que los productos más vendidos y los establecimientos con mayor afluencia de público estén representados en la muestra. Esta representatividad se debe mantener al realizar las sustituciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ajustes por cambio de calidad en el IPCA"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuando un producto se sustituye por otro se debe realizar un ajuste para determinar qué parte de la diferencia de precios entre ambos artículos se debe a una calidad diferente entre los mismos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos generales, el producto sustituto debe ser de calidad similar al sustituido, pero cuando por alguna razón la calidad entre ambos artículos es diferente (distinta variedad, distinta marca, etc.), se calcula un coeficiente de ajuste que garantice variaciones en el índice motivadas exclusivamente por variaciones de precios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Existen diferentes métodos de ajuste de calidad, según el tipo de producto y la información de la que se dispone. Algunos de ellos son:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ajuste por calidad idéntica: la calidad de ambos productos es la misma y, por tanto, los precios se comparan directamente. Se utiliza, por ejemplo, en los productos de vestido y calzado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Información facilitada por los expertos: se pregunta a expertos o especialistas en el artículo qué cantidad de la diferencia entre los precios de los artículos (sustituto y sustituido) se debe a la diferencia de calidad entre ambos. Se utiliza en automóviles, servicios telefónicos y otros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Precios de solapamiento: el valor de la diferencia de calidad entre el artículo sustituido y el sustituto es la diferencia de precio entre ellos en el período de solapamiento, es decir, en el período en que ambos artículos están a la venta. Se utiliza cuando se dispone de la información sobre los precios de ambos artículos en el periodo de solapamiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Precios de imputación: se imputa la variación del precio medio de un agregado al que pertenece el artículo. Se utiliza cuando no se dispone de ninguna información que permita realizar otro tipo de ajuste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Métodos de regresión hedónica: este método parte de la hipótesis de que el precio de un artículo se puede expresar en función de un conjunto de características mediante un modelo de regresión (lineal o no lineal). Se utiliza en lavadoras y televisores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Cambio de capacidad: se utiliza para comparar el precio entre dos productos con todas las características iguales excepto la cantidad, comparando el precio de ambos productos para un mismo tamaño."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Ajuste",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se aplica ningún ajuste estacional"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

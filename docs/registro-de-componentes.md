@@ -29,6 +29,10 @@ Fijadas por *digest* en `compose.yaml`, los `Dockerfile` y la CI.
 | `uvicorn` | 0.58.0 | BSD-3-Clause |
 | `httpx` | 0.29.0 | BSD-3-Clause |
 | `pyyaml` | 6.0.5 | MIT |
+| `beautifulsoup4` *(corpus)* | 4.15.0 | MIT |
+| `numpy` *(corpus)* | 2.5.5 | BSD-3-Clause |
+| `onnxruntime` *(corpus)* | 1.32.0 | MIT |
+| `tokenizers` *(corpus)* | 1.0.0 | Apache-2.0 |
 | `hypothesis` *(desarrollo)* | 6.177.1 | MPL-2.0 |
 | `import-linter` *(desarrollo)* | 2.18 | BSD-2-Clause |
 | `mypy` *(desarrollo)* | 2.5.0 | MIT |
@@ -62,4 +66,10 @@ TypeScript se queda en la 6.0 porque `typescript-eslint` 8.76 todavía no admite
 
 ## Modelos
 
-Ninguno todavía. El de lenguaje se elige en el hito 6 (ADR-004) y el de vectores, en el hito 4.
+| Modelo | Revisión | Uso | Licencia |
+|---|---|---|---|
+| [`intfloat/multilingual-e5-small`](https://huggingface.co/intfloat/multilingual-e5-small) | `614241f` | Vectores del corpus ([ADR-005](adr/005-busqueda-y-modelo-de-vectores.md)) | MIT |
+
+Va en formato ONNX, que no ejecuta código al cargarse, y el `Dockerfile` comprueba su huella. El modelo de lenguaje se elige en el hito 6 (ADR-004).
+
+Los paquetes *(corpus)* no están en la imagen de la API.

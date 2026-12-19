@@ -1,0 +1,127 @@
+{
+ "id": "ine-ipc-2026-01",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Enero 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0126.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-01-01",
+  "end": "2026-01-31"
+ },
+ "published_at": "2026-02-13",
+ "retrieved_at": "2026-12-19T15:04:01.149056Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de enero se situó en el 2,3%, seis décimas por debajo de la registrada en diciembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente se mantuvo en el 2,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del -0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,4%, seis décimas por debajo del mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE publica hoy, por primera vez, el IPC e IPCA definitivos en la nueva base 2025."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Enero 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de enero fue del 2,3%, seis décimas inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que situó su variación anual en el 2,7%, lo que supuso tres puntos por debajo de la del mes pasado. Este comportamiento se debió a los precios de la electricidad, cuya subida fue menor que en enero de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual disminuyó casi dos puntos, hasta el -0,1%. Este descenso fue debido a la bajada de los precios de los combustibles y lubricantes para vehículos personales, frente a la subida en enero del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se situó en el 2,6%, la misma que en el mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En enero la tasa de variación mensual del IPC general fue del -0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual negativa en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con una variación mensual del -13,1%, debida a las bajadas de precios de la campaña de rebajas de invierno. Este grupo repercutió -0,468 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividades recreativas, deporte y cultura, con una tasa del -2,8%, consecuencia de la bajada de precios de los paquetes turísticos. Este grupo repercutió -0,210 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una tasa del -1,1% y una repercusión de -0,165 debida a la bajada de los precios de otros servicios relacionados con vehículos personales y de los combustibles y lubricantes para vehículos personales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual positiva destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una variación mensual del 0,9% y una repercusión de 0,112, a causa del incremento de los precios de la electricidad."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en enero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunidad de Madrid presentó la tasa más elevada (3,0%) y Principado de Asturias, Castilla-La Mancha, Galicia, Región de Murcia y La Rioja las más bajas (1,9% todas)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de enero la tasa de variación anual del IPCA se situó en el 2,4%, seis décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del -0,8%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,127 @@
+{
+ "id": "ine-ipc-2025-10",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Octubre 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC1025.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-10-01",
+  "end": "2025-10-31"
+ },
+ "published_at": "2025-11-14",
+ "retrieved_at": "2026-12-19T15:04:00.550731Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de octubre se situó en el 3,1%, una décima por encima de la registrada en septiembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente aumentó una décima, hasta el 2,5%.."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,2%, dos décimas por encima de la del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Octubre 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de octubre fue del 3,1%, una décima superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El grupo que más destacó por su influencia en el aumento de la tasa anual fue:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual aumentó cuatro décimas, hasta el 7,5%, debido a la subida de la electricidad, mayor que en octubre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre los grupos con influencia negativa destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, cuya tasa anual disminuyó cinco décimas, hasta el 0,1%. Este comportamiento se debió, principalmente, al descenso de los precios de los paquetes turísticos, mayor que en octubre del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se situó en el 2,5%, una décima superior a la registrada el mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En octubre la tasa de variación mensual del IPC general fue del 0,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que presentó una variación del 8,2%, que recogió el comportamiento de los precios al comienzo de la temporada de otoño-invierno. Este grupo repercutió 0,287 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, con una tasa del 1,4% y una repercusión de 0,263. Destacaron en este comportamiento los incrementos de los precios de las frutas, la carne, la leche, queso y huevos y los aceites y grasas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que presentó una variación del 0,9%, consecuencia de la subida de precios de la electricidad y, en menor medida, del gas. La repercusión de este grupo en el IPC general fue 0,118."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, con una variación del -0,8% a causa del descenso de los precios de los paquetes turísticos. Este grupo repercutió -0,067 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en octubre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Illes Balears y Comunidad de Madrid presentaron las tasas más elevadas (3,6% ambas) y Región de Murcia la más baja (2,2%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de octubre la tasa de variación anual del IPCA se situó en el 3,2%, dos décimas por encima de la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,5%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

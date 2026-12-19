@@ -1,0 +1,119 @@
+{
+ "id": "ine-ipc-2024-07",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Julio 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0724.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-07-01",
+  "end": "2024-07-31"
+ },
+ "published_at": "2024-08-13",
+ "retrieved_at": "2026-12-19T15:03:57.551190Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de julio se situó en el 2,8%, seis décimas por debajo de la registrada en junio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente descendió dos décimas, hasta el 2,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del -0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,9%, siete décimas por debajo del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Julio 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de julio fue del 2,8%. Esta tasa fue seis décimas inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que situó su variación anual en el 3,2%, 1,9 puntos por debajo de la del mes pasado. Este descenso se debió, en su mayor parte, al descenso de los precios de la electricidad, mayor que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, cuya tasa anual disminuyó 1,1 puntos, hasta el 3,1%. Este comportamiento fue debido, principalmente, a la bajada de los precios de la fruta y de los aceites y grasas, frente a la subida en julio del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, cuya tasa anual descendió 1,4 puntos, hasta el 1,6%. Este descenso se debió a que las subidas de los precios de los paquetes turísticos fueron menores que en julio de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) bajó dos décimas respecto junio, y se situó en el 2,8%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En julio la tasa de variación mensual del IPC general fue del -0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual negativa en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con una tasa del -9,6% y una repercusión de -0,360, debido a las bajadas de precios de la campaña de rebajas de verano."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del -1,8% y una repercusión de -0,226 a causa del descenso de los precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del 1,6%, debida a la subida de los precios de los paquetes turísticos. Este grupo repercutió 0,137 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en julio. Galicia presentó la más elevada (3,1%) y Castilla y León y Cantabria las más bajas (2,5% ambas)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de julio la tasa de variación anual del IPCA se situó en el 2,9%, siete décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del -0,7%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

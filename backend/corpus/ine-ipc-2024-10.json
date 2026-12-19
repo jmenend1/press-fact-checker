@@ -1,0 +1,107 @@
+{
+ "id": "ine-ipc-2024-10",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Octubre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC1024.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-10-01",
+  "end": "2024-10-31"
+ },
+ "published_at": "2024-11-14",
+ "retrieved_at": "2026-12-19T15:03:58.151066Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de octubre se situó en el 1,8%, tres décimas por encima de la registrada en septiembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente aumentó una décima, hasta el 2,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 1,8%, una décima por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Octubre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de octubre fue del 1,8%. Esta tasa fue tres décimas superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el aumento de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que situó su variación anual en el 4,2%, lo que supuso 1,3 puntos por encima de la del mes pasado. Este aumento se debió, en su mayor parte, a la subida de los precios de la electricidad y el gas, frente a la bajada en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual aumentó nueve décimas, hasta el -3,0%. Este comportamiento fue consecuencia de la subida de los precios de los carburantes y lubricantes para vehículos personales, frente a la bajada en octubre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) aumentó una décima respecto septiembre, y se situó en el 2,5%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En octubre la tasa de variación mensual del IPC general fue del 0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que presentó una variación del 8,5%, que recoge el comportamiento de los precios al comienzo de la temporada de otoño-invierno. Este grupo repercutió 0,295 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas alcohólicas, que presentó una variación del 1,4%, debida al aumento de los precios de las frutas y de las legumbres y hortalizas. Este grupo repercutió 0,265 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en octubre. País Vasco presentó la tasa más elevada (2,3%) y Castilla-La Mancha la más baja (1,4%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de octubre la tasa de variación anual del IPCA se situó en el 1,8%, una décima más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,4%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,111 @@
+{
+ "id": "ine-ipc-2026-08",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Agosto 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0826.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-08-01",
+  "end": "2026-08-31"
+ },
+ "published_at": "2026-09-15",
+ "retrieved_at": "2026-12-19T15:04:02.550528Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de agosto se situó en el 4,3%, siete décimas por encima de la registrada en julio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó una décima, hasta el 2,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 4,6%, siete décimas por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Agosto 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de agosto fue del 4,3%, siete décimas por encima de la registrada el mes anterior. Es la más alta desde febrero de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia positiva en la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya variación anual subió más de tres puntos, hasta el 9,5%, la más alta desde agosto de 2022. Esta evolución fue debida, principalmente, al incremento de los precios de los combustibles y lubricantes para vehículos personales, que bajaron en agosto de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, que situó su tasa anual en el 2,3%, lo que supuso siete décimas por encima de la del mes pasado. Este comportamiento se debió, principalmente, a los precios de las frutas y frutos de cáscara, que disminuyeron pero menos que en el mismo mes de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se situó en el 2,9%, una décima inferior a la del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En agosto la tasa mensual del IPC general fue del 0,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión positiva en la variación mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una tasa mensual del 3,3%, a causa del aumento de los precios de combustibles y lubricantes para vehículos personales. Este grupo repercutió 0,534 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que presentó una variación mensual del 0,6% y una repercusión de 0,081, debido al incremento de los precios de los combustibles líquidos, y, en menor medida, de la electricidad y el gas."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en agosto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cantabria presentó el mayor aumento (5,1%) y Canarias el menor (3,8%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de agosto la tasa de variación anual del IPCA se situó en el 4,6%, siete décimas más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,7%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-03",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Marzo 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0324.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-03-01",
+  "end": "2024-03-31"
+ },
+ "published_at": "2024-05-16",
+ "retrieved_at": "2026-12-19T15:04:13.105569Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En marzo se inscribieron en los registros de la propiedad 166.239 fincas, un 19,6% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 19,3% respecto a marzo de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Marzo 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de marzo fue de 166.239, lo que supuso un 19,6% menos que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 88.511, con una disminución anual del 20,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Marzo 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejeuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 86,0% de las compraventas registradas en marzo correspondieron a fincas urbanas y el 14,0% a rústicas. En el caso de las urbanas, el 58,9% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas disminuyó un 19,2% en marzo en tasa anual y el de fincas urbanas un 20,1%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 19,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Marzo 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 93,0% de las viviendas transmitidas por compraventa en marzo eran libres y el 7,0% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa disminuyó un 18,5% y el de protegidas un 28,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 19,9% de las viviendas transmitidas por compraventa en marzo eran nuevas y el 80,1% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas bajó un 14,0% respecto a marzo de 2023 y el de usadas un 20,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Marzo 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Comunidad Foral de Navarra (3,4%) y Cantabria (0,3%) registraron las únicas tasas anuales de variación positivas en marzo en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Andalucía, Illes Balears (ambas -26,6%) y Región de Murcia (-26,1%) presentaron las más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las únicas comunidades autónomas que presentaron aumentos fueron Comunidad Foral de Navarra (37,6%) y Cantabria (3,5%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Illes Balears (-39,0%), Castilla y León (-30,0%) y Extremadura (-28,9%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

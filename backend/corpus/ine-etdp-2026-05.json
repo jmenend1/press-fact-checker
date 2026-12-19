@@ -1,0 +1,115 @@
+{
+ "id": "ine-etdp-2026-05",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Mayo 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0526.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-05-01",
+  "end": "2026-05-31"
+ },
+ "published_at": "2026-07-14",
+ "retrieved_at": "2026-12-19T15:04:22.671896Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En mayo se inscribieron en los registros de la propiedad 200.172 fincas, un 2,6% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 7,3% respecto a mayo de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Mayo 2026. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de mayo fue de 200.172, lo que supuso un 2,6% menos que en el mismo mes de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 111.768, con una disminución anual del 5,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Mayo 2026"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 86,5% de las compraventas registradas en mayo correspondieron a fincas urbanas y el 13,5% a rústicas. En el caso de las urbanas, el 58,4% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas aumentó un 1,2% en mayo en tasa anual, mientras que el de fincas urbanas disminuyó un 6,4%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 7,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Mayo 2026"
+    }
+   ]
+  },
+  {
+   "title": "Compraventas de viviendas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 93,6% de las viviendas transmitidas por compraventa en mayo eran libres y el 6,4% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas disminuyó un 7,2% en mayo en tasa anual y el de protegidas un 8,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 21,1% de las viviendas transmitidas por compraventa en mayo eran nuevas y el 78,9% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas descendió un 6,0% respecto a mayo de 2025 y el de usadas un 7,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Mayo 2026"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Castilla -La Mancha (16,5%), Canarias (7,0%) y Andalucía (4,2%) registraron en mayo las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, La Rioja (-15,1%), Illes Balears (-11,8%) y Cantabria y Región de Murcia (ambas con -11,3%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las únicas comunidades autónomas que presentaron aumentos fueron Extremadura (2,6%) y Andalucía (2,2%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Cantabria (-28,6%), Región de Murcia (-19,1%) e Illes Balears (-16,8%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

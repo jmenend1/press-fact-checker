@@ -1,0 +1,120 @@
+{
+ "id": "ine-ecp-4t2025",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística Continua de Población (ECP). 1 de enero de 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ECP4T25.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-10-01",
+  "end": "2026-01-01"
+ },
+ "published_at": "2026-02-12",
+ "retrieved_at": "2026-12-19T15:04:04.951045Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población de España aumentó en 81.520 personas durante el cuarto trimestre de 2025 y se situó en 49.570.725 habitantes a 1 de enero de 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "España supera por primera vez los 10 millones de habitantes nacidos en el extranjero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes fueron la colombiana, la venezolana y la marroquí."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunitat Valenciana (0,34%), Castilla-La Mancha (0,27%) y Comunidad de Madrid (0,24%) experimentaron los mayores aumentos de población."
+    }
+   ]
+  },
+  {
+   "title": "Estadística Continua de Población (ECP). 1 de enero de 2026. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población residente en España aumentó en 81.520 personas en el cuarto trimestre y se situó en 49.570.725 habitantes a 1 de enero de 2026. Es el valor máximo de la serie histórica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el crecimiento poblacional estimado fue de 442.428 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Población por nacionalidad y lugar de nacimiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El crecimiento poblacional de España se debió al incremento de personas nacidas en el extranjero, ya que el número de nacidas en España disminuyó. Esta población nacida en el extranjero superó por primera vez los 10 millones -10.004.581 personas- y fue mayor que la de nacionalidad extranjera, debido a los procesos de adquisiciones de nacionalidad española."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el número de extranjeros aumentó en 56.431 personas durante el trimestre, hasta 7.243.561. La población de nacionalidad española creció en 25.089."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuarto trimestre de 2025"
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hogares se situó en 19.746.638 a 1 de enero de 2026, con un aumento de 46.332 durante el cuarto trimestre de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución del número de hogares en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales."
+    }
+   ]
+  },
+  {
+   "title": "Migraciones exteriores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes durante el cuarto trimestre de 2025 fueron la colombiana (con 36.600 llegadas a España), la venezolana (27.000) y la marroquí (22.000)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las nacionalidades más numerosas de los emigrantes fueron la marroquí (con 13.000 salidas), la colombiana (12.500) y la española (7.900)."
+    }
+   ]
+  },
+  {
+   "title": "Población por comunidades y ciudades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Durante el cuarto trimestre de 2025 la población creció en todas las comunidades autónomas, salvo en Illes Balears. También creció en la ciudad autónoma de Ceuta y descendió en la ciudad autónoma de Melilla. Los mayores incrementos se dieron en Comunitat Valenciana (0,34%), Castilla-La Mancha (0,27%) y Comunidad de Madrid (0,24%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

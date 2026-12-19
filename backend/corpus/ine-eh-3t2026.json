@@ -1,0 +1,116 @@
+{
+ "id": "ine-eh-3t2026",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística sobre Ejecuciones Hipotecarias (EH). Tercer trimestre 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/EH3T26.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-07-01",
+  "end": "2026-09-30"
+ },
+ "published_at": "2026-12-04",
+ "retrieved_at": "2026-12-19T15:04:36.505959Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las inscripciones de certificaciones por ejecuciones hipotecarias iniciadas en los registros de la propiedad se incrementaron un 11,0% en el tercer trimestre en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ejecuciones sobre viviendas de personas físicas aumentaron un 12,9%. Y las iniciadas sobre viviendas habituales, un 15,8%."
+    }
+   ]
+  },
+  {
+   "title": "Estadística sobre Ejecuciones Hipotecarias (EH). Tercer trimestre 2026. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de inscripciones de certificaciones por ejecuciones hipotecarias iniciadas en los registros de la propiedad en el tercer trimestre fue de 4.433, lo que supuso un incremento del 11,0% respecto al mismo periodo del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ejecuciones sobre viviendas de personas físicas aumentaron un 12,9%. Entre ellas, las iniciadas sobre viviendas habituales subieron un 15,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas. Tercer trimestre 2026"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye locales, garajes, oficinas, trasteros, naves, edificios destinados a viviendas, otros edificios y aprovechamientos urbanísticos."
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas según naturaleza de la finca",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las ejecuciones hipotecarias sobre viviendas concentraron el 70,3% del total de ejecuciones hipotecarias en el tercer trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 53,8% del total de ejecuciones hipotecarias eran viviendas habituales de personas físicas, el 10,0% otras viviendas de personas físicas y el 6,5% de personas jurídicas. Por su parte, las ejecuciones hipotecarias de otras urbanas representaron el 21,9% del total."
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas sobre viviendas según estado",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 7,8% de las ejecuciones hipotecarias en el tercer trimestre fueron sobre viviendas nuevas y el 92,2% sobre usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de ejecuciones hipotecarias sobre viviendas nuevas aumentó un 27,4% en tasa anual y el de usadas un 12,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas sobre viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tercer trimestre 2026"
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias sobre vivienda según el año de inscripción de la hipoteca",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 16,2% de las ejecuciones hipotecarias iniciadas sobre viviendas en el tercer trimestre correspondió a hipotecas constituidas hasta 2004, el 14,6% a hipotecas constituidas en 2007 y el 14,0% a hipotecas de 2006."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El periodo 2005-2008 concentró el 47,0% de las ejecuciones hipotecarias iniciadas este trimestre."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las comunidades con mayor número de certificaciones por ejecuciones hipotecarias sobre el total de fincas este trimestre fueron Andalucía (1.047), Cataluña (866) y Comunitat Valenciana (438). Por su parte, La Rioja (15), Comunidad Foral de Navarra (19) y País Vasco (46) registraron el menor número."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de viviendas, Andalucía (742), Cataluña (679) y Comunitat Valenciana (438) presentaron el mayor número de ejecuciones. Los menores se dieron en La Rioja y Comunidad Foral de Navarra (ambas con 12) y Cantabria y País Vasco (ambas con 33)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas. Tercer trimestre 2026"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

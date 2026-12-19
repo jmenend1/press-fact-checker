@@ -1,0 +1,78 @@
+{
+ "id": "ine-ipv-2t2024",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda (IPV). Base 2015. Segundo trimestre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPV2T24.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-04-01",
+  "end": "2024-06-30"
+ },
+ "published_at": "2024-09-05",
+ "retrieved_at": "2026-12-19T15:04:06.151246Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del Índice de Precios de Vivienda se situó en el 7,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la vivienda nueva fue del 11,2%, y la de segunda mano del 7,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda subieron un 3,6% respecto al trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda (IPV). Base 2015. Segundo trimestre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda (IPV) en el segundo trimestre de 2024 aumentó un punto y medio, y se situó en el 7,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, la tasa anual de la vivienda nueva subió 1,1 puntos, hasta el 11,2%. Se trata de la tasa anual más alta desde el tercer trimestre de 2007."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, la variación de la vivienda de segunda mano se situó en el 7,3%, con un aumento de 1,6 puntos respecto a la registrada el trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución trimestral de los precios de vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación trimestral del IPV general en el segundo trimestre fue del 3,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, los precios de la vivienda nueva aumentaron un 2,7% en el segundo trimestre de 2024 respecto al primero. Por su parte, los precios de la vivienda de segunda mano subieron un 3,7%."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda presentaron tasas anuales positivas en todas las comunidades en el segundo trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mayores subidas de precios se produjeron en Comunidad Foral de Navarra (10,3%), Aragón (9,9%) y Andalucía (9,5%). Y las menores, en Castilla¿La Mancha (5,3%), Illes Balears y Extremadura (6,2% en ambas)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

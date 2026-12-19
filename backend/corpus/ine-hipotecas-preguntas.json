@@ -1,0 +1,195 @@
+{
+ "id": "ine-hipotecas-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística de Hipotecas (H). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736170236&idp=1254735576606",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2003-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:45.978975Z",
+ "sections": [
+  {
+   "title": "¿Qué es la Estadística de Hipotecas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Es una operación que ofrece información mensual sobre constituciones de hipotecas inscritas en los Registros de la Propiedad de todo el territorio nacional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Su objetivo es proporcionar información sobre el número de nuevas hipotecas constituidas sobre bienes inmuebles y el importe de los nuevos créditos hipotecarios, así como sobre las modificaciones y cancelaciones registrales de hipotecas, permitiendo conocer la evolución de la actividad hipotecaria en España."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información proporciona la Estadística de Hipotecas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística ofrece información sobre el número de hipotecas constituidas durante el mes de referencia y sobre el importe de los nuevos créditos hipotecarios asociados a ellas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Asimismo, proporciona información sobre las hipotecas con cambios en sus condiciones y sobre las cancelaciones registrales, desagregando los resultados según variables como la naturaleza de la finca hipotecada, la entidad prestamista, la comunidad autónoma o la provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No proporciona información sobre el número total de hipotecas en vigor, ni sobre el saldo total vivo de las mismas, sino sobre las operaciones realizadas cada mes y sus importes."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué operaciones incluye?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística de Hipotecas incluye tres tipos de operaciones: las hipotecas constituidas, las hipotecas con cambios registrales y las hipotecas canceladas registralmente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las modificaciones, la estadística recoge tanto las novaciones, cuando cambian las condiciones del préstamo con la misma entidad financiera, las subrogaciones al acreedor, cuando cambia la entidad acreedora, y las subrogaciones al deudor, cuando cambia el titular del préstamo."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué inmuebles forman parte de la estadística?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística incluye las fincas rústicas y las fincas urbanas inscritas en los Registros de la Propiedad sobre las que se constituye una hipoteca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dentro de las fincas urbanas se distinguen diferentes tipos de inmuebles, como viviendas, solares y otras fincas urbanas (locales, garajes, oficinas, etc.), lo que permite analizar la evolución de la actividad hipotecaria para cada categoría."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué variables analiza la Estadística de Hipotecas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística analiza variables relacionadas con las características de las hipotecas y de los bienes inmuebles hipotecados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre ellas figuran el número de hipotecas, el capital prestado, el importe medio de las operaciones, la naturaleza de la finca hipotecada, la entidad prestamista, el tipo de interés inicial, el plazo de los préstamos y las modificaciones o cancelaciones registrales."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se obtienen los datos?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La información procede de los Registros de la Propiedad de todo el territorio nacional, que facilitan al INE los datos relativos a las hipotecas inmobiliarias inscritas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Posteriormente, la información es sometida a procesos de validación y depuración para garantizar la coherencia y la calidad de los resultados antes de su difusión."
+    }
+   ]
+  },
+  {
+   "title": "¿Con qué periodicidad se publican los resultados?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística de Hipotecas es una operación continua cuyos resultados se publican con periodicidad mensual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta frecuencia permite realizar un seguimiento de la evolución del mercado hipotecario y analizar su comportamiento a lo largo del tiempo."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué se entiende por una hipoteca?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Una hipoteca es un contrato mediante el cual un bien inmueble se ofrece como garantía para asegurar el cumplimiento de una obligación, normalmente la devolución de un préstamo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las hipotecas deben estar inscritas en el Registro de la Propiedad. reflejando el importe de la obligación garantizada y, en su caso, los intereses asociados a la operación."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información ofrece sobre el importe y las condiciones de las hipotecas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística proporciona información sobre el capital prestado y el importe medio de las hipotecas constituidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "También ofrece información sobre determinadas condiciones financieras de las hipotecas sobre viviendas, como el tipo de interés inicial aplicado, el plazo medio de los préstamos y la distribución entre tipos de interés fijo y variable."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué diferencias existen entre las hipotecas constituidas, modificadas y canceladas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las hipotecas constituidas corresponden a nuevas operaciones inscritas en los Registros de la Propiedad durante el periodo de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las hipotecas modificadas son aquellas en las que se producen cambios en sus condiciones mediante novación o subrogación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las hipotecas canceladas son aquellas cuya garantía hipotecaria ha quedado extinguida y así consta en el Registro de la Propiedad."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo deben interpretarse los resultados de la estadística?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los resultados reflejan la evolución de la actividad hipotecaria registrada en España durante el periodo de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para su correcta interpretación conviene tener en cuenta que la fecha de referencia corresponde a la inscripción de la operación en el Registro de la Propiedad, que puede no coincidir con la fecha de formalización de la escritura pública."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué utilidad tienen estos datos?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística de Hipotecas constituye una fuente de información para conocer la evolución del mercado hipotecario y del crédito inmobiliario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sus resultados son utilizados por investigadores, empresas, ciudadanos, el sector financiero y las Administraciones Públicas para analizar la actividad hipotecaria y su evolución territorial y temporal."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo garantiza el INE la calidad y fiabilidad de la información?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE aplica procedimientos de control y validación durante todas las fases del proceso estadístico, desde la recepción de la información hasta la difusión de los resultados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, esta operación estadística se elabora de acuerdo con los principios del Código de Buenas Prácticas de las Estadísticas Europeas, que garantizan la calidad, independencia y fiabilidad de la información estadística oficial."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

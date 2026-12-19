@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-06",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Junio 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0624.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-06-01",
+  "end": "2024-06-30"
+ },
+ "published_at": "2024-08-05",
+ "retrieved_at": "2026-12-19T15:04:14.816901Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En junio se inscribieron en los registros de la propiedad 175.540 fincas, un 8,6% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 6,1% respecto a junio de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Junio 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de junio fue de 175.540, lo que supuso un 8,6% menos que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 95.978, con una disminución anual del 8,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Junio 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 86,9% de las compraventas registradas en junio correspondieron a fincas urbanas y el 13,1% a rústicas. En el caso de las urbanas, el 60,1% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas bajó un 4,9% en junio en tasa anual y el de fincas urbanas un 9,4%. Dentro de estas últimas, las compraventas de viviendas registraron una disminución anual del 6,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Junio 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 92,7% de las viviendas transmitidas por compraventa en junio eran libres y el 7,3% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa disminuyó un 5,6% y el de protegidas un 11,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 20,4% de las viviendas transmitidas por compraventa en junio eran nuevas y el 79,6% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 0,9% respecto a junio de 2023, mientras que el de usadas se redujo un 7,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Junio 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Aragón (8,8%), Comunidad Foral de Navarra (6,6%) y Cantabria (1,4%) registraron las tasas anuales de variación más elevadas en junio en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, País Vasco (-17,9%), Comunidad de Madrid (-13,1%) y Principado de Asturias (-12,4%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los únicos aumentos fueron Galicia (10,0%), Región de Murcia (6,0%) y La Rioja (0,3%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Canarias (-20,1%), Illes Balears (-17,6%) y Aragón (-14,2%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

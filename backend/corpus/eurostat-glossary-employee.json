@@ -1,0 +1,35 @@
+{
+ "id": "eurostat-glossary-employee",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Employee",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Employee",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:52.367741Z",
+ "sections": [
+  {
+   "title": "Glossary. Employee",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "An employee is a person who has a contract to carry out work for an employer and receives compensation in the form of wages, salaries, fees, gratuities, piecework pay or remuneration in kind. Specific statistical domains use a more precise definition:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "employee in Labour force survey (LFS) (surveyed from households)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "employee in structural business statistics (SBS) (surveyed from enterprises)"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

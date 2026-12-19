@@ -1,0 +1,120 @@
+{
+ "id": "ine-ecp-4t2024",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística Continua de Población (ECP). 1 de enero de 2025. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ECP4T24.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-10-01",
+  "end": "2025-01-01"
+ },
+ "published_at": "2025-02-13",
+ "retrieved_at": "2026-12-19T15:04:04.149495Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población de España aumentó en 115.612 personas durante el cuarto trimestre de 2024 y se situó en 49.077.984 habitantes a 1 de enero de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes fueron la colombiana, la venezolana y la marroquí."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunitat Valenciana (0,47%), Comunidad de Madrid (0,44%) y Cataluña (0,34%) experimentaron los mayores aumentos de población."
+    }
+   ]
+  },
+  {
+   "title": "Estadística Continua de Población (ECP). 1 de enero de 2025. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población residente en España aumentó en 115.612 personas en el cuarto trimestre y se situó en 49.077.984 habitantes a 1 de enero de 2025. Es el valor máximo de la serie histórica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el crecimiento poblacional estimado fue de 458.289 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2024"
+    }
+   ]
+  },
+  {
+   "title": "Población por nacionalidad y lugar de nacimiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El crecimiento poblacional se debió al incremento de personas nacidas en el extranjero, ya que las personas nacidas en España disminuyeron. Esta población nacida en el extranjero –de 9.379.972 personas– fue mayor que la de nacionalidad extranjera, debido a los procesos de adquisiciones de nacionalidad española."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el número de extranjeros aumentó en 100.793 personas durante el trimestre, hasta 6.852.348. La población de nacionalidad española aumentó en 14.819 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuarto trimestre de 2024"
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hogares se situó en 19.425.559 a 1 de enero de 2025, con un aumento de 33.401 durante el cuarto trimestre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución del número de hogares en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2021"
+    }
+   ]
+  },
+  {
+   "title": "Migraciones exteriores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes durante el cuarto trimestre de 2024 fueron la colombiana (con 43.400 llegadas a España), la venezolana (30.500) y la marroquí (27.700)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las nacionalidades más numerosas de los emigrantes fueron la marroquí (con 12.300 salidas), la colombiana (11.900) y la rumana (9.900)."
+    }
+   ]
+  },
+  {
+   "title": "Población por comunidades y ciudades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Durante el cuarto trimestre de 2024 la población creció en todas las comunidades autónomas y en las ciudades autónomas de Ceuta y Melilla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por comunidades, los mayores incrementos se dieron en Comunitat Valenciana (0,47%), Comunidad de Madrid (0,44%) y Cataluña (0,34%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

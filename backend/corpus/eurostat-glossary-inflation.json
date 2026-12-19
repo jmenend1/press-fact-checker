@@ -1,0 +1,51 @@
+{
+ "id": "eurostat-glossary-inflation",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Inflation",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Inflation",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:54.169368Z",
+ "sections": [
+  {
+   "title": "Glossary. Inflation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Inflation is an increase in the general price level of goods and services. When there is inflation in an economy, the value of money decreases because a given amount will buy fewer goods and services than before."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Inflation in an economy is often calculated by examining a basket of goods and services and comparing the changes in the prices of that basket over time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The inflation rate is the percentage change in the price index for a given period compared to that recorded in a previous period. It is usually calculated on a year-on-year or annual basis."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For an index value of 183.1 for January of this year, and an index value of 178.4 recorded in January last year, the annual rate of inflation of January this year would be:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "(183.1 / 178.4 − 1) * 100 = 2.6 %"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Similarly, one may compile month-on-month rates of change or average annual rates of change."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Deflation is the opposite of inflation. It is a decrease in the general price level of goods and services and represents an increase in the value of money, where an amount of money can be exchanged for more goods and services."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

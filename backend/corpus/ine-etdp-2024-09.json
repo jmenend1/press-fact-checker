@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-09",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Septiembre 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0924.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-09-01",
+  "end": "2024-09-30"
+ },
+ "published_at": "2024-11-18",
+ "retrieved_at": "2026-12-19T15:04:15.237272Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En septiembre se inscribieron en los registros de la propiedad 195.480 fincas, un 27,3% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas aumentaron un 41,5% respecto a septiembre de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Septiembre 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de septiembre fue de 195.480, lo que supuso un 27,3% más que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 113.777, con un crecimiento anual del 37,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Septiembre 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 89,1% de las compraventas registradas en septiembre correspondieron a fincas urbanas y el 10,9% a rústicas. En el caso de las urbanas, el 61,0% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas aumentó un 16,9% en septiembre en tasa anual y el de fincas urbanas un 40,8%. Dentro de estas últimas, las compraventas de viviendas registraron un aumento anual del 41,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Septiembre 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 92,4% de las viviendas transmitidas por compraventa en septiembre eran libres y el 7,6% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa aumentó un 41,3% y el de protegidas un 43,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 20,2% de las viviendas transmitidas por compraventa en septiembre eran nuevas y el 79,8% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 54,9% respecto a septiembre de 2023 y el de usadas un 38,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Septiembre 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Aragón (52,2%) y Comunidad de Madrid (43,4%) registraron las mayores tasas anuales de variación en septiembre en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Comunidad Foral de Navarra (12,0%) y Canarias (15,2%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Extremadura (79,3%), País Vasco (67,4%) y Principado de Asturias (57,3%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Comunidad Foral de Navarra (18,0%), Illes Balears (18,5%) y Región de Murcia (32,2%) registraron los menores crecimientos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": "ine-etdp-2026-07",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Julio 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0726.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-07-01",
+  "end": "2026-07-31"
+ },
+ "published_at": "2026-09-25",
+ "retrieved_at": "2026-12-19T15:04:23.070635Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En julio se inscribieron en los registros de la propiedad 205.870 fincas, un 1,8% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 5,1% respecto a julio de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Julio 2026. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de julio fue de 205.870, lo que supuso un 1,8% menos que en el mismo mes de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 117.538, con un descenso anual del 3,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Julio 2026"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 88,4% de las compraventas registradas en julio correspondieron a fincas urbanas y el 11,6% a rústicas. En el caso de las urbanas, el 59,1% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas se redujo un 1,7% en julio en tasa anual, y el de fincas urbanas un 4,0%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 5,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Julio 2026"
+    }
+   ]
+  },
+  {
+   "title": "Compraventas de viviendas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 93,8% de las viviendas transmitidas por compraventa en julio eran libres y el 6,2% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas disminuyó un 4,4% en julio en tasa anual y el de protegidas un 14,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 21,6% de las viviendas transmitidas por compraventa en julio eran nuevas y el 78,4% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas descendió un 1,4% respecto a julio de 2025 y el de usadas un 6,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Julio 2026"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Galicia (17,8%), Canarias (5,5%) y Principado de Asturias (3,3%) registraron en julio las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Extremadura (-11,4%), Illes Balears (-9,7%) y La Rioja (-9,0%) fueron las comunidades autónomas que presentaron mayores tasas negativas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Comunidad Foral de Navarra (26,4%), Galicia (10,8%) y Castilla y León (9,7%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Principado de Asturias (-15,2%), Illes Balears (-14,3%) y País Vasco (-12,4%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

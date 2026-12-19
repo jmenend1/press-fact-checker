@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-11",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Noviembre 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP1124.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-11-01",
+  "end": "2024-11-30"
+ },
+ "published_at": "2025-01-20",
+ "retrieved_at": "2026-12-19T15:04:16.980567Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En noviembre se inscribieron en los registros de la propiedad 188.850 fincas, un 5,0% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas aumentaron un 15,0% respecto a noviembre de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Noviembre 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de noviembre fue de 188.850, lo que supuso un 5,0% más que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 105.211, con un crecimiento anual del 11,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Noviembre 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 87,1% de las compraventas registradas en noviembre correspondieron a fincas urbanas y el 12,9% a rústicas. En el caso de las urbanas, el 59,2% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas aumentó un 4,0% en noviembre en tasa anual y el de fincas urbanas un 12,8%. Dentro de estas últimas, las compraventas de viviendas registraron un aumento anual del 15,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Noviembre 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 92,4% de las viviendas transmitidas por compraventa en noviembre eran libres y el 7,6% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa aumentó un 14,5% y el de protegidas un 21,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 22,7% de las viviendas transmitidas por compraventa en noviembre eran nuevas y el 77,3% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 37,4% respecto a noviembre de 2023 y el de usadas un 9,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Noviembre 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Extremadura (23,1%), Principado de Asturias (22,9%) y La Rioja (19,3%) registraron las mayores tasas anuales de variación en noviembre en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Región de Murcia (-12,3%), Canarias (-3,3%) e Illes Balears (-1,9%) fueron las únicas comunidades con tasas anuales negativas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron La Rioja (58,2%), Comunidad de Madrid (35,0%) y Castilla-La Mancha (33,9%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Illes Balears (-4,3%) fue la única comunidad que registró tasa anual negativa."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

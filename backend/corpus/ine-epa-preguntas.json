@@ -1,0 +1,228 @@
+{
+ "id": "ine-epa-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Encuesta de Población Activa (EPA). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736176918&idp=1254735976595",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2001-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:36.908757Z",
+ "sections": [
+  {
+   "title": "¿Qué es la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA es una operación estadística continua y por muestreo que realiza el INE para medir la actividad, ocupación y paro de la población residente. Es la fuente principal para el seguimiento trimestral del mercado de trabajo en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se dirige a personas que residen en viviendas familiares principales (residencia habitual) y, por lo tanto, no recoge a las que residen en alojamientos colectivos (como residencias, cuarteles o conventos)."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se realiza la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA es una encuesta por muestreo que se realiza mediante entrevistas estructuradas y directas en hogares. La muestra es de unos 46.000 hogares al trimestre o, lo que es lo mismo, unas 110.000 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada hogar seleccionado permanece en la muestra durante seis trimestres consecutivos, y se le entrevista una vez por trimestre. Esto permite medir con precisión los cambios que experimentan las mismas familias a lo largo de un año y medio."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo son las entrevistas y el cuestionario de la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La primera entrevista que se realiza a cada hogar se hace por vía telefónica -o, si no es posible, de forma presencial o por ordenador-, previo aviso por carta oficial del INE al informante. Las sucesivas entrevistas se realizan en su mayoría por teléfono, o también por internet o de forma presencial, dependiendo de la preferencia del informante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al tratarse de una encuesta continua, las entrevistas se distribuyen de manera homogénea a lo largo de todas las semanas del año, para asegurar la calidad y comparabilidad de los resultados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El cuestionario donde se detallan las preguntas y el flujo de la entrevista según las respuestas del hogar se puede consultar en la página web del INE. En concreto, en este enlace."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se seleccionan los hogares para participar en la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE selecciona los hogares aleatoriamente, en todas las secciones censales de España, para garantizar así la representatividad de la EPA a nivel geográfico."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo sé que tengo que participar en la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE enviará primero una carta postal a su domicilio en la que le comunicará que ha sido seleccionado en la muestra de la EPA."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En esa carta encontrará información oficial sobre la encuesta, así como datos de contacto para que pueda comprobar la veracidad de la comunicación. Posteriormente, se pondrá en contacto con usted por vía telefónica o mediante visita presencial."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE nunca solicitará información personal confidencial para la EPA -ni para ninguna de sus encuestas- por correo electrónico ni por SMS."
+    }
+   ]
+  },
+  {
+   "title": "¿Es obligatoria la participación en la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Sí. Las encuestas incluidas en el Plan Estadístico Nacional, entre ellas la EPA, son obligatorias para los hogares seleccionados, de acuerdo con la normativa estadística."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo protege el INE los datos personales que aporto a la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE está obligado por la Ley de Función Estadística Pública a proteger la confidencialidad de los datos que suministran los informantes. Y este secreto estadístico rige en todo el proceso de producción y difusión de resultados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la EPA la información recogida se usa exclusivamente con fines estadísticos y se anonimiza antes de su difusión, lo que impide la identificación de personas o de hogares."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información ofrece la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EPA proporciona trimestralmente datos de la población de 16 o más años atendiendo a estas categorías:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocupados: personas que han trabajado al menos una hora en la semana de referencia o mantienen un empleo del que están temporalmente ausentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Parados: personas sin empleo que han buscado activamente trabajo en las cuatro últimas semanas y que están disponibles para trabajar. También se considera parada a la persona que, habiendo encontrado un trabajo, se va a incorporar a él en un período inferior o igual a tres meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Activos: La población activa es la suma de ocupados y parados. Inactivos: personas que no están clasificadas como ocupadas ni como paradas. Por ejemplo, estudiantes, jubilados, personas dedicadas a labores del hogar, rentistas..."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La EPA publica tasas de actividad, paro y empleo a nivel nacional, así como datos para comunidades autónomas y provincias. También se difunden microdatos, previamente anonimizados y con la debida protección de la confidencialidad del informante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El periodo de referencia de la información es, con carácter general, la semana anterior a la entrevista, mientras que el periodo de referencia de los resultados es el trimestre."
+    }
+   ]
+  },
+  {
+   "title": "¿Cada cuánto tiempo se publican los resultados?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE publica los resultados de la EPA cada trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, se difunden resultados anuales de media de los cuatro trimestres, de salarios del empleo principal y de otras variables de submuestra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y cada año se publica un módulo especial sobre temáticas diversas."
+    }
+   ]
+  },
+  {
+   "title": "¿Son públicos los errores de muestreo de la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Sí. En la sección de resultados de la EPA se publican los errores de muestreo, así como otros avisos y documentación técnica asociada."
+    }
+   ]
+  },
+  {
+   "title": "¿Hay otras operaciones derivadas de la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Sí. El INE publica la estadística de flujos de la población activa, que recoge información relativa al seguimiento de la población entre un trimestre y el anterior en valores absolutos, en lo referente a su relación con el mercado laboral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos datos vinculan las situaciones en las que se encuentra una persona en dos momentos de tiempo sobre la base de la EPA, para poder analizar así su evolución."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué metodología utiliza la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La metodología de la EPA sigue los criterios de la Organización Internacional del Trabajo (OIT) y de la oficina estadística de la Unión Europea (Eurostat)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La EPA proporciona información para la Encuesta Comunitaria de Fuerza de Trabajo, garantizando armonización conceptual y metodológica con sus homólogas europeas, lo que asegura la comparabilidad entre ellas. Por ello, se ajusta a los reglamentos comunitarios que regulan, entre otros aspectos, las variables a analizar, las definiciones a utilizar y las periodicidades para cada una."
+    }
+   ]
+  },
+  {
+   "title": "¿En qué se diferencian los datos de la EPA con los de otras fuentes del mercado laboral, como el paro registrado o las afiliaciones a la Seguridad Social?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los resultados y funciones de la EPA y de otras fuentes del mercado de trabajo son distintos y complementarios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Así, mientras que la EPA es una encuesta por muestreo que clasifica a las personas según su relación con la actividad y que se basa en criterios técnicos estables y armonizados a nivel internacional, los registros administrativos -como el paro registrado o las afiliaciones a la Seguridad Social- dependen de normas legales que pueden variar con el tiempo (como cambios en contratos, requisitos de inscripción, etc.)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, la EPA incluye personas que, aunque buscan empleo, no están inscritas en las oficinas públicas y, por tanto, no se contabilizan en los datos de paro registrado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por todo ello, los niveles y variaciones entre estas operaciones pueden diferir. No obstante, el INE publica estudios comparativos de empleo EPA y datos de afiliación, así como de paro EPA y de los servicios públicos de empleo."
+    }
+   ]
+  },
+  {
+   "title": "¿Dónde encontrar los cuestionarios, definiciones y documentación técnica de la EPA?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Toda la documentación (cuestionarios, publicaciones, metodologías, datos, series y microdatos) está disponible INEbase."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Encuesta de Población Activa / Cuestionario"
+    },
+    {
+     "kind": "paragraph",
+     "text": "INEbase / Mercado laboral / Actividad, ocupación y paro / Encuesta de población activa / Metodología"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

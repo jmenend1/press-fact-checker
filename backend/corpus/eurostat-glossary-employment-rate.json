@@ -1,0 +1,27 @@
+{
+ "id": "eurostat-glossary-employment-rate",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Employment rate",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Employment_rate",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:52.567525Z",
+ "sections": [
+  {
+   "title": "Glossary. Employment rate",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The employment rate is the percentage of employed persons in relation to the comparable total population. For the overall employment rate, the comparison is made with the population of working-age; but employment rates can also be calculated for a particular age group and/or gender in a specific geographical area (for example the males of age 15-24 employed versus total in one European Union (EU) Member State)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

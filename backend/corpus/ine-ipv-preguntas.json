@@ -1,0 +1,204 @@
+{
+ "id": "ine-ipv-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Índice de Precios de Vivienda (IPV). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736152838&idp=1254735976607",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2007-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:43.855361Z",
+ "sections": [
+  {
+   "title": "¿Qué es el Índice de Precios de Vivienda (IPV)?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Vivienda (IPV) es una operación estadística cuyo objetivo es medir la evolución de los precios de compraventa de la vivienda en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Proporciona información sobre la variación de los precios de la vivienda libre, tanto nueva como de segunda mano."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La fuente de información que utiliza procede de las bases de datos sobre viviendas escrituradas del Consejo General del Notariado, de donde obtiene los precios de transacción de las viviendas."
+    }
+   ]
+  },
+  {
+   "title": "¿Para qué sirve el IPV?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV constituye uno de los principales indicadores para el seguimiento de la evolución del mercado inmobiliario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre sus principales usos destacan:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Seguimiento del precio en el mercado de la vivienda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Elaboración de estudios económicos e inmobiliarios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Diseño y evaluación de políticas públicas relacionadas con vivienda y urbanismo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Asimismo, constituye un indicador de referencia para Administraciones Públicas, empresas, analistas e investigadores."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información ofrece el IPV?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV ofrece información sobre la evolución de los precios de compraventa de vivienda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre la información que proporciona destacan:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Índices."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tasas de variación trimestral, anual y acumulada de los precios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos para vivienda nueva y de segunda mano."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Resultados desagregados territorialmente."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué tipo de viviendas incluye el IPV?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV incluye viviendas libres adquiridas por compraventa (tanto nueva como de segunda mano) y no incluye viviendas de protección oficial ni otros tipos de inmuebles distintos de la vivienda residencial."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se calcula el IPV?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV se calcula a partir de información procedente de operaciones reales de compraventa de viviendas escrituradas ante notario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con los datos que proporciona el Consejo General del Notariado también se determinan las ponderaciones que se asignan a cada conjunto de viviendas con características comunes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La muestra utilizada para esta estadística comprende todas las viviendas escrituradas en el trimestre de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La metodología empleada permite medir la evolución de los precios manteniendo constantes las características de las viviendas, con el objetivo de reflejar únicamente la variación de precios. El cálculo del índice sigue criterios metodológicos armonizados a nivel europeo."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué diferencia existe entre vivienda nueva y vivienda de segunda mano?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Vivienda nueva es aquella que se transmite por primera vez tras su construcción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda de segunda mano hace referencia a viviendas que ya han sido transmitidas previamente y vuelven a ser objeto de compraventa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El IPV ofrece resultados diferenciados para ambos tipos de vivienda debido a sus características y comportamientos específicos dentro del mercado inmobiliario."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué detalle territorial ofrece?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV ofrece resultados nacionales y datos desagregados por comunidades autónomas, lo que permite analizar diferencias territoriales en la evolución de los precios de la vivienda."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo deben interpretarse las tasas de variación del IPV?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las tasas de variación muestran cómo evolucionan los precios de la vivienda respecto a periodos anteriores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa trimestral refleja el comportamiento de los precios entre un trimestre y el inmediatamente anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual refleja el comportamiento de los precios entre un trimestre y el mismo trimestre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, con los índices publicados se pueden obtener variaciones entre cualquier periodo."
+    }
+   ]
+  },
+  {
+   "title": "¿Por qué el IPV puede diferir de otros indicadores del mercado inmobiliario?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los resultados del IPV puede presentar diferencias respecto a otros indicadores inmobiliarios debido a aspectos metodológicos, fuentes de información utilizadas y ámbito de cobertura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El índice elaborado por el INE sigue criterios estadísticos armonizados a nivel europeo y utiliza una metodología específica orientada a medir exclusivamente la evolución de precios de compraventa de vivienda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mide, por tanto, la evolución de los precios escriturados. El IPV no mide los precios de oferta como hacen otros indicadores elaborados con finalidades o metodologías distintas."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se garantiza la calidad de los resultados del IPV?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE aplica distintos procedimientos metodológicos y estadísticos para garantizar la calidad y fiabilidad del IPV."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre ellos destacan la aplicación de metodologías armonizadas a nivel europeo, la validación y depuración de la información, y la revisión y control estadístico de los resultados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos procedimientos permiten asegurar la coherencia y comparabilidad de la información difundida. Y tanto a nivel nacional como internacional."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

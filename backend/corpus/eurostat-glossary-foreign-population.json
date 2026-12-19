@@ -1,0 +1,27 @@
+{
+ "id": "eurostat-glossary-foreign-population",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Foreign population",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Foreign_population",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:55.162753Z",
+ "sections": [
+  {
+   "title": "Glossary. Foreign population",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Foreign population or foreigners refer to persons who are not citizens of the country in which they reside, including persons of unknown citizenship and stateless persons."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

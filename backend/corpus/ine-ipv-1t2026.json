@@ -1,0 +1,137 @@
+{
+ "id": "ine-ipv-1t2026",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda (IPV). Base 2025. Primer trimestre 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/IPV1T26.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-01-01",
+  "end": "2026-03-31"
+ },
+ "published_at": "2026-06-08",
+ "retrieved_at": "2026-12-19T15:04:07.549528Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del Índice de Precios de Vivienda se situó en el 12,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la vivienda nueva fue del 9,1%, y la de segunda mano del 13,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda subieron un 3,5% respecto al trimestre anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A partir del primer trimestre de 2026, el año base o año de referencia del IPV es 2025."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda (IPV). Base 2025. Primer trimestre 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda (IPV) no varió respecto al trimestre anterior, y se mantuvo en el 12,9% en el primer trimestre de 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, la tasa anual de la vivienda nueva disminuyó 2,1 puntos, hasta el 9,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, la variación de la vivienda de segunda mano se situó en el 13,5%, con un aumento de 0,4 puntos respecto a la registrada el trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución trimestral de los precios de vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación trimestral del IPV general en el primer trimestre fue del 3,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, tanto los precios de la vivienda nueva como los de la vivienda de segunda mano aumentaron un 3,5% en el primer trimestre de 2026 respecto al cuarto de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda presentaron tasas anuales positivas en todas las comunidades y ciudades autónomas en el primer trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mayores subidas de precios se produjeron en Aragón y Región de Murcia (15,6% ambas) y Castilla y León y la ciudad autónoma de Ceuta (14,9% ambas). Y las menores, en Cataluña y Comunidad Foral de Navarra (10,5% ambas) y País Vasco (10,3%)."
+    }
+   ]
+  },
+  {
+   "title": "Anexo informativo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV que se publica hoy incluye dos novedades metodológicas: por un lado, el cambio del periodo de referencia de los índices, que pasa de ser el año 2015=100 al año 2025=100. Y, por otro, la actualización del modelo estadístico utilizado para su cálculo, así como la estructura de ponderaciones de las tipologías de vivienda."
+    }
+   ]
+  },
+  {
+   "title": "Nuevo año de referencia del IPV 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A partir del primer trimestre de 2026, el año base o año de referencia del IPV es 2025. De este modo, coincide con el periodo de referencia del índice de precios de vivienda armonizado (Housing Price Index), que cambia también al año 2025, en cumplimiento del Reglamento 2016/792 del Parlamento Europeo y el Consejo, de 11 de mayo de 2016, el cual establece que los índices armonizados y sus subíndices deben reescalarse cada 10 años."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta nueva base conlleva un cambio en los valores de los índices ya publicados, pero no altera ninguna de las tasas de variación retrospectivas del indicador."
+    }
+   ]
+  },
+  {
+   "title": "Actualización anual del IPV",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Asimismo, se ha llevado a cabo la actualización del modelo de regresión y el conjunto de tipologías de viviendas cuyos precios se seguirán a lo largo del año, así como su estructura de ponderaciones, tal y como es habitual en este indicador anualmente, para adaptarse a los cambios que tienen lugar en el mercado inmobiliario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En lo que se refiere a la revisión del modelo de regresión, a partir de 2026 el modelo incluye una variable explicativa adicional que contiene la base de datos utilizada. Se trata de la variable que distingue si el adquiriente es europeo y si la vivienda adquirida se encuentra en una provincia turística o no."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Asimismo, las variables que clasifican las provincias, los municipios y los códigos postales se han actualizado con la última información disponible de las fuentes utilizadas en su elaboración."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por otra parte, las ponderaciones se han calculado con la información sobre compraventas de vivienda referida a los dos últimos años."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tanto la actualización de ponderaciones como los cambios del modelo y tipologías de vivienda no influyen en las tasas de variación publicadas, al tratarse de un índice encadenado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La siguiente tabla muestra las ponderaciones utilizadas en 2025 y las empleadas en 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ponderaciones. General y por tipo de vivienda"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}
