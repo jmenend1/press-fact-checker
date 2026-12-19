@@ -1,0 +1,131 @@
+# 40 preguntas para medir la búsqueda (hito 4, punto 4.6).
+# Redactadas por una IA el 19 de diciembre de 2026, antes de ejecutar ninguna búsqueda.
+# Pendientes de que una persona las revise.
+#
+# «answers» son los fragmentos que bastan para responder. Si hay varios, vale cualquiera, y
+# también los que tienen el mismo texto en otro documento, como las definiciones de la EFPA.
+# «period» es el periodo de la afirmación, que es por el que filtra la búsqueda.
+
+# --- Qué mide cada indicador ---
+- question: ¿Por qué el paro registrado en las oficinas de empleo no coincide con el de la EPA?
+  period: 2026-08-01/2026-08-31
+  answers: [ine-epa-preguntas-f496fc09a378, ine-epa-informe-ab47053ee455]
+- question: quién cuenta como desempleado según la encuesta oficial
+  period: 2024-01-01/2024-12-31
+  answers: [ine-epa-informe-9e3584139744, ine-epa-preguntas-74c660c7fef6]
+- question: ¿basta con trabajar una hora a la semana para no estar en paro?
+  period: 2025-01-01/2025-12-31
+  answers: [ine-epa-informe-ad2b24b8c8d6, ine-epa-preguntas-74c660c7fef6]
+- question: la tasa de paro se calcula sobre toda la población o solo sobre los activos
+  period: 2026-01-01/2026-03-31
+  answers: [ine-epa-informe-440ba2cfd336, eurostat-une-rt-m-14858f3177bc, eurostat-glossary-unemployment-rate-f66b7733543e]
+- question: cómo se define la tasa de temporalidad
+  period: 2026-01-01/2026-12-31
+  answers: [ine-epa-informe-313cc69715e8]
+- question: gente que tiene empleo pero querría trabajar más horas
+  period: 2025-01-01/2025-12-31
+  answers: [ine-epa-informe-e982198300ff]
+- question: ¿se pueden comparar los parados de ahora con los de los años noventa?
+  period: 2026-07-01/2026-09-30
+  answers: [ine-epa-informe-2e49cd032779, ine-epa-informe-d4f40715c5f2]
+- question: diferencia entre los ocupados de la EPA y los afiliados a la Seguridad Social
+  period: 2026-06-01/2026-06-30
+  answers: [ine-epa-preguntas-f496fc09a378, ine-epa-informe-01f0520686df]
+- question: porcentaje de jóvenes en paro, qué edades incluye la definición europea
+  period: 2025-01-01/2025-12-31
+  answers: [eurostat-glossary-youth-unemployment-dc988f140edb]
+- question: el paro que publica Eurostat cada mes frente al de las oficinas públicas de empleo
+  period: 2026-01-01/2026-12-31
+  answers: [eurostat-une-rt-m-e53732ff8d02]
+- question: ¿el IPC mide cuánto cuesta vivir?
+  period: 2025-01-01/2025-12-31
+  answers: [ine-ipc-preguntas-dc7097f62299]
+- question: qué productos quita la inflación subyacente
+  period: 2026-11-01/2026-11-30
+  answers: [ine-ipc-preguntas-a0ae6d60bb2d]
+- question: en qué se distinguen el IPC y el IPCA
+  period: 2026-03-01/2026-03-31
+  answers: [ine-ipc-preguntas-bc64577cba12, ine-ipc-informe-cffe6e2711af, ine-ipca-informe-90affa8b2f83]
+- question: ¿el dato adelantado de inflación puede cambiar después?
+  period: 2026-09-01/2026-09-30
+  answers: [ine-ipc-preguntas-d8755c7d1e1f, ine-ipc-preguntas-ea742046ab27]
+- question: por qué noto que mi cesta de la compra sube más que la cifra oficial
+  period: 2026-01-01/2026-12-31
+  answers: [ine-ipc-preguntas-a7368829b600]
+- question: ¿subir del 10 % al 12 % es un 2 % más?
+  period: 2025-01-01/2025-12-31
+  answers: [eurostat-glossary-percentage-point-946a66d865b6]
+- question: ¿el índice de precios de la vivienda cuenta los pisos protegidos?
+  period: 2024-10-01/2024-12-31
+  answers: [ine-ipv-preguntas-989e5da4eb2e, ine-ipv-informe-c346d9fa23a0]
+- question: de dónde salen los precios del IPV, ¿de las escrituras o de los anuncios?
+  period: 2026-04-01/2026-06-30
+  answers: [ine-ipv-preguntas-9b370e0ebd61, ine-ipv-informe-6f4ae09193bb]
+- question: ¿la fecha de las compraventas es la de la firma o la del registro?
+  period: 2025-06-01/2025-06-30
+  answers: [ine-etdp-preguntas-c644f5c31945]
+- question: ¿una ejecución hipotecaria es lo mismo que un desahucio?
+  period: 2024-01-01/2024-12-31
+  answers: [ine-eh-preguntas-a7fb93f631a2, ine-eh-preguntas-b8ca18c54d09, ine-eh-preguntas-fd01571af0f5]
+- question: ¿las novaciones y subrogaciones cuentan como hipotecas nuevas?
+  period: 2025-03-01/2025-03-31
+  answers: [ine-hipotecas-preguntas-c58203eb74d5, ine-hipotecas-preguntas-896a6c2a2c33]
+- question: por qué la población de mi municipio no cuadra con el padrón
+  period: 2026-01-01/2026-12-31
+  answers: [ine-ecp-preguntas-6b86bf6df18f]
+- question: ¿nacido en el extranjero y extranjero son lo mismo?
+  period: 2026-07-01/2026-09-30
+  answers: [ine-ecp-3t2026-da163e97f261, ine-ecp-2t2026-43ea33e903ab]
+- question: quitar el efecto de la temporada en una serie de empleo
+  period: 2025-01-01/2025-12-31
+  answers: [eurostat-glossary-seasonal-adjustment-d61b4a14e986, ine-epa-informe-6cee77a61d7d]
+
+# --- Qué dijo el organismo ---
+- question: cuántos parados había al cierre de 2024
+  period: 2024-01-01/2024-12-31
+  answers: [ine-epa-4t2024-9723f7d66c68, ine-epa-4t2024-08ff1573b416]
+- question: El paro ha subido en 231.500 personas en el primer trimestre de 2026
+  period: 2026-01-01/2026-03-31
+  answers: [ine-epa-1t2026-3624ddd569c9, ine-epa-1t2026-02f273aa5ece]
+- question: El empleo ha crecido en 465.500 personas en los últimos 12 meses
+  period: 2025-10-01/2026-09-30
+  answers: [ine-epa-3t2026-1ba50c0eb8c5, ine-epa-3t2026-d8311f008ce7]
+- question: la tasa de paro baja del 10 % a finales de 2025
+  period: 2025-10-01/2025-12-31
+  answers: [ine-epa-4t2025-9b225b3cf660, ine-epa-4t2025-cc6041b6ca90]
+- question: familias con todos sus miembros sin trabajo en el primer trimestre de 2026
+  period: 2026-01-01/2026-03-31
+  answers: [ine-epa-1t2026-80c965b2bee8]
+- question: la inflación llegó al 4,9 % en octubre
+  period: 2026-10-01/2026-10-31
+  answers: [ine-ipc-2026-10-dc90c7ed98e2]
+- question: en qué comunidad subieron más los precios en marzo de 2026
+  period: 2026-03-01/2026-03-31
+  answers: [ine-ipc-2026-03-3f0526f851a7]
+- question: España supera los diez millones de habitantes nacidos fuera
+  period: 2025-10-01/2025-12-31
+  answers: [ine-ecp-4t2025-c216618fd31a, ine-ecp-4t2025-d8d300bc0e12]
+- question: cuánta gente vive en España a 1 de octubre de 2026
+  period: 2026-10-01/2026-10-01
+  answers: [ine-ecp-3t2026-389b2e97d73b, ine-ecp-3t2026-1045b779e386]
+- question: de qué países llegaron más inmigrantes a finales de 2025
+  period: 2025-10-01/2025-12-31
+  answers: [ine-ecp-4t2025-ed4868867f20, ine-ecp-4t2025-c216618fd31a]
+- question: comprar casa se encareció un 11,3 % en 2024
+  period: 2024-01-01/2024-12-31
+  answers: [ine-ipv-4t2024-98d8f06b9eb2, ine-ipv-4t2024-7eeaac3a06fb]
+- question: cuánto subieron los alquileres de los contratos firmados en 2024
+  period: 2024-01-01/2024-12-31
+  answers: [ine-ipva-2024-1132db2448e6, ine-ipva-2024-aa06851a85d1]
+- question: total de pisos vendidos en todo el año 2024
+  period: 2024-01-01/2024-12-31
+  answers: [ine-etdp-2024-12-a5efe4c64619]
+- question: interés medio de las hipotecas para vivienda en marzo de 2025
+  period: 2025-03-01/2025-03-31
+  answers: [ine-hipotecas-2025-03-8192d4589b54]
+- question: hipotecas sobre viviendas firmadas en el conjunto de 2024
+  period: 2024-01-01/2024-12-31
+  answers: [ine-hipotecas-2024-12-9bb9a4710919]
+- question: cuántas familias perdieron su vivienda habitual por no pagar la hipoteca a finales de 2024
+  period: 2024-10-01/2024-12-31
+  answers: [ine-eh-4t2024-22e9fefc9baa, ine-eh-4t2024-07b9b80b76a9]
