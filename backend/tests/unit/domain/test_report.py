@@ -42,9 +42,7 @@ def test_report_without_evidence_can_only_be_unverifiable():
 
 
 def test_report_without_evidence_accepts_unverifiable():
-    report = Report(
-        claim=guide_claim(), proposal=proposal(Verdict.UNVERIFIABLE, None), evidence=()
-    )
+    report = Report(claim=guide_claim(), proposal=proposal(Verdict.UNVERIFIABLE, None), evidence=())
     assert report.proposal.verdict is Verdict.UNVERIFIABLE
 
 
@@ -70,17 +68,25 @@ def test_human_decision_is_recorded_without_touching_the_proposal():
 
 def test_correction_requires_a_verdict_and_a_reason():
     with pytest.raises(ValueError):
-        HumanDecision(action=DecisionAction.CORRECT, decided_by="journalist-1",
-                      verdict=Verdict.FALSE)
+        HumanDecision(
+            action=DecisionAction.CORRECT, decided_by="journalist-1", verdict=Verdict.FALSE
+        )
     with pytest.raises(ValueError):
-        HumanDecision(action=DecisionAction.CORRECT, decided_by="journalist-1",
-                      reason="El dato es de otro periodo")
+        HumanDecision(
+            action=DecisionAction.CORRECT,
+            decided_by="journalist-1",
+            reason="El dato es de otro periodo",
+        )
 
 
 def test_correction_may_choose_any_verdict():
     # La matriz limita al sistema, no al periodista
-    decision = HumanDecision(action=DecisionAction.CORRECT, decided_by="journalist-1",
-                             verdict=Verdict.TRUE, reason="Habla del número de parados")
+    decision = HumanDecision(
+        action=DecisionAction.CORRECT,
+        decided_by="journalist-1",
+        verdict=Verdict.TRUE,
+        reason="Habla del número de parados",
+    )
     assert decision.verdict is Verdict.TRUE
 
 
