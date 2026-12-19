@@ -14,7 +14,7 @@ Esta guía es para las personas que etiquetan el conjunto de oro. Explica, paso 
 | Tipo | Ejemplo | ¿Entra? |
 |---|---|---|
 | Valor puntual | «Hay 2,6 millones de parados» | Sí |
-| Variación | «El paro juvenil bajó un 10 % en 2024» | Sí |
+| Variación | «El paro juvenil bajó un 10 % en 2024», «el precio no paró de subir» | Sí |
 | Comparación | «Madrid tiene menos paro que la media» | Sí |
 | Récord o posición | «La tasa más baja desde 2008» | Sí, si la serie cubre el periodo |
 | Predicción | «El paro bajará al 8 % en 2028» | No |
@@ -32,11 +32,14 @@ Si una frase contiene varias afirmaciones, sepáralas y etiqueta cada una. «El 
 | Cifra | La que se dice, con su signo: «bajó un 10 %» es -10 |
 | Precisión | Unidad de la última cifra dicha: «10 %» es 1; «2,6 millones», 100.000 |
 | Matiz | «casi», «más de», «menos de», «unos», si lo hay |
-| Magnitud | Valor absoluto, tasa, variación relativa o diferencia en puntos |
+| Magnitud | Valor absoluto, tasa, variación relativa, diferencia en puntos o veces |
 | Periodo y periodo de partida | De cuándo es el dato y con qué se compara |
 | Territorio | España, una comunidad, una provincia… |
 | Término y sentido de la comparación | En comparaciones y récords: con qué se compara y si es «más», «menos», «el más alto» o «el más bajo» |
+| Sentido de una variación sin cifra | «Sube», «baja», «sube sin parar» o «baja sin parar» |
 | Ambiguos | Qué datos no aclara el texto |
+
+Las **veces** se anotan como se dicen, sin pasarlas a porcentaje: «multiplicar por ocho» y «ocho veces más» son 8; «el doble», 2, todas con precisión 1; «la mitad» es 0,5, con precisión 0,1. El dato oficial es el final dividido entre el inicial.
 
 ## Paso 3. Enumerar las lecturas
 
@@ -50,10 +53,12 @@ Si el texto nombra el indicador, la magnitud y el periodo sin dudas («la tasa d
 
 Para cada lectura, busca el dato oficial y clasifícalo:
 
-- **Compatible:** el dato oficial, redondeado como lo dijo la persona, da la cifra declarada. «10 %» es compatible con 9,7.
-- **Cercana:** no es compatible, pero tiene el mismo signo y la diferencia no supera el margen.
+- **Compatible:** el dato oficial, redondeado como lo dijo la persona, da la cifra declarada. «10 %» es compatible con 9,7. La diferencia no puede superar la mitad de la precisión.
+- **Cercana:** no es compatible, pero tiene el mismo signo (en veces, está al mismo lado de 1) y la diferencia no supera el margen.
 - **Incompatible:** ni compatible ni cercana.
 - **Sin dato:** no hay dato oficial para esa lectura.
+
+En valores absolutos y en veces, la precisión que se aplica no pasa del 10 % de la cifra dicha. «Un millón» se trata con precisión de 100.000: 1,04 millones es compatible, pero 600.000 no. Anota la precisión tal como se dijo y aplica el tope al comparar.
 
 El margen es el mayor de dos valores:
 
@@ -65,8 +70,9 @@ El margen es el mayor de dos valores:
    | Tasa | 0,2 puntos |
    | Variación relativa | 0,3 puntos |
    | Diferencia en puntos | 0,2 puntos |
+   | Veces | 2 % del dato oficial |
 
-2. la precisión dicha, sin pasar del 10 % del dato oficial.
+2. la precisión, con el tope anterior si se aplica y sin pasar del 10 % del dato oficial.
 
 Con matices:
 
@@ -75,6 +81,11 @@ Con matices:
 - **«Unos»:** lo cercano cuenta como compatible.
 
 En comparaciones y récords sin cifra, mira si el orden o la posición se cumple. Un empate con los decimales publicados cuenta como cercana. Si la serie no cubre todo el periodo, no hay dato.
+
+En variaciones sin cifra:
+
+- **«Subió» o «bajó»:** compara el dato final con el de partida. Es compatible si va en ese sentido, cercana si no varía con los decimales publicados e incompatible si va al revés.
+- **«No paró de subir»:** compara además cada dato con el del mismo momento del año anterior. Es compatible si todos suben y cercana si el total sube, pero algún año no.
 
 ## Paso 5. Combinar las lecturas
 

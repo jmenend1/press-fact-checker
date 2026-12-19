@@ -30,15 +30,15 @@ Campos de `claim`, con los nombres del hito 1:
 | Campo | Contenido | Obligatorio |
 |---|---|---|
 | `type` | `point_value`, `change`, `comparison` o `record` | Sí |
-| `claimed_value` | Decimal en texto, sin abreviar y con signo: `"2600000"`, `"-10"` | En valor puntual y variación |
+| `claimed_value` | Decimal en texto, sin abreviar y con signo: `"2600000"`, `"-10"` | En valor puntual, y en variación si no hay `relation` |
 | `precision` | Decimal en texto: `"100000"`, `"1"` | Si hay `claimed_value` |
 | `qualifier` | `almost`, `more_than`, `less_than` o `about` | No |
-| `magnitude` | `absolute_value`, `rate`, `relative_change` o `point_difference` | Sí, salvo que sea ambigua |
+| `magnitude` | `absolute_value`, `rate`, `relative_change`, `point_difference` o `ratio` (veces) | Sí, salvo que sea ambigua o sea una variación sin cifra |
 | `period` | Periodo de la afirmación | Sí |
 | `baseline_period` | Periodo de partida | En variación y récord, salvo que sea ambiguo |
 | `territory` | Código del territorio | Sí |
 | `comparison_target` | Código del territorio con el que se compara | En comparación |
-| `relation` | `less_than`, `greater_than`, `lowest` o `highest` | En comparación y récord |
+| `relation` | `less_than`, `greater_than`, `lowest` o `highest`; en variación sin cifra, `rises`, `falls`, `keeps_rising` o `keeps_falling` | En comparación, récord y variación sin cifra |
 | `ambiguous_fields` | Campos que el texto no aclara. Puede ir vacío | Sí |
 
 - **Lectura fijada:** lo está si ni el indicador, ni `magnitude`, ni `period` aparecen en `ambiguous_fields`. Si no, se comparan `indicator_id`, sus lecturas alternativas y, si el periodo es ambiguo, cada una de sus formas (hito 3).
@@ -140,6 +140,7 @@ Si algún día el servidor se abre a Internet, el token fijo no basta: habría q
 - Si falta el dato de una lectura, la tabla la muestra como «sin dato» y el resultado no cambia a `COMPATIBLE`.
 - Si faltan datos obligatorios para el tipo, como `precision` en una variación, devuelve `error` y dice cuál.
 - Una comparación con `relation` y sin cifra es válida.
+- Una variación sin cifra es válida con un sentido y se rechaza sin él.
 - Un periodo no publicado devuelve `no_data` y explica el motivo.
 - Una caída del INE devuelve `error` sin mostrar detalles internos.
 
