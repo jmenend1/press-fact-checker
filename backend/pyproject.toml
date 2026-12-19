@@ -2,11 +2,59 @@
 name = "fact-checker"
 version = "0.1.0"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi==0.168.3",
+    "mcp==2.3.0",
+    "psycopg[binary]==3.3.10",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
+    "uvicorn==0.58.0",
+]
 
 [dependency-groups]
-dev = ["pytest>=9"]
+dev = [
+    "httpx>=0.29",
+    "import-linter>=2.18",
+    "mypy>=2.5",
+    "pytest>=9",
+    "pytest-cov>=7.1",
+    "ruff>=0.17.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15"]
+build-backend = "uv_build"
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
 testpaths = ["tests"]
+markers = ["integration: necesita los contenedores levantados"]
+addopts = "-m 'not integration'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S", "SIM", "RUF"]
+# Las comillas y los guiones del español no son erratas
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+strict = true
+packages = ["fact_checker"]
+
+[tool.coverage.run]
+source = ["fact_checker"]
+branch = true
+
+[tool.importlinter]
+root_package = "fact_checker"
+
+[[tool.importlinter.contracts]]
+name = "Las dependencias apuntan hacia dentro"
+type = "layers"
+layers = ["api | mcp_server", "adapters", "application", "domain"]
+containers = ["fact_checker"]
