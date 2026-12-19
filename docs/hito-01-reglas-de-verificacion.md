@@ -168,8 +168,9 @@ No se muestra un porcentaje, porque nada garantiza que un «87 %» dicho por un 
 - En este hito se recogen los 40 de desarrollo y 20 de test. Los 60 restantes se recogen en el hito 3 (punto 3.7).
 - Al menos 12 casos por veredicto en el test.
 - Guardar por caso: texto, campos, veredicto, serie oficial, enlace, fecha de consulta y razonamiento.
-- Las personas etiquetan con las definiciones del punto 1.3 y las preguntas del paso 4, **sin ver el resultado del comparador ni de la matriz**. Si no, la evaluación premiaría a la configuración que usa la matriz.
-- Una segunda persona etiqueta al menos 30 casos **de desarrollo** sin ver el primer veredicto. Se mide el acuerdo con la kappa de Cohen y se informa de su intervalo de confianza, que con 30 casos es amplio. Si queda por debajo de 0,6, se reescriben las reglas y se repite el etiquetado.
+- Las etiquetas las pone una persona, nunca una IA: el sistema también la usa, y los errores compartidos no se verían. Se aplican las definiciones del punto 1.3 y las preguntas del paso 4 **sin ver el resultado del comparador ni de la matriz**. Si no, la evaluación premiaría a la configuración que usa la matriz.
+- Hay un solo anotador. Al menos dos semanas después de la primera ronda, vuelve a etiquetar 30 casos **de desarrollo**, en otro orden y sin ver sus primeros veredictos. Se mide la constancia entre las dos rondas con la kappa de Cohen y se informa de su intervalo de confianza, que con 30 casos es amplio. Si queda por debajo de 0,6, se reescriben las reglas y se repite el etiquetado.
+- **Limitación:** esto mide si una persona aplica las reglas siempre igual, no si otra llegaría al mismo veredicto. Se declara en la memoria. Si aparece una segunda persona, se mide también el acuerdo entre las dos.
 - Los casos de test no se usan para ajustar reglas, márgenes ni prompts. El conjunto se cierra al completarse y no se ejecuta hasta el hito 9.
 
 ## Arquitectura
@@ -232,11 +233,11 @@ def test_incompatible_does_not_admit_true():
 
 ## Criterios de aceptación
 
-- [ ] [Guía de verificación](guia-de-verificacion.md) con reglas y dos ejemplos por veredicto.
-- [ ] Combinación de lecturas y matriz de veredictos implementadas y con tests en verde.
+- [x] [Guía de verificación](guia-de-verificacion.md) con reglas y dos ejemplos por veredicto.
+- [x] Combinación de lecturas y matriz de veredictos implementadas y con tests en verde.
 - [ ] 40 casos de desarrollo completos y al menos 20 de test recogidos.
-- [ ] Acuerdo entre anotadores medido y documentado.
-- [ ] Primera versión del [modelo de amenazas](modelo-de-amenazas.md).
+- [ ] Constancia del anotador entre las dos rondas medida y documentada, con su limitación.
+- [x] Primera versión del [modelo de amenazas](modelo-de-amenazas.md).
 
 ## Riesgo principal
 

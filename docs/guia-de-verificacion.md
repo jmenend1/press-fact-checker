@@ -1,10 +1,10 @@
 # Guía de verificación
 
-Esta guía es para las personas que etiquetan el conjunto de oro. Explica, paso a paso, cómo llegar al veredicto de una afirmación. Las reglas vienen del [hito 1](hito-01-reglas-de-verificacion.md): si algo no coincide, manda el hito 1 y se corrige la guía.
+Esta guía es para quien etiqueta el conjunto de oro. Explica, paso a paso, cómo llegar al veredicto de una afirmación. Las reglas vienen del [hito 1](hito-01-reglas-de-verificacion.md): si algo no coincide, manda el hito 1 y se corrige la guía.
 
 ## Antes de empezar
 
-- Etiqueta sin ver el veredicto de la otra persona ni ningún resultado del sistema.
+- Elige el veredicto sin ver ninguno anterior, ni tuyo ni de otra persona, y sin consultar a una IA ni los resultados del sistema.
 - Si el texto no aclara un dato, márcalo como ambiguo. No lo rellenes por intuición.
 - Si no sabes aplicar una regla, decide lo que puedas y apunta la duda. Las dudas sirven para mejorar la guía.
 - Usa solo declaraciones públicas. Guarda la frase y el enlace, no el artículo completo.
