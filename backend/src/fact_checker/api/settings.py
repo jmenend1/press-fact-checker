@@ -14,6 +14,15 @@ class Settings(BaseSettings):
     postgres_user: str
     postgres_password: SecretStr
 
+    @property
+    def postgres_connection(self) -> dict[str, str]:
+        return {
+            "host": self.postgres_host,
+            "dbname": self.postgres_db,
+            "user": self.postgres_user,
+            "password": self.postgres_password.get_secret_value(),
+        }
+
 
 def load_settings() -> Settings:
     try:
