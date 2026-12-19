@@ -60,6 +60,40 @@ services:
       <<: *healthcheck
       test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8001/health')"]
 
+  # Las dos órdenes de scripts/index-corpus.sh. No arrancan con la aplicación
+  corpus-users:
+    <<: *hardened
+    build: { context: backend, target: indexer }
+    image: press-fact-checker-indexer
+    profiles: [corpus]
+    restart: "no"
+    command: ["users"]
+    networks: [search]
+    tmpfs: [/tmp]
+    mem_limit: 256m
+    environment:
+      OPENSEARCH_PASSWORD: ${OPENSEARCH_PASSWORD:?falta en .env}
+      CORPUS_READER_PASSWORD: ${CORPUS_READER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+      CORPUS_WRITER_PASSWORD: ${CORPUS_WRITER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+    depends_on:
+      opensearch: { condition: service_healthy }
+
+  # El único proceso que escribe en el índice. Sin salida a Internet ni contraseña de administrador
+  corpus-indexer:
+    <<: *hardened
+    build: { context: backend, target: indexer }
+    image: press-fact-checker-indexer
+    profiles: [corpus]
+    restart: "no"
+    command: ["index"]
+    networks: [search]
+    tmpfs: [/tmp]
+    mem_limit: 3g
+    environment:
+      CORPUS_WRITER_PASSWORD: ${CORPUS_WRITER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
+    depends_on:
+      opensearch: { condition: service_healthy }
+
   opensearch:
     <<: *hardened
     image: opensearchproject/opensearch:3.10.1@sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108

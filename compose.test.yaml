@@ -13,6 +13,8 @@ services:
       POSTGRES_USER: fact_checker
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?falta en .env}
       OPENSEARCH_PASSWORD: ${OPENSEARCH_PASSWORD:?falta en .env}
+      CORPUS_READER_PASSWORD: ${CORPUS_READER_PASSWORD:?falta en .env}
+      CORPUS_WRITER_PASSWORD: ${CORPUS_WRITER_PASSWORD:?falta en .env}
     depends_on:
       postgres: { condition: service_healthy }
       opensearch: { condition: service_healthy }
