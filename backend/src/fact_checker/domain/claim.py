@@ -16,6 +16,8 @@ class Magnitude(StrEnum):
     RATE = "rate"
     RELATIVE_CHANGE = "relative_change"
     POINT_DIFFERENCE = "point_difference"
+    # Veces: «el doble» es 2; «la mitad», 0,5
+    RATIO = "ratio"
 
 
 class Qualifier(StrEnum):
@@ -30,6 +32,11 @@ class Relation(StrEnum):
     GREATER_THAN = "greater_than"
     LOWEST = "lowest"
     HIGHEST = "highest"
+    RISES = "rises"
+    FALLS = "falls"
+    # Sin interrupción: «no paró de subir»
+    KEEPS_RISING = "keeps_rising"
+    KEEPS_FALLING = "keeps_falling"
 
 
 @dataclass(frozen=True)
@@ -45,10 +52,14 @@ class Period:
 # Campos propios que exige cada tipo (hito 1, punto 1.2)
 REQUIRED_FIELDS = {
     ClaimType.POINT_VALUE: ("claimed_value",),
-    ClaimType.CHANGE: ("claimed_value",),
+    # Necesita la cifra o, si no la hay, el sentido: se comprueba aparte
+    ClaimType.CHANGE: (),
     ClaimType.COMPARISON: ("comparison_target", "relation"),
     ClaimType.RECORD: ("relation",),
 }
+
+# Sentido de una variación sin cifra
+DIRECTIONS = {Relation.RISES, Relation.FALLS, Relation.KEEPS_RISING, Relation.KEEPS_FALLING}
 
 # Sin estos campos no se pueden enumerar las lecturas: si faltan, son ambiguos
 AMBIGUOUS_WHEN_MISSING = ("indicator", "magnitude", "period", "territory")
@@ -80,12 +91,27 @@ class Claim:
         missing = [name for name in REQUIRED_FIELDS[self.type] if getattr(self, name) is None]
         if missing:
             raise ValueError(f"faltan campos obligatorios para {self.type}: {', '.join(missing)}")
+        if self._is_change_without_figure and self.relation not in DIRECTIONS:
+            raise ValueError("una variación necesita una cifra o un sentido")
         if self.claimed_value is not None and (self.precision is None or self.precision <= 0):
             raise ValueError("una cifra necesita una precisión positiva")
+        if (
+            self.magnitude is Magnitude.RATIO
+            and self.claimed_value is not None
+            and self.claimed_value <= 0
+        ):
+            raise ValueError("las veces son siempre mayores que cero")
+
+    @property
+    def _is_change_without_figure(self) -> bool:
+        return self.type is ClaimType.CHANGE and self.claimed_value is None
 
     @property
     def ambiguous(self) -> frozenset[str]:
         missing = {name for name in AMBIGUOUS_WHEN_MISSING if getattr(self, name) is None}
+        if self._is_change_without_figure:
+            # El sentido es el mismo en cualquier magnitud
+            missing.discard("magnitude")
         if self.type in TYPES_WITH_BASELINE and self.baseline_period is None:
             missing.add("baseline_period")
         return self.ambiguous_fields | missing
