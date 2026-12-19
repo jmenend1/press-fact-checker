@@ -98,21 +98,31 @@ def test_change_can_be_expressed_as_a_ratio():
 @pytest.mark.parametrize(
     "changes",
     [
-        pytest.param({"claimed_value": None, "precision": None},
-                     id="change-without-figure-or-direction"),
-        pytest.param({"claimed_value": None, "precision": None, "relation": Relation.HIGHEST},
-                     id="change-without-figure-and-wrong-relation"),
-        pytest.param({"claimed_value": Decimal("0"), "magnitude": Magnitude.RATIO},
-                     id="non-positive-ratio"),
+        pytest.param(
+            {"claimed_value": None, "precision": None}, id="change-without-figure-or-direction"
+        ),
+        pytest.param(
+            {"claimed_value": None, "precision": None, "relation": Relation.HIGHEST},
+            id="change-without-figure-and-wrong-relation",
+        ),
+        pytest.param(
+            {"claimed_value": Decimal("0"), "magnitude": Magnitude.RATIO}, id="non-positive-ratio"
+        ),
         pytest.param({"precision": None}, id="figure-without-precision"),
         pytest.param({"precision": Decimal("0")}, id="zero-precision"),
-        pytest.param({"type": ClaimType.COMPARISON, "relation": Relation.LESS_THAN},
-                     id="comparison-without-target"),
-        pytest.param({"type": ClaimType.COMPARISON, "comparison_target": "ES"},
-                     id="comparison-without-relation"),
+        pytest.param(
+            {"type": ClaimType.COMPARISON, "relation": Relation.LESS_THAN},
+            id="comparison-without-target",
+        ),
+        pytest.param(
+            {"type": ClaimType.COMPARISON, "comparison_target": "ES"},
+            id="comparison-without-relation",
+        ),
         pytest.param({"type": ClaimType.RECORD}, id="record-without-relation"),
-        pytest.param({"type": ClaimType.POINT_VALUE, "claimed_value": None, "precision": None},
-                     id="point-value-without-figure"),
+        pytest.param(
+            {"type": ClaimType.POINT_VALUE, "claimed_value": None, "precision": None},
+            id="point-value-without-figure",
+        ),
     ],
 )
 def test_claim_missing_a_required_field_is_rejected(changes):

@@ -45,16 +45,28 @@ def reading(outcome=ReadingOutcome.COMPATIBLE, **changes) -> Reading:
     "readings,expected",
     [
         pytest.param([reading()], Confidence.HIGH, id="single-exact-reading"),
-        pytest.param([reading(fixed=True), reading(ReadingOutcome.INCOMPATIBLE)],
-                     Confidence.HIGH, id="fixed-reading-among-several"),
-        pytest.param([reading(), reading(ReadingOutcome.INCOMPATIBLE)],
-                     Confidence.MEDIUM, id="several-readings-none-fixed"),
+        pytest.param(
+            [reading(fixed=True), reading(ReadingOutcome.INCOMPATIBLE)],
+            Confidence.HIGH,
+            id="fixed-reading-among-several",
+        ),
+        pytest.param(
+            [reading(), reading(ReadingOutcome.INCOMPATIBLE)],
+            Confidence.MEDIUM,
+            id="several-readings-none-fixed",
+        ),
         pytest.param([reading(aggregated=True)], Confidence.MEDIUM, id="aggregated-data"),
-        pytest.param([reading(), reading(ReadingOutcome.NO_DATA)],
-                     Confidence.LOW, id="a-reading-without-data"),
+        pytest.param(
+            [reading(), reading(ReadingOutcome.NO_DATA)],
+            Confidence.LOW,
+            id="a-reading-without-data",
+        ),
         pytest.param([reading(exact=False)], Confidence.LOW, id="inexact-official-data"),
-        pytest.param([reading(aggregated=True), reading(ReadingOutcome.NO_DATA)],
-                     Confidence.LOW, id="lowest-level-wins"),
+        pytest.param(
+            [reading(aggregated=True), reading(ReadingOutcome.NO_DATA)],
+            Confidence.LOW,
+            id="lowest-level-wins",
+        ),
         pytest.param([], Confidence.LOW, id="no-readings"),
     ],
 )

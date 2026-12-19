@@ -132,9 +132,9 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 
 | ID | Amenaza | Vía | Control | Hito | Estado |
 |---|---|---|---|---|---|
-| T30 | Un secreto acaba en el repositorio o en una imagen | E8 | `gitleaks` en CI, solo se versiona `.env.example` y las claves de desarrollo se revocan | 2, 10 | Previsto |
-| T31 | Una dependencia o imagen comprometida | E7 | Ficheros de bloqueo, imágenes por *digest* y escaneo de fallos conocidos | 2 | Previsto |
-| T32 | Un servicio interno queda expuesto | E5 | Un solo puerto publicado, red segmentada y token entre API y MCP | 2, 5 | Previsto |
+| T30 | Un secreto acaba en el repositorio o en una imagen | E8 | `gitleaks` en CI, solo se versiona `.env.example` y las claves de desarrollo se revocan | 2, 10 | Hecho (CI) / previsto (revocación) |
+| T31 | Una dependencia o imagen comprometida | E7 | Ficheros de bloqueo, imágenes por *digest* y escaneo de fallos conocidos | 2 | Hecho |
+| T32 | Un servicio interno queda expuesto | E5 | Un solo puerto publicado, red segmentada y token entre API y MCP | 2, 5 | Hecho (puerto y red) / previsto (token) |
 | T33 | Un texto enorme o en bucle dispara el gasto | E1, E6 | Límites de afirmaciones, llamadas, tokens y tiempo, por verificación y por usuario | 6, 7 | Previsto |
 | T34 | Un fichero o respuesta gigante agota memoria | E3, E4 | Límites de tamaño, páginas y tiempo, y validación con esquema | 3, 4 | Previsto |
 
