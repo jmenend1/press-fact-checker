@@ -123,7 +123,7 @@ Reglas de la arquitectura:
 
 ## 6. Decisiones que debes tomar tú
 
-1. **Proveedor del modelo.** ADK encaja de forma natural con Gemini. Antes de enviar texto sin publicar, revisa las condiciones de uso de datos del plan contratado.
+1. **Proveedor del modelo.** Decidido el 19 de diciembre de 2026: Gemini en Google Cloud, con el punto de acceso `eu` ([ADR-004](adr/004-proveedor-del-modelo.md)).
 2. **Temas del catálogo de indicadores.** Propongo empleo, precios, población y vivienda.
 
 ## 7. Versiones comprobadas
