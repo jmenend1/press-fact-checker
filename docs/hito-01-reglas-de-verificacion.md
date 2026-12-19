@@ -144,9 +144,9 @@ Con esa respuesta se decide:
 
 **Caso guía.** «El paro juvenil bajó un 10 % en 2024» no fija la lectura: no aclara el indicador, la magnitud ni el periodo. «En 2024» puede comparar el cuarto trimestre con el de 2023 o la media anual con la de 2023. Por eso hay seis lecturas: número de parados, variación de la tasa y diferencia en puntos, cada una con los dos periodos.
 
-- **Con los datos del cuarto trimestre:** cuadra en número de parados (-9,7 %), pero no en la tasa (-12,6 % o -3,6 puntos). El resultado es `PARTIAL`. El paro baja en las tres lecturas y la conclusión no cambia: **Mayormente cierto**.
-- **Confianza:** mientras falten las medias anuales, es **baja**. Con las seis lecturas completas, pasa a **media**.
-- **Medias anuales:** si alguna cambia la conclusión, el veredicto pasa a «Engañoso». Se confirman en el hito 3, con la serie del INE.
+- **Con los datos del cuarto trimestre:** cuadra en número de parados (-9,7 %), pero no en la tasa (-12,7 % o -3,6 puntos). El resultado es `PARTIAL`. El paro baja en las tres lecturas y, solo con ellas, la conclusión no cambiaría.
+- **Con las medias anuales**, confirmadas en el hito 3 con las series del INE: el número de parados baja un 2,7 %, y la tasa, un 7,6 % o 2,2 puntos. Ninguna cuadra, y el 2,7 % es menos de la mitad del 10 % declarado. Por la regla 3 del paso 4, la conclusión cambia: **Engañoso**.
+- **Confianza:** **media**, porque hay seis lecturas con dato y ninguna fijada.
 
 ### 1.5 Definir la confianza con reglas
 

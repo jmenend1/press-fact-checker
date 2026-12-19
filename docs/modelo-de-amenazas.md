@@ -85,9 +85,9 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 | T5 | La justificación incluye una cifra que no está en ninguna fuente | E6 | Cada número de la justificación debe aparecer en una evidencia citada o en la comparación | 6 | Previsto |
 | T6 | Un veredicto sin evidencias se presenta como comprobado | E6 | Una ficha sin evidencias solo puede ser «No verificable» | 1 | Hecho |
 | T7 | El modelo inventa la confianza | E6 | La confianza la calcula el código con reglas, y el juez no la propone | 1, 6 | Hecho (reglas) / previsto (integración) |
-| T8 | La extracción cambia el sentido de la frase al estructurarla, por ejemplo con el signo o la magnitud | E6 | La frase literal se busca en el original, y el analizador de cifras vuelve a leerla y la compara con lo extraído. Si no coincide, la ficha sale como «No verificable» | 3, 6 | Previsto |
-| T9 | Un documento falso que imita al INE entra como dato oficial | E3, E4 | Lista cerrada de dominios y fuentes aprobadas con huella | 3, 4 | Previsto |
-| T10 | Una afirmación verdadera pero tramposa (base de comparación elegida a propósito) sale «Cierto» | E1 | Lecturas alternativas y advertencias del catálogo, y la pregunta de si cambia la conclusión | 1, 3 | Hecho (reglas) / previsto (catálogo) |
+| T8 | La extracción cambia el sentido de la frase al estructurarla, por ejemplo con el signo o la magnitud | E6 | La frase literal se busca en el original, y el analizador de cifras vuelve a leerla y la compara con lo extraído. Si no coincide, la ficha sale como «No verificable» | 3, 6 | Hecho (comprobación) / previsto (integración) |
+| T9 | Un documento falso que imita al INE entra como dato oficial | E3, E4 | Lista cerrada de dominios y fuentes aprobadas con huella | 3, 4 | Hecho (dominios) / previsto (corpus) |
+| T10 | Una afirmación verdadera pero tramposa (base de comparación elegida a propósito) sale «Cierto» | E1 | Lecturas alternativas y advertencias del catálogo, y la pregunta de si cambia la conclusión | 1, 3 | Hecho |
 
 ### Decisión humana y auditoría (A2, A7)
 
@@ -103,8 +103,8 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 
 | ID | Amenaza | Vía | Control | Hito | Estado |
 |---|---|---|---|---|---|
-| T16 | El organismo revisa una serie y la ficha deja de cuadrar | E4 | Copia fechada de cada dato, con URL y huella | 3 | Previsto |
-| T17 | Se altera una copia guardada | — | Comprobación de la huella al leer | 3 | Previsto |
+| T16 | El organismo revisa una serie y la ficha deja de cuadrar | E4 | Copia fechada de cada dato, con URL y huella | 3 | Hecho |
+| T17 | Se altera una copia guardada | — | Comprobación de la huella al leer | 3 | Hecho |
 | T18 | El conjunto de test se usa para ajustar reglas o prompts | E8 | Conjunto cerrado con huella, que se comprueba al abrirlo en el hito 9 | 1, 3, 9 | Previsto |
 | T19 | La etiqueta humana depende del sistema que se evalúa | — | Se etiqueta sin ver el comparador ni la matriz, y no las pone una IA. Se mide la constancia del anotador en dos rondas; falta el acuerdo con otra persona | 1 | Previsto |
 | T20 | Un caso aparece a la vez en desarrollo y en test | E8 | Test que lo comprueba | 9 | Previsto |
@@ -136,7 +136,7 @@ El modelo se trata como un **componente no fiable**: sus salidas se validan igua
 | T31 | Una dependencia o imagen comprometida | E7 | Ficheros de bloqueo, imágenes por *digest* y escaneo de fallos conocidos | 2 | Hecho |
 | T32 | Un servicio interno queda expuesto | E5 | Un solo puerto publicado, red segmentada y token entre API y MCP | 2, 5 | Hecho (puerto y red) / previsto (token) |
 | T33 | Un texto enorme o en bucle dispara el gasto | E1, E6 | Límites de afirmaciones, llamadas, tokens y tiempo, por verificación y por usuario | 6, 7 | Previsto |
-| T34 | Un fichero o respuesta gigante agota memoria | E3, E4 | Límites de tamaño, páginas y tiempo, y validación con esquema | 3, 4 | Previsto |
+| T34 | Un fichero o respuesta gigante agota memoria | E3, E4 | Límites de tamaño, páginas y tiempo, y validación con esquema | 3, 4 | Hecho (datos oficiales) / previsto (corpus) |
 
 ## 6. Riesgos aceptados
 

@@ -51,7 +51,7 @@ Están ordenados por impacto.
 
 Y aún queda una cuarta duda: si «en 2024» compara cuartos trimestres o medias anuales. El valor del sistema está en enseñar estas lecturas, no en devolver «Cierto». Este ejemplo sirve como caso guía de todo el proyecto y como demo de la defensa.
 
-*Los datos proceden de elDiario.es, que cita la EPA. La tasa del 28,5 % y el -12,6 % están calculados a partir de esas cifras redondeadas. En el hito 3 se confirman con la serie del INE.*
+*Los datos proceden de elDiario.es, que cita la EPA. La tasa del 28,5 % y el -12,6 % están calculados a partir de esas cifras redondeadas. Con las series del INE, consultadas en el hito 3, la variación de la tasa es del -12,7 %. Las medias anuales cambian el veredicto: ver el caso guía del [hito 1](hito-01-reglas-de-verificacion.md).*
 
 ## 3. Arquitectura revisada
 
@@ -124,7 +124,7 @@ Reglas de la arquitectura:
 ## 6. Decisiones que debes tomar tú
 
 1. **Proveedor del modelo.** Decidido el 19 de diciembre de 2026: Gemini en Google Cloud, con el punto de acceso `eu` ([ADR-004](adr/004-proveedor-del-modelo.md)).
-2. **Temas del catálogo de indicadores.** Propongo empleo, precios, población y vivienda.
+2. **Temas del catálogo de indicadores.** Decidido el 19 de diciembre de 2026: empleo, precios, población y vivienda ([catálogo](catalogo-de-indicadores.md)).
 
 ## 7. Versiones comprobadas
 

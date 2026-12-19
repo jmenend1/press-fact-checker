@@ -36,12 +36,15 @@ Entre 15 y 20 indicadores de cuatro temas, en un fichero YAML revisado a mano:
 - id: unemployed_under_25
   name: Parados menores de 25 años
   synonyms: [paro juvenil, desempleo juvenil]
-  source: INE
   operation: EPA
-  series: PENDIENTE        # se toma de INEbase y se comprueba a mano
   magnitude: absolute_value
-  unit: miles de personas
+  unit: personas
   frequency: quarterly
+  location:
+    source: INE
+    table: 65332
+    multiplier: 1000       # la EPA publica en miles
+    series: {ES: [EPA387809, EPA387815]}   # de 16 a 19 años y de 20 a 24: se suman
   alternative_readings: [unemployment_rate_under_25]
   warnings:
     - El paro registrado del SEPE mide otra cosa.
@@ -73,17 +76,29 @@ Devuelve la tabla con todas las lecturas, ese resultado y una señal, `conclusio
 
 Las comparaciones y los récords sin cifra siguen otro camino: se comprueba si el orden o la posición se cumple en la serie. Si la serie no cubre todo el periodo, no hay dato. Las variaciones sin cifra comprueban el sentido entre el dato de partida y el final. Si son sin interrupción («no paró de subir»), también el de cada dato frente al del año anterior.
 
+Decisiones que se tomaron al programarlo:
+
+- **«Desde 2008» no incluye 2008.** Quien dice «la más baja desde 2008» suele querer decir que entonces era igual o más baja. Se compara con todo lo posterior, pero la serie tiene que cubrir también 2008. «En un mes de agosto» solo se compara con otros agostos.
+- **Un récord sin «desde cuándo»** se comprueba en toda la serie publicada, con confianza baja.
+- **Las compraventas y las hipotecas se suman**, no se promedian. «En 2024» solo tiene una lectura: el total del año.
+- **Los territorios se comparan por tasas o por números, sin mezclarlos.** Una comunidad siempre tiene menos parados que toda España.
+- **Si falta el periodo de partida,** se comparan el mismo periodo del año anterior y el periodo inmediatamente anterior.
+- **Las clasificaciones entre muchos países** («la mayor de la OCDE») no tienen dato.
+
 Código probado:
 
 ```python
 def change(initial: Decimal, final: Decimal, magnitude: Magnitude) -> Decimal:
-    if magnitude is Magnitude.POINT_DIFFERENCE:
+    if magnitude in (Magnitude.POINT_DIFFERENCE, Magnitude.ABSOLUTE_VALUE):
         return final - initial
+    if magnitude is Magnitude.RATE:
+        raise ValueError("una tasa no es una variación")
     if initial == 0:
         raise ValueError("variación indefinida con base cero")
     if magnitude is Magnitude.RATIO:
         return final / initial
-    return (final - initial) / initial * 100
+    # Con base negativa, dividir entre ella invertiría el sentido
+    return (final - initial) / abs(initial) * 100
 
 def effective_precision(claimed: Decimal, precision: Decimal, magnitude: Magnitude) -> Decimal:
     """Tope del 10 %: sin él, 600.000 redondearía a «un millón»."""
@@ -251,19 +266,19 @@ Una vez por semana, un trabajo aparte llama a las API reales para detectar cambi
 La salida del comparador es lo que leerá el periodista, así que se diseña aquí:
 
 - Tabla de lecturas: qué se compara, dato oficial, cifra declarada y si cuadra («Sí», «Casi», «No» o «Sin dato»). Si el texto fija una lectura, se señala.
-- Fórmula visible: «(434,4 − 481,0) / 481,0 = −9,7 %».
+- Fórmula visible: «(434.400 − 481.000) / 481.000 = −9,7 %».
 - Nombre oficial del indicador, enlace a la fuente, periodo y fecha de consulta.
 - Advertencias del catálogo en una frase, junto al dato.
 - Números siempre en formato español.
 
 ## Criterios de aceptación
 
-- [ ] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las seis lecturas con datos del INE y el resultado `PARTIAL`. Las medias anuales confirman o corrigen el veredicto del caso guía del hito 1.
-- [ ] Al menos 15 indicadores, cada uno con su código comprobado a mano en INEbase.
-- [ ] Cobertura del 95 % o más en el dominio.
-- [ ] Todos los tests unitarios pasan sin conexión a Internet.
-- [ ] Cada dato guardado incluye URL, fecha de consulta y huella.
-- [ ] La comprobación de la cifra extraída detecta los cambios de cifra, precisión, signo, magnitud y matiz.
+- [x] El caso «el paro juvenil bajó un 10 % en 2024» devuelve las seis lecturas con datos del INE y el resultado `PARTIAL`. Las medias anuales confirman o corrigen el veredicto del caso guía del hito 1.
+- [ ] Al menos 15 indicadores, cada uno con su código comprobado a mano en INEbase. Hay 20 y todos responden; falta la [comprobación a mano](catalogo-de-indicadores.md).
+- [x] Cobertura del 95 % o más en el dominio.
+- [x] Todos los tests unitarios pasan sin conexión a Internet.
+- [x] Cada dato guardado incluye URL, fecha de consulta y huella.
+- [x] La comprobación de la cifra extraída detecta los cambios de cifra, precisión, signo, magnitud y matiz.
 - [ ] Conjunto de test completo y cerrado: 80 casos, al menos 12 por veredicto y huella guardada.
 
 ## Riesgo principal
