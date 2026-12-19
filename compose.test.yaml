@@ -1,0 +1,18 @@
+# Tests de integración: docker compose -f compose.yaml -f compose.test.yaml run --build --rm tests
+services:
+  tests:
+    build: { context: backend, target: test }
+    profiles: [test]
+    read_only: true
+    cap_drop: [ALL]
+    tmpfs: [/tmp]
+    networks: [database, search]
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_DB: fact_checker
+      POSTGRES_USER: fact_checker
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?falta en .env}
+      OPENSEARCH_PASSWORD: ${OPENSEARCH_PASSWORD:?falta en .env}
+    depends_on:
+      postgres: { condition: service_healthy }
+      opensearch: { condition: service_healthy }

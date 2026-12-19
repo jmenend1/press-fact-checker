@@ -1,0 +1,113 @@
+name: press-fact-checker
+
+x-hardened: &hardened
+  restart: unless-stopped
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+x-healthcheck: &healthcheck
+  interval: 5s
+  timeout: 4s
+  retries: 12
+  start_period: 10s
+
+services:
+  frontend:
+    <<: *hardened
+    build: frontend
+    ports: ["127.0.0.1:${WEB_PORT:-8080}:8080"]
+    networks: [web]
+    tmpfs: [/tmp]
+    mem_limit: 128m
+    depends_on:
+      api: { condition: service_healthy }
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+
+  api:
+    <<: *hardened
+    build: { context: backend, target: runtime }
+    image: press-fact-checker-backend
+    networks: [web, database, tools]
+    tmpfs: [/tmp]
+    mem_limit: 512m
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_DB: fact_checker
+      POSTGRES_USER: fact_checker
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?falta en .env}
+    depends_on:
+      postgres: { condition: service_healthy }
+      mcp-server: { condition: service_healthy }
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8000/ready')"]
+
+  # Mismo código que la API, pero otro proceso, sin acceso a PostgreSQL ni a su contraseña
+  mcp-server:
+    <<: *hardened
+    build: { context: backend, target: runtime }
+    image: press-fact-checker-backend
+    command: ["uvicorn", "--factory", "fact_checker.mcp_server.server:create_app", "--host", "0.0.0.0", "--port", "8001"]
+    networks: [tools, search]
+    tmpfs: [/tmp]
+    mem_limit: 512m
+    depends_on:
+      opensearch: { condition: service_healthy }
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8001/health')"]
+
+  opensearch:
+    <<: *hardened
+    image: opensearchproject/opensearch:3.10.1@sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108
+    networks: [search]
+    mem_limit: 1536m
+    environment:
+      discovery.type: single-node
+      OPENSEARCH_JAVA_OPTS: -Xms512m -Xmx512m
+      OPENSEARCH_INITIAL_ADMIN_PASSWORD: ${OPENSEARCH_PASSWORD:?falta en .env}
+      DISABLE_PERFORMANCE_ANALYZER_AGENT_CLI: "true"
+    volumes:
+      - opensearch-data:/usr/share/opensearch/data
+      # El instalador de seguridad escribe aquí, y el resto del contenedor es de solo lectura
+      - opensearch-config:/usr/share/opensearch/config
+    tmpfs:
+      - /tmp:exec
+      - /usr/share/opensearch/logs:uid=1000,gid=1000
+    healthcheck:
+      <<: *healthcheck
+      start_period: 90s
+      test: ["CMD-SHELL", "curl -fsk -u \"admin:$$OPENSEARCH_INITIAL_ADMIN_PASSWORD\" 'https://127.0.0.1:9200/_cluster/health?wait_for_status=yellow&timeout=3s'"]
+
+  postgres:
+    <<: *hardened
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    user: postgres
+    networks: [database]
+    mem_limit: 256m
+    environment:
+      POSTGRES_DB: fact_checker
+      POSTGRES_USER: fact_checker
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?falta en .env}
+    volumes:
+      - postgres-data:/var/lib/postgresql
+      - ./backend/db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    tmpfs: [/tmp, /var/run/postgresql]
+    healthcheck:
+      <<: *healthcheck
+      # Por TCP: durante la inicialización solo escucha en el socket
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "fact_checker"]
+
+networks:
+  web:
+  database: { internal: true }
+  tools: { internal: true }
+  search: { internal: true }
+
+volumes:
+  opensearch-config:
+  opensearch-data:
+  postgres-data:
