@@ -27,12 +27,15 @@ Fijadas por *digest* en `compose.yaml`, los `Dockerfile` y la CI.
 | `pydantic` | 2.14.4 | MIT |
 | `pydantic-settings` | 2.16.4 | MIT |
 | `uvicorn` | 0.58.0 | BSD-3-Clause |
-| `httpx` *(desarrollo)* | 0.29.0 | BSD-3-Clause |
+| `httpx` | 0.29.0 | BSD-3-Clause |
+| `pyyaml` | 6.0.5 | MIT |
+| `hypothesis` *(desarrollo)* | 6.177.1 | MPL-2.0 |
 | `import-linter` *(desarrollo)* | 2.18 | BSD-2-Clause |
 | `mypy` *(desarrollo)* | 2.5.0 | MIT |
 | `pytest` *(desarrollo)* | 9.2.0 | MIT |
 | `pytest-cov` *(desarrollo)* | 7.1.0 | MIT |
 | `ruff` *(desarrollo)* | 0.17.8 | MIT |
+| `types-pyyaml` *(desarrollo)* | 6.0.12 | Apache-2.0 |
 
 ## Frontend
 

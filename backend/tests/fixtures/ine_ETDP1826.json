@@ -1,0 +1,14 @@
+{"COD":"ETDP1826", "Nombre":"Total Nacional. General. Compraventa. Número. ", "FK_Unidad":214, "FK_Escala":1, "Data":[{"Fecha":1735686000000, "FK_TipoDato":1, "FK_Periodo":1, "Anyo":2025, "Valor":60514.0, "Secreto":false}
+,{"Fecha":1738364400000, "FK_TipoDato":1, "FK_Periodo":2, "Anyo":2025, "Valor":59996.0, "Secreto":false}
+,{"Fecha":1740783600000, "FK_TipoDato":1, "FK_Periodo":3, "Anyo":2025, "Valor":62676.0, "Secreto":false}
+,{"Fecha":1743458400000, "FK_TipoDato":1, "FK_Periodo":4, "Anyo":2025, "Valor":54209.0, "Secreto":false}
+,{"Fecha":1746050400000, "FK_TipoDato":1, "FK_Periodo":5, "Anyo":2025, "Valor":60900.0, "Secreto":false}
+,{"Fecha":1748728800000, "FK_TipoDato":1, "FK_Periodo":6, "Anyo":2025, "Valor":58369.0, "Secreto":false}
+,{"Fecha":1751320800000, "FK_TipoDato":1, "FK_Periodo":7, "Anyo":2025, "Valor":64722.0, "Secreto":false}
+,{"Fecha":1753999200000, "FK_TipoDato":1, "FK_Periodo":8, "Anyo":2025, "Valor":47708.0, "Secreto":false}
+,{"Fecha":1756677600000, "FK_TipoDato":1, "FK_Periodo":9, "Anyo":2025, "Valor":63018.0, "Secreto":false}
+,{"Fecha":1759269600000, "FK_TipoDato":1, "FK_Periodo":10, "Anyo":2025, "Valor":67222.0, "Secreto":false}
+,{"Fecha":1761951600000, "FK_TipoDato":1, "FK_Periodo":11, "Anyo":2025, "Valor":57937.0, "Secreto":false}
+,{"Fecha":1764543600000, "FK_TipoDato":1, "FK_Periodo":12, "Anyo":2025, "Valor":54272.0, "Secreto":false}
+]
+}

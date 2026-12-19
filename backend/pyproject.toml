@@ -4,21 +4,24 @@ version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi==0.168.3",
+    "httpx==0.29.0",
     "mcp==2.3.0",
     "psycopg[binary]==3.3.10",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
+    "pyyaml==6.0.5",
     "uvicorn==0.58.0",
 ]
 
 [dependency-groups]
 dev = [
-    "httpx>=0.29",
+    "hypothesis>=6",
     "import-linter>=2.18",
     "mypy>=2.5",
     "pytest>=9",
     "pytest-cov>=7.1",
     "ruff>=0.17.8",
+    "types-pyyaml>=6",
 ]
 
 [build-system]
@@ -27,8 +30,11 @@ build-backend = "uv_build"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["integration: necesita los contenedores levantados"]
-addopts = "-m 'not integration'"
+markers = [
+    "integration: necesita los contenedores levantados",
+    "live: llama a las API reales del INE y Eurostat",
+]
+addopts = "-m 'not integration and not live'"
 
 [tool.ruff]
 line-length = 100

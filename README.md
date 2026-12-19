@@ -26,6 +26,7 @@ Con [uv](https://docs.astral.sh/uv/) y Node 24:
 |---|---|---|
 | Tests del backend | `backend/` | `uv run pytest` |
 | Estilo, tipos y capas | `backend/` | `uv run ruff check . && uv run mypy && uv run lint-imports` |
+| Series oficiales, con conexión | `backend/` | `uv run pytest -m live` |
 | Tests del frontend | `frontend/` | `npm ci --ignore-scripts && npm test` |
 | Estilo y tipos | `frontend/` | `npm run lint && npm run typecheck` |
 | Esqueleto y aislamiento, con todo levantado | raíz | `scripts/check-deployment.sh` |
