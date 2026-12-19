@@ -1,0 +1,122 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: 0.14.0
+      - run: uv sync --locked
+      - name: Formato y estilo
+        run: uv run ruff format --check . && uv run ruff check .
+      - name: Tipos
+        run: uv run mypy
+      - name: Arquitectura
+        run: uv run lint-imports
+      - name: Tests unitarios y de contrato
+        run: uv run pytest --cov --cov-report=
+      - name: Cobertura mínima por capa
+        run: |
+          uv run coverage report --include='*/domain/*' --fail-under=95
+          uv run coverage report --include='*/application/*' --fail-under=85
+      - name: Dependencias con fallos conocidos
+        run: |
+          uv export --quiet --frozen --no-emit-project --output-file "$RUNNER_TEMP/requirements.txt"
+          uvx pip-audit@2.10.1 --disable-pip --require-hashes -r "$RUNNER_TEMP/requirements.txt"
+
+  frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --ignore-scripts
+      - name: Estilo
+        run: npm run lint
+      - name: Tipos
+        run: npm run typecheck
+      - name: Tests, accesibilidad y cobertura mínima
+        run: npm test
+      - name: Dependencias con fallos conocidos
+        run: npm audit --audit-level=critical
+
+  secrets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Secretos en todo el historial
+        run: >
+          docker run --rm -v "$PWD:/repo:ro"
+          zricethezav/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+          git /repo --redact --verbose
+
+  containers:
+    needs: [backend, frontend, secrets]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Construcción
+        run: |
+          docker build --target runtime --tag backend:ci backend
+          docker build --tag frontend:ci frontend
+      - name: Fallos críticos en las imágenes propias
+        run: |
+          for image in backend:ci frontend:ci; do
+            docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$RUNNER_TEMP/trivy:/root/.cache" \
+              aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 \
+              image --scanners vuln --severity CRITICAL --ignore-unfixed --exit-code 1 "$image"
+          done
+
+  # Aparte, para no retrasar la respuesta de los demás trabajos
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Arranque desde cero
+        run: scripts/up.sh
+      - name: Esqueleto andante y aislamiento de la red
+        run: scripts/check-deployment.sh
+      - name: Tests con OpenSearch y PostgreSQL
+        run: docker compose -f compose.yaml -f compose.test.yaml run --build --rm tests
+      - name: Registros de los contenedores
+        if: failure()
+        run: docker compose ps --all && docker compose logs --tail 80
