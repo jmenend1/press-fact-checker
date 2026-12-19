@@ -118,9 +118,10 @@ def test_a_methodology_report_gives_one_block_per_definition():
 def test_each_frequent_question_is_a_section():
     faq = """<div id="cuerpo"><ul class="secciones"><li class="empty">
       <span class="title">¿Qué mide?</span><ul><li class="empty"><p>El paro.</p></li></ul>
-    </li></ul></div>""".encode()
+    </li></ul><li class="empty"><span class="title">¿Se revisa?</span><p>No.</p></li>
+    </div>""".encode()
     document = read(faq, page(PageFormat.INE_FAQ))
-    assert sections(document) == [("¿Qué mide?", ["El paro."])]
+    assert sections(document) == [("¿Qué mide?", ["El paro."]), ("¿Se revisa?", ["No."])]
     assert document.published_at is None
 
 

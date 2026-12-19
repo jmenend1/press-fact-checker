@@ -21,7 +21,7 @@ class InvalidPage(Exception):
 ROOTS = {
     PageFormat.INE_PRESS: "main",
     PageFormat.INE_REPORT: "ul.secciones",
-    PageFormat.INE_FAQ: "#cuerpo ul.secciones",
+    PageFormat.INE_FAQ: "#cuerpo",
     PageFormat.EUROSTAT_METADATA: "#detailContentDisseminated",
     PageFormat.EUROSTAT_GLOSSARY: ".mw-parser-output",
 }
