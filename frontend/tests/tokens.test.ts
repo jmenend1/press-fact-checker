@@ -25,13 +25,13 @@ function contrast(foreground: string, background: string): number {
 
 const VERDICT_NAMES = ['true', 'mostly-true', 'misleading', 'false', 'unverifiable']
 
-test.each([
+test.each<[string, string]>([
   ['color-text', 'color-background'],
   ['color-text-muted', 'color-background'],
   ['color-action', 'color-background'],
   ['color-on-action', 'color-action'],
   ['color-error', 'color-background'],
-  ...VERDICT_NAMES.map((name) => [`verdict-${name}`, `verdict-${name}-background`] as const),
+  ...VERDICT_NAMES.map((name) => [`verdict-${name}`, `verdict-${name}-background`] as [string, string]),
 ])('%s on %s reaches the 4.5:1 contrast of WCAG AA', (foreground, background) => {
   expect(contrast(foreground, background)).toBeGreaterThanOrEqual(4.5)
 })

@@ -1,0 +1,58 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--color-text);
+  background: var(--color-background);
+  font: var(--font-size-1) / 1.5 var(--font-body);
+}
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+h1,
+h2 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+h1 {
+  font-size: var(--font-size-3);
+}
+h2 {
+  font-size: var(--font-size-2);
+}
+h3 {
+  font-size: var(--font-size-1);
+}
+blockquote {
+  margin: var(--space-4) 0;
+  font: var(--font-size-2) / 1.4 var(--font-heading);
+}
+section {
+  margin-top: var(--space-6);
+}
+a {
+  color: var(--color-action);
+}
+button {
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: var(--radius);
+  color: var(--color-on-action);
+  background: var(--color-action);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+:focus-visible {
+  outline: 3px solid var(--color-action);
+  outline-offset: 2px;
+}
