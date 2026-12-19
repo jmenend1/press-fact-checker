@@ -18,6 +18,12 @@ La primera vez crea `.env` con contraseñas aleatorias. Después, la aplicación
 
 De momento es un esqueleto: muestra una ficha fija que recorre frontend, API y base de datos.
 
+Para preparar la búsqueda en el [corpus](docs/corpus.md), con la aplicación levantada:
+
+```sh
+scripts/index-corpus.sh
+```
+
 ### Desarrollo
 
 Con [uv](https://docs.astral.sh/uv/) y Node 24:
@@ -30,6 +36,7 @@ Con [uv](https://docs.astral.sh/uv/) y Node 24:
 | Tests del frontend | `frontend/` | `npm ci --ignore-scripts && npm test` |
 | Estilo y tipos | `frontend/` | `npm run lint && npm run typecheck` |
 | Esqueleto y aislamiento, con todo levantado | raíz | `scripts/check-deployment.sh` |
+| Evaluación de la búsqueda, con el corpus indexado | raíz | `docker compose run --rm corpus-evaluation` |
 | Tests de integración | raíz | `docker compose -f compose.yaml -f compose.test.yaml run --build --rm tests` |
 
 Cada ciclo de TDD deja un commit por paso: `test:` (rojo), `feat:` (verde) y `refactor:`. Los *pull requests* se fusionan con un *merge commit*, sin agrupar commits.

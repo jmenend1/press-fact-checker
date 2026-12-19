@@ -94,6 +94,7 @@ Agente ADK ──(Streamable HTTP, red interna)──► Servidor MCP
 
 - Las herramientas tienen pocas líneas: validan, llaman al caso de uso y dan formato.
 - Transporte **Streamable HTTP**. El transporte SSE antiguo de MCP está obsoleto. No hay que confundirlo con el SSE que usa la API para avisar al navegador, que es correcto.
+- `search_evidence` usa `OpenSearchEvidenceSearcher` con el usuario de solo lectura. El servidor pasa a necesitar el modelo de vectores: hay que construirlo con los paquetes del corpus y subir su límite de memoria, hoy de 512 MB.
 - El servidor no guarda estado entre llamadas, en línea con la especificación del 28 de julio de 2026.
 
 Punto de partida comprobado con `mcp` 2.3.0:

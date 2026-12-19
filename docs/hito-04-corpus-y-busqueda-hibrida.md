@@ -104,13 +104,15 @@ afirmación → filtros (periodo, fuente) → palabras + vectores → RRF → 5 
 - Si una evidencia es antigua, se avisa junto a la fecha.
 - Si no hay resultados, se dice qué se buscó y dónde.
 
+Las pantallas se hacen en el hito 8. La búsqueda ya devuelve lo que necesitan: fuente, tipo, periodo, fechas, fiabilidad, enlace y los fragmentos vecinos.
+
 ## Criterios de aceptación
 
-- [ ] El corpus se reconstruye desde cero con un solo comando.
-- [ ] `recall@5` de 0,80 o más en las 40 preguntas, o una explicación de por qué no se alcanza.
-- [ ] Tabla comparativa de las cuatro configuraciones.
-- [ ] Todos los documentos tienen licencia y origen anotados.
-- [ ] Reindexar dos veces no crea duplicados ni rompe citas.
+- [x] El corpus se reconstruye desde cero con un solo comando: `scripts/index-corpus.sh`.
+- [x] `recall@5` de 0,80 o más en las 40 preguntas, o una explicación de por qué no se alcanza. Es de 0,850, con las preguntas pendientes de revisión humana.
+- [x] Tabla comparativa de las cuatro configuraciones, en el [ADR-005](adr/005-busqueda-y-modelo-de-vectores.md).
+- [x] Todos los documentos tienen licencia y origen anotados ([corpus](corpus.md)).
+- [x] Reindexar dos veces no crea duplicados ni rompe citas.
 
 ## Riesgo principal
 
