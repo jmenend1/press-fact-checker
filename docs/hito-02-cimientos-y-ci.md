@@ -94,7 +94,7 @@ Si alguna respuesta no cumple, el proveedor se descarta o se limita a texto ya p
 - **Usuarios en Europa:** para ofrecer el sistema a usuarios del Espacio Económico Europeo solo se pueden usar los servicios de pago, es decir, un proyecto de Google Cloud con facturación activa. Hace falta como tarde para la prueba con periodistas del hito 8.
 - **Búsqueda de Google integrada:** guarda entradas y resultados 30 días. No se activa; el sistema usa sus propias fuentes.
 
-Quedan por resolver en el ADR el plazo exacto de los registros y si se puede fijar la región donde se procesan los datos, por ejemplo con Vertex AI.
+El [ADR-004](adr/004-proveedor-del-modelo.md) resuelve las dos dudas que quedaban: el plazo exacto de los registros y si se puede fijar la región donde se procesan los datos.
 
 ## Arquitectura
 
@@ -149,11 +149,11 @@ Un test de arquitectura (`import-linter`) falla si `domain` importa algo de fuer
 
 ## Criterios de aceptación
 
-- [ ] `docker compose up` levanta todo desde cero en un equipo limpio.
-- [ ] La CI completa tarda menos de 10 minutos.
-- [ ] El esqueleto andante funciona de punta a punta.
-- [ ] Solo hay un puerto accesible desde fuera.
-- [ ] Los cuatro primeros ADR están escritos. El ADR-004 responde a las seis preguntas del punto 2.7.
+- [x] `docker compose up` levanta todo desde cero en un equipo limpio.
+- [x] La CI completa tarda menos de 10 minutos.
+- [x] El esqueleto andante funciona de punta a punta.
+- [x] Solo hay un puerto accesible desde fuera.
+- [x] Los cuatro primeros ADR están escritos. El ADR-004 responde a las seis preguntas del punto 2.7.
 
 ## Riesgo principal
 
