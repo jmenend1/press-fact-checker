@@ -1,11 +1,15 @@
 """Vectores calculados en local con modelos abiertos. Ningún texto sale de la máquina."""
 
+import os
 from collections.abc import Sequence
 from dataclasses import dataclass
 from enum import Enum, auto
 from itertools import batched
 from pathlib import Path
 from typing import Any
+
+# ONNX Runtime envía datos de uso a Microsoft salvo que se le diga esto antes de cargarlo
+os.environ["ORT_DISABLE_TELEMETRY"] = "1"
 
 import numpy as np
 import onnxruntime  # type: ignore[import-untyped]

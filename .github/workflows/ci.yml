@@ -94,10 +94,11 @@ jobs:
       - name: Construcción
         run: |
           docker build --target runtime --tag backend:ci backend
+          docker build --target indexer --tag indexer:ci backend
           docker build --tag frontend:ci frontend
       - name: Fallos críticos en las imágenes propias
         run: |
-          for image in backend:ci frontend:ci; do
+          for image in backend:ci indexer:ci frontend:ci; do
             docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$RUNNER_TEMP/trivy:/root/.cache" \
               aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 \
               image --scanners vuln --severity CRITICAL --ignore-unfixed --exit-code 1 "$image"
@@ -106,7 +107,7 @@ jobs:
   # Aparte, para no retrasar la respuesta de los demás trabajos
   integration:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

@@ -60,8 +60,9 @@ services:
       <<: *healthcheck
       test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8001/health')"]
 
-  # Las dos órdenes de scripts/index-corpus.sh. No arrancan con la aplicación
-  corpus-users:
+  # Órdenes manuales sobre el corpus: no arrancan con la aplicación. Cada una recibe solo la
+  # contraseña que necesita, y ninguna tiene salida a Internet
+  corpus-users: &corpus
     <<: *hardened
     build: { context: backend, target: indexer }
     image: press-fact-checker-indexer
@@ -70,7 +71,7 @@ services:
     command: ["users"]
     networks: [search]
     tmpfs: [/tmp]
-    mem_limit: 256m
+    mem_limit: 3g
     environment:
       OPENSEARCH_PASSWORD: ${OPENSEARCH_PASSWORD:?falta en .env}
       CORPUS_READER_PASSWORD: ${CORPUS_READER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
@@ -78,21 +79,19 @@ services:
     depends_on:
       opensearch: { condition: service_healthy }
 
-  # El único proceso que escribe en el índice. Sin salida a Internet ni contraseña de administrador
+  # El único proceso que escribe en el índice
   corpus-indexer:
-    <<: *hardened
-    build: { context: backend, target: indexer }
-    image: press-fact-checker-indexer
-    profiles: [corpus]
-    restart: "no"
+    <<: *corpus
     command: ["index"]
-    networks: [search]
-    tmpfs: [/tmp]
-    mem_limit: 3g
     environment:
       CORPUS_WRITER_PASSWORD: ${CORPUS_WRITER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
-    depends_on:
-      opensearch: { condition: service_healthy }
+
+  corpus-evaluation:
+    <<: *corpus
+    command: ["evaluate", "/data/retrieval-questions.yaml"]
+    volumes: ["./evaluation/data/retrieval-questions.yaml:/data/retrieval-questions.yaml:ro"]
+    environment:
+      CORPUS_READER_PASSWORD: ${CORPUS_READER_PASSWORD:?falta en .env, ejecuta scripts/up.sh}
 
   opensearch:
     <<: *hardened
