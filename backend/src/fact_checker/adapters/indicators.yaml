@@ -1,0 +1,384 @@
+# Catálogo de indicadores. Es la única fuente de códigos para las consultas.
+# La comprobación a mano de cada código se anota en docs/catalogo-de-indicadores.md.
+# Territorios: ES, EU y las comunidades autónomas en ISO 3166-2.
+
+# --- Empleo ---
+
+- id: unemployed
+  name: Parados
+  topic: employment
+  synonyms: [paro, desempleo, parados, número de parados]
+  operation: EPA
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  location:
+    source: INE
+    table: 65332
+    multiplier: 1000
+    series: {
+      ES: [EPA387800], ES-AN: [EPA433885], ES-AR: [EPA433896], ES-AS: [EPA433907],
+      ES-IB: [EPA433918], ES-CN: [EPA433929], ES-CB: [EPA433940], ES-CL: [EPA433951],
+      ES-CM: [EPA433962], ES-CT: [EPA433973], ES-VC: [EPA433984], ES-EX: [EPA433995],
+      ES-GA: [EPA434006], ES-MD: [EPA434017], ES-MC: [EPA434028], ES-NC: [EPA434039],
+      ES-PV: [EPA434050], ES-RI: [EPA434061], ES-CE: [EPA434072], ES-ML: [EPA434083],
+    }
+  alternative_readings: [unemployment_rate]
+  warnings:
+    - 'El paro registrado del SEPE mide otra cosa y no coincide con la EPA.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+
+- id: unemployment_rate
+  name: Tasa de paro
+  topic: employment
+  synonyms: [tasa de paro, tasa de desempleo, paro, desempleo]
+  operation: EPA
+  magnitude: rate
+  unit: '%'
+  frequency: quarterly
+  location:
+    source: INE
+    table: 65334
+    series: {
+      ES: [EPA452434], ES-AN: [EPA452440], ES-AR: [EPA452448], ES-AS: [EPA452456],
+      ES-IB: [EPA452464], ES-CN: [EPA452472], ES-CB: [EPA452480], ES-CL: [EPA452488],
+      ES-CM: [EPA452496], ES-CT: [EPA452504], ES-VC: [EPA452512], ES-EX: [EPA452520],
+      ES-GA: [EPA452528], ES-MD: [EPA452536], ES-MC: [EPA452544], ES-NC: [EPA452552],
+      ES-PV: [EPA452560], ES-RI: [EPA452568], ES-CE: [EPA452576], ES-ML: [EPA452584],
+    }
+  alternative_readings: [unemployed]
+  warnings:
+    - 'Es el porcentaje de la población activa, no de toda la población.'
+    - 'El paro registrado del SEPE mide otra cosa y no coincide con la EPA.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+
+- id: unemployed_under_25
+  name: Parados menores de 25 años
+  topic: employment
+  synonyms: [paro juvenil, desempleo juvenil, jóvenes en paro]
+  operation: EPA
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  population: menores de 25 años
+  location:
+    source: INE
+    table: 65332
+    multiplier: 1000
+    # El INE no publica el total: se suman los de 16 a 19 años y los de 20 a 24
+    series: {ES: [EPA387809, EPA387815]}
+  alternative_readings: [unemployment_rate_under_25]
+  warnings:
+    - 'El paro registrado del SEPE mide otra cosa y no coincide con la EPA.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+    - '«Joven» puede llegar a los 29 o 34 años en otras estadísticas.'
+
+- id: unemployment_rate_under_25
+  name: Tasa de paro de los menores de 25 años
+  topic: employment
+  synonyms: [tasa de paro juvenil, paro juvenil, desempleo juvenil]
+  operation: EPA
+  magnitude: rate
+  unit: '%'
+  frequency: quarterly
+  population: menores de 25 años
+  location:
+    source: INE
+    table: 65334
+    series: {ES: [EPA452436]}
+  alternative_readings: [unemployed_under_25]
+  warnings:
+    - 'Es el porcentaje de los jóvenes que trabajan o buscan empleo, no de todos los jóvenes.'
+    - 'El paro registrado del SEPE mide otra cosa y no coincide con la EPA.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+
+- id: employed
+  name: Ocupados
+  topic: employment
+  synonyms: [empleo, ocupados, ocupación, puestos de trabajo]
+  operation: EPA
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  location:
+    source: INE
+    table: 65109
+    multiplier: 1000
+    series: {ES: [EPA387796]}
+  warnings:
+    - 'Los afiliados a la Seguridad Social son otra estadística: una persona puede tener varias afiliaciones.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+
+- id: temporary_employment_rate
+  name: Tasa de temporalidad de los asalariados
+  topic: employment
+  synonyms: [temporalidad, tasa de temporalidad, empleo temporal]
+  operation: EPA
+  magnitude: rate
+  unit: '%'
+  frequency: quarterly
+  location:
+    source: INE
+    table: 65328
+    series: {ES: [EPA450652]}
+  alternative_readings: [temporary_employees]
+  warnings:
+    - 'Los fijos discontinuos cuentan como indefinidos, también cuando no están trabajando.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+
+- id: temporary_employees
+  name: Asalariados con contrato temporal
+  topic: employment
+  synonyms: [temporales, trabajadores temporales, contratos temporales]
+  operation: EPA
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  location:
+    source: INE
+    table: 65328
+    multiplier: 1000
+    series: {ES: [EPA450651]}
+  alternative_readings: [temporary_employment_rate]
+  warnings:
+    - 'Cuenta personas con contrato temporal, no contratos firmados.'
+    - 'Los fijos discontinuos cuentan como indefinidos, también cuando no están trabajando.'
+    - 'Un trimestre no se compara con el anterior sin avisar de la estacionalidad.'
+
+- id: harmonised_unemployment_rate
+  name: Tasa de paro armonizada
+  topic: employment
+  synonyms: [paro en Europa, tasa de paro europea]
+  operation: Desempleo armonizado
+  magnitude: rate
+  unit: '%'
+  frequency: monthly
+  location:
+    source: Eurostat
+    dataset: une_rt_m
+    filters: {freq: M, s_adj: SA, age: TOTAL, sex: T, unit: PC_ACT}
+    territories: {
+      ES: ES, EU: EU27_2020,
+    }
+  warnings:
+    - 'Está desestacionalizada, así que no coincide con la tasa de la EPA. Sirve para comparar países.'
+
+# --- Precios ---
+
+- id: cpi_index
+  name: Índice de precios de consumo
+  topic: prices
+  synonyms: [precios, IPC, coste de la vida, precios de consumo]
+  operation: IPC
+  magnitude: absolute_value
+  unit: índice
+  frequency: monthly
+  location:
+    source: INE
+    table: 76125
+    series: {ES: [IPC290751]}
+  warnings:
+    - 'Es un índice, no un precio en euros: solo sirve para medir variaciones.'
+    - 'Que baje la inflación no significa que bajen los precios, sino que suben más despacio.'
+
+- id: cpi_annual_rate
+  name: Variación anual del IPC
+  topic: prices
+  synonyms: [inflación, IPC interanual, tasa de inflación]
+  operation: IPC
+  magnitude: relative_change
+  unit: '%'
+  frequency: monthly
+  location:
+    source: INE
+    table: 76136
+    series: {
+      ES: [IPC290750], ES-AN: [IPC293659], ES-AR: [IPC293715], ES-AS: [IPC293771],
+      ES-IB: [IPC293827], ES-CN: [IPC293883], ES-CB: [IPC293939], ES-CL: [IPC293995],
+      ES-CM: [IPC294051], ES-CT: [IPC294107], ES-VC: [IPC294163], ES-EX: [IPC294219],
+      ES-GA: [IPC294275], ES-MD: [IPC294331], ES-MC: [IPC294387], ES-NC: [IPC294443],
+      ES-PV: [IPC294499], ES-RI: [IPC294555], ES-CE: [IPC294611], ES-ML: [IPC293603],
+    }
+  warnings:
+    - 'Que baje la inflación no significa que bajen los precios, sino que suben más despacio.'
+    - 'El dato adelantado de cada mes puede cambiar al publicarse el definitivo.'
+
+- id: core_cpi_annual_rate
+  name: Variación anual de la inflación subyacente
+  topic: prices
+  synonyms: [inflación subyacente, subyacente]
+  operation: IPC
+  magnitude: relative_change
+  unit: '%'
+  frequency: monthly
+  location:
+    source: INE
+    table: 76130
+    series: {ES: [IPC292510]}
+  warnings:
+    - 'Excluye los alimentos no elaborados y la energía: no es la inflación general.'
+
+- id: food_cpi_index
+  name: Índice de precios de alimentos y bebidas no alcohólicas
+  topic: prices
+  synonyms: [precio de los alimentos, cesta de la compra, precios de la comida]
+  operation: IPC
+  magnitude: absolute_value
+  unit: índice
+  frequency: monthly
+  location:
+    source: INE
+    table: 76125
+    series: {ES: [IPC290755]}
+  warnings:
+    - 'Es un índice, no un precio en euros: solo sirve para medir variaciones.'
+    - 'Incluye los alimentos elaborados. Los frescos se miden aparte.'
+
+- id: hicp_annual_rate
+  name: Variación anual del IPC armonizado
+  topic: prices
+  synonyms: [inflación armonizada, IPCA, inflación en Europa]
+  operation: IPC armonizado
+  magnitude: relative_change
+  unit: '%'
+  frequency: monthly
+  location:
+    source: Eurostat
+    dataset: prc_hicp_minr
+    filters: {freq: M, unit: RCH_A, coicop18: TOTAL}
+    territories: {
+      ES: ES, EU: EU27_2020,
+    }
+  warnings:
+    - 'No coincide con el IPC del INE, porque la cesta es distinta. Sirve para comparar países.'
+
+# --- Población ---
+
+- id: population
+  name: Población residente
+  topic: population
+  synonyms: [población, habitantes, residentes]
+  operation: ECP
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  location:
+    source: INE
+    table: 59583
+    series: {ES: [ECP320]}
+  warnings:
+    - 'El dato de cada trimestre es el de su primer día (el cuarto, a 1 de octubre). Antes de 2021 solo hay datos del primero y el tercero.'
+    - 'Los últimos datos son provisionales.'
+
+- id: foreign_nationals
+  name: Población residente de nacionalidad extranjera
+  topic: population
+  synonyms: [extranjeros, inmigrantes, población extranjera, inmigración]
+  operation: ECP
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  population: nacionalidad extranjera
+  location:
+    source: INE
+    table: 59585
+    series: {ES: [ECP701]}
+  alternative_readings: [foreign_born]
+  warnings:
+    - 'Quien obtiene la nacionalidad española deja de contar como extranjero.'
+    - 'Cuenta personas en la fecha de referencia, no las que llegan durante el periodo.'
+    - 'El dato de cada trimestre es el de su primer día (el cuarto, a 1 de octubre). Antes de 2021 solo hay datos del primero y el tercero.'
+
+- id: foreign_born
+  name: Población residente nacida en el extranjero
+  topic: population
+  synonyms: [nacidos en el extranjero, inmigrantes, población inmigrante, inmigración]
+  operation: ECP
+  magnitude: absolute_value
+  unit: personas
+  frequency: quarterly
+  population: nacidos en el extranjero
+  location:
+    source: INE
+    table: 59586
+    series: {ES: [ECP5381]}
+  alternative_readings: [foreign_nationals]
+  warnings:
+    - 'Incluye a quienes ya tienen la nacionalidad española.'
+    - 'Cuenta personas en la fecha de referencia, no las que llegan durante el periodo.'
+    - 'El dato de cada trimestre es el de su primer día (el cuarto, a 1 de octubre). Antes de 2021 solo hay datos del primero y el tercero.'
+
+# --- Vivienda ---
+
+- id: house_price_index
+  name: Índice de precios de vivienda
+  topic: housing
+  synonyms: [precio de la vivienda, precio de los pisos, comprar vivienda, vivienda]
+  operation: IPV
+  magnitude: absolute_value
+  unit: índice
+  frequency: quarterly
+  location:
+    source: INE
+    table: 80270
+    series: {
+      ES: [IPV1209], ES-AN: [IPV1623], ES-AR: [IPV1638], ES-AS: [IPV1653],
+      ES-IB: [IPV1668], ES-CN: [IPV1534], ES-CB: [IPV1549], ES-CL: [IPV1564],
+      ES-CM: [IPV1579], ES-CT: [IPV1594], ES-VC: [IPV1392], ES-EX: [IPV1407],
+      ES-GA: [IPV1422], ES-MD: [IPV1437], ES-MC: [IPV1452], ES-NC: [IPV1467],
+      ES-PV: [IPV1482], ES-RI: [IPV1497], ES-CE: [IPV1512], ES-ML: [IPV1517],
+    }
+  warnings:
+    - 'Es un índice, no un precio en euros: solo sirve para medir variaciones.'
+    - 'Mide el precio de compraventa, no el del alquiler.'
+    - 'La serie empieza en 2007 y no cubre el auge anterior.'
+
+- id: rent_price_index
+  name: Índice de precios de vivienda en alquiler
+  topic: housing
+  synonyms: [precio del alquiler, alquileres, alquilar]
+  operation: IPVA
+  magnitude: absolute_value
+  unit: índice
+  frequency: yearly
+  location:
+    source: INE
+    table: 59056
+    series: {ES: [IPVA4962]}
+  warnings:
+    - 'Es un índice, no un precio en euros: solo sirve para medir variaciones.'
+    - 'Incluye los contratos en vigor: sube menos que los anuncios de pisos en alquiler.'
+    - 'Se publica con más de un año de retraso.'
+
+- id: home_sales
+  name: Compraventas de viviendas
+  topic: housing
+  synonyms: [compraventas, venta de viviendas, viviendas vendidas]
+  operation: ETDP
+  magnitude: absolute_value
+  unit: compraventas
+  frequency: monthly
+  aggregation: sum
+  location:
+    source: INE
+    table: 6150
+    series: {ES: [ETDP1826]}
+  warnings:
+    - 'Cuenta las inscritas en el registro, que suelen firmarse uno o dos meses antes.'
+
+- id: home_mortgages
+  name: Hipotecas sobre viviendas
+  topic: housing
+  synonyms: [hipotecas, hipotecas firmadas, hipotecas sobre viviendas]
+  operation: HPT
+  magnitude: absolute_value
+  unit: hipotecas
+  frequency: monthly
+  aggregation: sum
+  location:
+    source: INE
+    table: 13896
+    series: {ES: [HPT34618]}
+  warnings:
+    - 'Cuenta las inscritas en el registro, que suelen firmarse uno o dos meses antes.'
+    - 'Los últimos datos son provisionales.'

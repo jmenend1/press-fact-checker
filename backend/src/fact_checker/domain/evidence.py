@@ -15,3 +15,5 @@ class Evidence:
     source: str
     url: str
     retrieved_at: datetime
+    # SHA-256 de la copia guardada. Permite volver a ella si el organismo cambia el dato
+    fingerprint: str | None = None

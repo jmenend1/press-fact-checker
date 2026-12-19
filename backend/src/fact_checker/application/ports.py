@@ -6,6 +6,7 @@ from uuid import UUID
 
 from fact_checker.domain.claim import Period
 from fact_checker.domain.evidence import Evidence
+from fact_checker.domain.indicator import Indicator
 from fact_checker.domain.report import Report
 
 
@@ -16,16 +17,40 @@ class FactCheck:
 
 
 @dataclass(frozen=True, kw_only=True)
-class OfficialData:
+class Observation:
+    period: Period
     value: Decimal
+
+
+@dataclass(frozen=True, kw_only=True)
+class OfficialData:
+    """Lo mismo venga de donde venga: el resto del sistema no distingue el organismo."""
+
+    indicator_id: str
+    territory: str
     unit: str
+    observations: tuple[Observation, ...]
     evidence: Evidence
+    # Las consultas exactas. «evidence.url» es la página que puede abrir el periodista
+    request_urls: tuple[str, ...]
+
+
+class SourceUnavailable(Exception):
+    """El organismo no responde, o responde algo que no se puede usar."""
 
 
 class OfficialDataSource(Protocol):
     def get_data(self, indicator_id: str, period: Period, territory: str) -> OfficialData | None:
-        """Devuelve None si el organismo no publica ese dato."""
+        """Todos los datos del periodo, o None si el organismo no publica ninguno."""
         ...
+
+
+class UnknownIndicator(LookupError):
+    pass
+
+
+class IndicatorCatalog(Protocol):
+    def get(self, indicator_id: str) -> Indicator: ...
 
 
 class EvidenceSearcher(Protocol):
