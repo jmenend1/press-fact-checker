@@ -1,6 +1,6 @@
 # ADR-004. Proveedor del modelo
 
-**Estado:** propuesta, pendiente de aceptar las condiciones de Google Cloud · **Fecha:** 19 de diciembre de 2026
+**Estado:** aceptada · **Fecha:** 19 de diciembre de 2026
 
 ## Contexto
 
@@ -27,7 +27,7 @@ Condiciones consultadas el 19 de diciembre de 2026.
 
 Las dos dudas del hito 2 quedan resueltas: Gemini API guarda los registros 55 días, y la región solo se puede fijar en Google Cloud.
 
-## Decisión propuesta
+## Decisión
 
 **Gemini en Google Cloud, con el punto de acceso `eu`.** Es la única opción de las dos de Google que mantiene el procesamiento en la Unión Europea, y no registra por defecto todas las peticiones.
 
@@ -46,7 +46,13 @@ Configuración obligatoria:
 - Cambiar de proveedor afecta solo al adaptador de `FactChecker`.
 - Las condiciones se vuelven a consultar antes de la prueba con periodistas (hito 8).
 
-**Pendiente antes del primer envío:** crear el proyecto, aceptar el contrato de encargado, desactivar la caché y pasar este ADR a «aceptada». Es un análisis para el TFM, no un asesoramiento jurídico.
+## Pendiente antes del primer envío
+
+- [ ] Crear el proyecto de Google Cloud con facturación activa.
+- [ ] Aceptar el contrato de encargado del tratamiento (CDPA).
+- [ ] Desactivar la caché en el proyecto.
+
+Es un análisis para el TFM, no un asesoramiento jurídico.
 
 ## Fuentes
 
