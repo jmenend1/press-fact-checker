@@ -1,12 +1,13 @@
 """Mide si la búsqueda encuentra el fragmento correcto (hito 4, punto 4.6)."""
 
 from collections.abc import Callable, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from pathlib import Path
 
 import yaml
 
+from fact_checker.domain.chunking import Chunk
 from fact_checker.domain.claim import Period
 
 TOP = 5
@@ -36,6 +37,24 @@ def load_questions(path: Path) -> tuple[Question, ...]:
         )
 
     return tuple(parse(entry) for entry in yaml.safe_load(path.read_text("utf-8")))
+
+
+def equivalent_answers(
+    questions: Sequence[Question], chunks: Sequence[Chunk]
+) -> tuple[Question, ...]:
+    """Añade los fragmentos con el mismo texto que una respuesta: valen igual."""
+    by_id = {chunk.id: chunk.text for chunk in chunks}
+    by_text: dict[str, set[str]] = {}
+    for chunk in chunks:
+        by_text.setdefault(chunk.text, set()).add(chunk.id)
+
+    def extend(question: Question) -> Question:
+        if unknown := question.answers - by_id.keys():
+            raise ValueError(f"respuestas que no están en el corpus: {', '.join(sorted(unknown))}")
+        same = (by_text[by_id[answer]] for answer in question.answers)
+        return replace(question, answers=frozenset().union(*same))
+
+    return tuple(extend(q) for q in questions)
 
 
 def measure(questions: Sequence[Question], search: Callable[[Question], Sequence[str]]) -> Score:

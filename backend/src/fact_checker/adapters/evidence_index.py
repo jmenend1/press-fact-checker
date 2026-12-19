@@ -27,6 +27,8 @@ TIMEOUT_SECONDS = 10.0
 
 
 class SearchMode(StrEnum):
+    """Las cuatro configuraciones que compara el hito 4. Se usa la última (ADR-005)."""
+
     KEYWORDS = "keywords"
     VECTORS = "vectors"
     RRF = "rrf"
@@ -198,7 +200,7 @@ def search_body(
     vector: list[float],
     period: Period,
     type: DocumentType | None = None,
-    mode: SearchMode = SearchMode.RRF,
+    mode: SearchMode = SearchMode.NORMALIZATION,
 ) -> dict[str, Any]:
     # Por el periodo del que habla el texto, no por la fecha en que se publicó
     conditions: list[dict[str, Any]] = [
@@ -251,7 +253,7 @@ class OpenSearchEvidenceSearcher:
         client: OpenSearchClient,
         embedder: Embedder,
         alias: str = ALIAS,
-        mode: SearchMode = SearchMode.RRF,
+        mode: SearchMode = SearchMode.NORMALIZATION,
     ) -> None:
         self._client = client
         self._embedder = embedder
