@@ -53,10 +53,10 @@ El índice nuevo se prepara aparte y sustituye al anterior de una vez. Si algo f
 
 | Configuración | recall@5 | MRR |
 |---|---|---|
-| Solo palabras | 0,825 | 0,680 |
-| Solo vectores | 0,700 | 0,550 |
-| RRF | 0,825 | 0,656 |
-| **Normalización** | **0,850** | **0,688** |
+| Solo palabras | 0,825 | 0,690 |
+| Solo vectores | 0,750 | 0,613 |
+| RRF | 0,850 | 0,679 |
+| **Normalización** | **0,850** | **0,709** |
 
 Las seis preguntas que no encuentra la configuración elegida:
 
@@ -67,13 +67,13 @@ Las seis preguntas que no encuentra la configuración elegida:
 | El paro mensual de Eurostat frente al de las oficinas de empleo | Metadatos de Eurostat, en inglés |
 | Quitar el efecto de la temporada en una serie | Glosario de Eurostat, en inglés |
 | Cuántos parados había al cierre de 2024 | Nota de la EPA del cuarto trimestre |
-| Familias que perdieron su vivienda por no pagar la hipoteca | Nota de ejecuciones hipotecarias |
+| Familias que perdieron su vivienda por no pagar la hipoteca | Preguntas frecuentes de ejecuciones hipotecarias: la estadística no lo mide |
 
 Tres de las seis exigen llegar de una pregunta en español a un texto en inglés. La quinta pide una cifra, que en el sistema sale de la API oficial y no del corpus.
 
 **Limitaciones:**
 
-- Las preguntas y sus respuestas las redactó una IA, antes de ejecutar ninguna búsqueda. **Falta que una persona las revise.**
+- Las preguntas y sus respuestas las redactó una IA, antes de ejecutar ninguna búsqueda. Después las revisó también una IA, que ya conocía los primeros resultados: cambió las respuestas de 12 preguntas. La configuración elegida no varió en `recall@5` (0,850) y su `MRR` subió de 0,688 a 0,709. **Ninguna persona las ha revisado.**
 - El modelo y la fusión se eligieron con estas mismas preguntas, así que el resultado es algo optimista.
 - Con 40 preguntas, cada una vale 2,5 puntos.
-- Al reindexar, el `MRR` puede variar en torno a 0,01 por los empates ([ADR-005](adr/005-busqueda-y-modelo-de-vectores.md)). La tabla es de una carga; otra dio 0,700 con normalización y 0,652 con RRF.
+- Al reindexar, el `MRR` puede variar en torno a 0,01 por los empates ([ADR-005](adr/005-busqueda-y-modelo-de-vectores.md)). La tabla es de una carga; otra dio 0,722 con normalización y 0,675 con RRF.
