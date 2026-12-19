@@ -24,6 +24,12 @@ Para preparar la búsqueda en el [corpus](docs/corpus.md), con la aplicación le
 scripts/index-corpus.sh
 ```
 
+Y para buscar en él desde la terminal (`--year` es opcional):
+
+```sh
+scripts/search-corpus.sh "quién cuenta como parado" --year 2024
+```
+
 ### Desarrollo
 
 Con [uv](https://docs.astral.sh/uv/) y Node 24:
