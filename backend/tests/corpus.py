@@ -6,7 +6,7 @@ from typing import Any
 from fact_checker.domain.claim import Period
 from fact_checker.domain.document import Block, BlockKind, Document, DocumentType, Section
 
-YEAR_2024 = Period(date(2024, 1, 1), date(2024, 12, 31))
+LAST_QUARTER_2024 = Period(date(2024, 10, 1), date(2024, 12, 31))
 
 
 def paragraph(text: str) -> Block:
@@ -22,7 +22,7 @@ def document(**changes: Any) -> Document:
         "url": "https://www.ine.es/dyngs/Prensa/EPA4T24.htm",
         "license": "CC BY 4.0",
         "language": "es",
-        "reference_period": YEAR_2024,
+        "reference_period": LAST_QUARTER_2024,
         "published_at": date(2025, 1, 28),
         "retrieved_at": datetime(2026, 12, 19, tzinfo=UTC),
         "sections": (Section("Desempleo", (paragraph("El paro bajó en 158.600 personas."),)),),

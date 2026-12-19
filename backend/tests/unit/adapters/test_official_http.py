@@ -92,3 +92,28 @@ def test_requests_are_spaced_out():
 def test_a_huge_response_is_cut():
     with pytest.raises(SourceUnavailable):
         serving(b"x" * (MAX_RESPONSE_BYTES + 1)).get(URL)
+
+
+def test_the_allowed_hosts_can_be_narrowed():
+    client = OfficialHttpClient(
+        client=build_client(httpx.MockTransport(lambda _: httpx.Response(200, content=b"ok"))),
+        allowed_hosts=frozenset({"www.ine.es"}),
+    )
+    assert client.get("https://www.ine.es/epa") == b"ok"
+    with pytest.raises(ValueError):
+        client.get(URL)
+
+
+def test_a_download_that_never_ends_is_cut():
+    clock = iter(range(0, 10_000, 20))
+
+    def slow(_):
+        return httpx.Response(200, content=(b"x" for _ in range(1000)))
+
+    client = OfficialHttpClient(
+        client=build_client(httpx.MockTransport(slow)),
+        sleep=lambda _: None,
+        monotonic=lambda: next(clock),
+    )
+    with pytest.raises(SourceUnavailable, match="tarda"):
+        client.get(URL)
