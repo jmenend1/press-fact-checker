@@ -6,6 +6,37 @@ TFM del máster de desarrollo con IA de BIG School. Sistema que ayuda a periodis
 
 ---
 
+## Puesta en marcha
+
+Solo hace falta Docker con Compose.
+
+```sh
+scripts/up.sh
+```
+
+La primera vez crea `.env` con contraseñas aleatorias. Después, la aplicación está en http://localhost:8080 y también se puede levantar con `docker compose up`. Es el único puerto publicado, y solo en el propio equipo.
+
+De momento es un esqueleto: muestra una ficha fija que recorre frontend, API y base de datos.
+
+### Desarrollo
+
+Con [uv](https://docs.astral.sh/uv/) y Node 24:
+
+| Qué | Dónde | Comando |
+|---|---|---|
+| Tests del backend | `backend/` | `uv run pytest` |
+| Estilo, tipos y capas | `backend/` | `uv run ruff check . && uv run mypy && uv run lint-imports` |
+| Tests del frontend | `frontend/` | `npm ci --ignore-scripts && npm test` |
+| Estilo y tipos | `frontend/` | `npm run lint && npm run typecheck` |
+| Esqueleto y aislamiento, con todo levantado | raíz | `scripts/check-deployment.sh` |
+| Tests de integración | raíz | `docker compose -f compose.yaml -f compose.test.yaml run --build --rm tests` |
+
+Cada ciclo de TDD deja un commit por paso: `test:` (rojo), `feat:` (verde) y `refactor:`. Los *pull requests* se fusionan con un *merge commit*, sin agrupar commits.
+
+Las decisiones de arquitectura están en [docs/adr/](docs/adr/) y las dependencias, en el [registro de componentes](docs/registro-de-componentes.md).
+
+---
+
 ## 1. Objetivo y alcance
 
 - **Problema:** verificar una afirmación consume mucho tiempo (localizar la fuente primaria, comparar cifras, comprobar si ya se verificó, documentar el proceso).
