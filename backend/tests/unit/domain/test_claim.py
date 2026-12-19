@@ -77,9 +77,33 @@ def test_comparison_without_figure_is_valid():
 
 
 @pytest.mark.parametrize(
+    "relation",
+    [Relation.RISES, Relation.FALLS, Relation.KEEPS_RISING, Relation.KEEPS_FALLING],
+)
+def test_change_without_figure_is_valid_if_it_says_the_direction(relation):
+    claim = guide_claim(claimed_value=None, precision=None, magnitude=None, relation=relation)
+    # Sin cifra, el sentido es el mismo en cualquier magnitud
+    assert claim.ambiguous == frozenset()
+
+
+def test_change_can_be_expressed_as_a_ratio():
+    claim = guide_claim(
+        literal_text="Hemos multiplicado por ocho el presupuesto",
+        claimed_value=Decimal("8"),
+        magnitude=Magnitude.RATIO,
+    )
+    assert claim.magnitude is Magnitude.RATIO
+
+
+@pytest.mark.parametrize(
     "changes",
     [
-        pytest.param({"claimed_value": None, "precision": None}, id="change-without-figure"),
+        pytest.param({"claimed_value": None, "precision": None},
+                     id="change-without-figure-or-direction"),
+        pytest.param({"claimed_value": None, "precision": None, "relation": Relation.HIGHEST},
+                     id="change-without-figure-and-wrong-relation"),
+        pytest.param({"claimed_value": Decimal("0"), "magnitude": Magnitude.RATIO},
+                     id="non-positive-ratio"),
         pytest.param({"precision": None}, id="figure-without-precision"),
         pytest.param({"precision": Decimal("0")}, id="zero-precision"),
         pytest.param({"type": ClaimType.COMPARISON, "relation": Relation.LESS_THAN},
