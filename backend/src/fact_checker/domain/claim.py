@@ -45,13 +45,15 @@ class Period:
 # Campos propios que exige cada tipo (hito 1, punto 1.2)
 REQUIRED_FIELDS = {
     ClaimType.POINT_VALUE: ("claimed_value",),
-    ClaimType.CHANGE: ("claimed_value", "baseline_period"),
+    ClaimType.CHANGE: ("claimed_value",),
     ClaimType.COMPARISON: ("comparison_target", "relation"),
-    ClaimType.RECORD: ("baseline_period", "relation"),
+    ClaimType.RECORD: ("relation",),
 }
 
 # Sin estos campos no se pueden enumerar las lecturas: si faltan, son ambiguos
 AMBIGUOUS_WHEN_MISSING = ("indicator", "magnitude", "period", "territory")
+# Solo estos tipos se miden desde un periodo de partida
+TYPES_WITH_BASELINE = {ClaimType.CHANGE, ClaimType.RECORD}
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -84,4 +86,6 @@ class Claim:
     @property
     def ambiguous(self) -> frozenset[str]:
         missing = {name for name in AMBIGUOUS_WHEN_MISSING if getattr(self, name) is None}
+        if self.type in TYPES_WITH_BASELINE and self.baseline_period is None:
+            missing.add("baseline_period")
         return self.ambiguous_fields | missing

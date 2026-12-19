@@ -43,6 +43,22 @@ def test_filling_a_missing_field_removes_its_ambiguity():
     assert "magnitude" not in claim.ambiguous
 
 
+@pytest.mark.parametrize(
+    "changes",
+    [
+        pytest.param({}, id="change"),
+        pytest.param({"type": ClaimType.RECORD, "relation": Relation.HIGHEST}, id="record"),
+    ],
+)
+def test_missing_baseline_is_ambiguous_when_the_type_needs_it(changes):
+    assert guide_claim(baseline_period=None, **changes).ambiguous == {"baseline_period"}
+
+
+def test_missing_baseline_is_not_ambiguous_in_a_point_value():
+    claim = guide_claim(type=ClaimType.POINT_VALUE, baseline_period=None)
+    assert claim.ambiguous == frozenset()
+
+
 def test_period_ending_before_start_is_rejected():
     with pytest.raises(ValueError):
         Period(date(2024, 12, 31), date(2024, 1, 1))
@@ -64,7 +80,6 @@ def test_comparison_without_figure_is_valid():
     "changes",
     [
         pytest.param({"claimed_value": None, "precision": None}, id="change-without-figure"),
-        pytest.param({"baseline_period": None}, id="change-without-baseline"),
         pytest.param({"precision": None}, id="figure-without-precision"),
         pytest.param({"precision": Decimal("0")}, id="zero-precision"),
         pytest.param({"type": ClaimType.COMPARISON, "relation": Relation.LESS_THAN},

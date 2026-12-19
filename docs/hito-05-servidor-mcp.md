@@ -35,7 +35,7 @@ Campos de `claim`, con los nombres del hito 1:
 | `qualifier` | `almost`, `more_than`, `less_than` o `about` | No |
 | `magnitude` | `absolute_value`, `rate`, `relative_change` o `point_difference` | Sí, salvo que sea ambigua |
 | `period` | Periodo de la afirmación | Sí |
-| `baseline_period` | Periodo de partida | En variación y récord |
+| `baseline_period` | Periodo de partida | En variación y récord, salvo que sea ambiguo |
 | `territory` | Código del territorio | Sí |
 | `comparison_target` | Código del territorio con el que se compara | En comparación |
 | `relation` | `less_than`, `greater_than`, `lowest` o `highest` | En comparación y récord |
