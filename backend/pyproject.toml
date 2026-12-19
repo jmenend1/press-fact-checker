@@ -3,6 +3,7 @@ name = "fact-checker"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
+    "beautifulsoup4==4.15.0",
     "fastapi==0.168.3",
     "httpx==0.29.0",
     "mcp==2.3.0",
@@ -62,5 +63,5 @@ root_package = "fact_checker"
 [[tool.importlinter.contracts]]
 name = "Las dependencias apuntan hacia dentro"
 type = "layers"
-layers = ["api | mcp_server", "adapters", "application", "domain"]
+layers = ["api | mcp_server | indexer", "adapters", "application", "domain"]
 containers = ["fact_checker"]

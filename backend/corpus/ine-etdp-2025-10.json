@@ -1,0 +1,115 @@
+{
+ "id": "ine-etdp-2025-10",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Octubre 2025. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP1025.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-10-01",
+  "end": "2025-10-31"
+ },
+ "published_at": "2025-12-15",
+ "retrieved_at": "2026-12-19T15:04:21.269420Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En octubre se inscribieron en los registros de la propiedad 221.889 fincas, un 4,3% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 2,5% respecto a octubre de 2024."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Octubre 2025. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de octubre fue de 221.889, lo que supuso un 4,3% menos que en el mismo mes de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 128.633, con un descenso anual del 1,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Octubre 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 88,4% de las compraventas registradas en octubre correspondieron a fincas urbanas y el 11,6% a rústicas. En el caso de las urbanas, el 59,6% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas disminuyó un 7,2% en octubre en tasa anual y el de fincas urbanas un 1,0%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 2,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Octubre 2025"
+    }
+   ]
+  },
+  {
+   "title": "Compraventas de viviendas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 93,4% de las viviendas transmitidas por compraventa en octubre eran libres y el 6,6% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa disminuyó un 1,4% y el de protegidas un 15,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 21,3% de las viviendas transmitidas por compraventa en octubre eran nuevas y el 78,7% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas disminuyó un 12,0% respecto a octubre de 2024, mientras que el de usadas aumentó un 0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Octubre 2025"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Cantabria (6,5%), Cataluña (4,1%) y Galicia (1,7%) registraron en octubre las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Comunidad de Madrid (-17,9%), Aragón (-14,7%) y Castilla-La Mancha (-11,6%) presentaron los mayores descensos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Cantabria (8,9%), Andalucía (4,1%) y Extremadura (3,1%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Comunidad de Madrid (-11,7%), Canarias (-11,0%) e Illes Balears (-11,0%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

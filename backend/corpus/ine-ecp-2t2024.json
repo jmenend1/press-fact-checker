@@ -1,0 +1,116 @@
+{
+ "id": "ine-ecp-2t2024",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística Continua de Población (ECP). 1 de julio de 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ECP2T24.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-04-01",
+  "end": "2024-07-01"
+ },
+ "published_at": "2024-08-07",
+ "retrieved_at": "2026-12-19T15:04:03.751707Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población de España aumentó en 67.367 personas durante el segundo trimestre de 2024 y se situó en 48.797.875 habitantes a 1 de julio de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes fueron la colombiana, la marroquí y la venezolana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunidad de Madrid (0,33%), Comunitat Valenciana (0,28%) e Illes Balears (0,28%) experimentaron los mayores aumentos de población."
+    }
+   ]
+  },
+  {
+   "title": "Estadística Continua de Población (ECP). 1 de julio de 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población residente en España aumentó en 67.367 personas en el segundo trimestre y se situó en 48.797.875 habitantes a 1 de julio de 2024. Es el valor máximo de la serie histórica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el crecimiento poblacional estimado fue de 415.369 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2023"
+    }
+   ]
+  },
+  {
+   "title": "Población por nacionalidad y lugar de nacimiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El crecimiento poblacional de España se debió al incremento de personas nacidas en el extranjero, mientras que el número de personas nacidas en España disminuyó. Esta población nacida en el extranjero –de 9.036.416 personas– fue mayor que la de nacionalidad extranjera, debido a los procesos de adquisiciones de nacionalidad española."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el número de extranjeros aumentó en 45.128 personas durante el trimestre, hasta 6.632.064. La población de nacionalidad española aumentó en 22.239 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Segundo trimestre de 2024"
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hogares se situó en 19.370.408 a 1 de julio de 2024, con un aumento de 23.731 durante el segundo trimestre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución del número de hogares en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2021"
+    }
+   ]
+  },
+  {
+   "title": "Migraciones exteriores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes durante el segundo trimestre de 2024 fueron la colombiana (con 36.900 llegadas a España), la marroquí (25.100) y la venezolana (21.400)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las nacionalidades más numerosas de los emigrantes fueron la española (con 11.100 salidas), la marroquí (11.000) y la colombiana (8.700)."
+    }
+   ]
+  },
+  {
+   "title": "Población por comunidades y ciudades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Durante el segundo trimestre de 2024 la población creció en 14 comunidades autónomas y las ciudades autónomas de Ceuta y Melilla, y se redujo en las tres comunidades autónomas restantes. Los mayores incrementos se dieron en Comunidad de Madrid (0,33%), Comunitat Valenciana (0,28%) e Illes Balears (0,28%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

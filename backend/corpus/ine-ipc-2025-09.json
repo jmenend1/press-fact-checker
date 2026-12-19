@@ -1,0 +1,123 @@
+{
+ "id": "ine-ipc-2025-09",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Septiembre 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0925.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-09-01",
+  "end": "2025-09-30"
+ },
+ "published_at": "2025-10-15",
+ "retrieved_at": "2026-12-19T15:04:00.350125Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de septiembre se situó en el 3,0%, tres décimas por encima de la registrada en agosto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente se mantuvo en el 2,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del -0,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,0%, tres décimas por encima de la del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Septiembre 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de septiembre fue del 3,0%, tres décimas superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el aumento de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual aumentó un punto, hasta el 2,2%, debido a que la bajada de los precios de los carburantes y lubricantes para vehículos personales fue menor que en septiembre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cabe destacar, aunque en sentido contrario, la bajada del transporte aéreo de pasajeros, superior a la registrada el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual aumentó 1,1 puntos, hasta el 7,1%. Este comportamiento se debió, principalmente, al descenso de los precios de la electricidad, menor que en septiembre del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se situó en el 2,4%, la misma que la registrada el mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En septiembre la tasa de variación mensual del IPC general fue del -0,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual negativa en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, con una variación del -4,2% a causa del descenso de los precios de los paquetes turísticos. Este grupo repercutió -0,368 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una tasa del -0,7% y una repercusión de -0,105 debida a la bajada de los precios del transporte aéreo de pasajeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que presentó una variación del 2,5%, que recoge el comportamiento de los precios al comienzo de la temporada de otoño-invierno. Este grupo repercutió 0,084 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en septiembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunidad de Madrid presentó la tasa más elevada (3,5%) y Canarias la más baja (2,2%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de septiembre la tasa de variación anual del IPCA se situó en el 3,0%, tres décimas por encima de la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,2%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

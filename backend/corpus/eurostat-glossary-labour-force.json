@@ -1,0 +1,27 @@
+{
+ "id": "eurostat-glossary-labour-force",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Labour force",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Labour_force",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:51.761693Z",
+ "sections": [
+  {
+   "title": "Glossary. Labour force",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The labour force covers both employed (employees and self-employed) and unemployed people. Persons neither employed nor unemployed are called outside the labour force."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

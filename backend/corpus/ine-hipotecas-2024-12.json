@@ -1,0 +1,125 @@
+{
+ "id": "ine-hipotecas-2024-12",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Hipotecas (H). Diciembre 2024 y año 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/H1224.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-12-01",
+  "end": "2024-12-31"
+ },
+ "published_at": "2025-02-19",
+ "retrieved_at": "2026-12-19T15:04:26.272686Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas sobre viviendas inscritas en los registros de la propiedad en diciembre fue de 32.249, un 30,0% más en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El importe medio de las hipotecas sobre viviendas aumentó un 8,3% y se situó en 152.377 euros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tipo de interés medio en las nuevas hipotecas sobre viviendas se situó en el 3,25%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el conjunto del año 2024 el número de hipotecas sobre viviendas aumentó un 11,2% y su importe medio un 2,7%."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Hipotecas (H). Diciembre 2024 y año 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas constituidas sobre viviendas en diciembre fue de 32.249, un 30,0% más que en el mismo mes de 2023. El importe medio de estas operaciones fue de 152.377 euros, con un aumento del 8,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El importe medio de las hipotecas sobre el total de fincas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) subió un 13,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas constituidas. Diciembre 2024"
+    }
+   ]
+  },
+  {
+   "title": "Tipo de interés de las hipotecas sobre viviendas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Para las hipotecas constituidas sobre viviendas, el tipo de interés medio fue del 3,25% y el plazo medio de 25 años. El 36,6% de las hipotecas sobre viviendas se constituyó a tipo variable y el 63,4% a tipo fijo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tipo de interés medio al inicio fue del 3,16% para las hipotecas sobre viviendas a tipo variable y del 3,30% para las de tipo fijo."
+    }
+   ]
+  },
+  {
+   "title": "Hipotecas con cambios registrales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número total de hipotecas con cambios en sus condiciones inscritas en los registros de la propiedad subió un 17,2% en diciembre en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las novaciones (o modificaciones con la misma entidad financiera) aumentaron un 5,9% y las subrogaciones al deudor (cambia el titular) un 471,0%. Por su parte, las subrogaciones al acreedor (cambia de entidad) se redujeron un 55,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas con cambios registrales. Diciembre 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 79,4% de las 11.064 hipotecas con cambios en sus condiciones se debieron a modificaciones en los tipos de interés."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las comunidades con las mayores tasas de variación anual en el número de hipotecas sobre viviendas en diciembre fueron Región de Murcia (78,5%), La Rioja (67,0%) y Comunitat Valenciana (64,2%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La única comunidad con tasa de variación anual negativa fue Comunidad de Madrid (-3,6%)."
+    }
+   ]
+  },
+  {
+   "title": "Resultados del conjunto del año 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas sobre viviendas en el conjunto de 2024 fue de 423.761, un 11,2% mayor al del año anterior. El capital prestado se situó en 61.730,5 millones, con un aumento del 14,2% y el importe medio se incrementó un 2,7%, hasta 145.673 euros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas constituidas"
+    }
+   ]
+  },
+  {
+   "title": "Distribución geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas sobre viviendas aumentó en 2024 en todas las comunidades autónomas. Los mayores incrementos se dieron en Galicia (26,6%), Comunidad Foral de Navarra (21,2%) y La Rioja (19,0%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

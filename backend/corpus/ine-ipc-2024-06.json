@@ -1,0 +1,119 @@
+{
+ "id": "ine-ipc-2024-06",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Junio 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0624.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-06-01",
+  "end": "2024-06-30"
+ },
+ "published_at": "2024-07-12",
+ "retrieved_at": "2026-12-19T15:03:57.351925Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de junio se situó en el 3,4%, dos décimas por debajo de la registrada en mayo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente se mantuvo en el 3,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,6%, dos décimas por debajo del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Junio 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de junio fue del 3,4%. Esta tasa fue dos décimas inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que situó su variación anual en el 2,7%, más de un punto por debajo de la del mes pasado. Este descenso se debió, en su mayor parte, a los precios de los carburantes, que bajaron frente a la subida en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, cuya tasa anual disminuyó dos décimas, hasta el 4,2%. Este comportamiento fue debido, principalmente, al descenso de los precios de aceites y grasas, frente a la subida en junio del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, cuya tasa anual aumentó dos décimas, hasta el 3,0%. Este incremento se debió a las subidas de los precios de los paquetes turísticos, mayores que en junio de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se mantuvo en el 3,0%, la misma que la registrada en mayo."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En junio la tasa de variación mensual del IPC general fue del 0,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del 2,3%, debida a la subida de los precios de los paquetes turísticos. Este grupo repercutió 0,194 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del 0,8% y una repercusión de 0,097 a causa del aumento de precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoteles, cafés y restaurantes, con una variación mensual del 0,7%, que recogió la subida de los precios de los servicios de alojamiento y la restauración. Este grupo repercutió 0,094 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en junio. Galicia presentó la más elevada (3,7%) y Cantabria y Canarias las más bajas (3,1% ambas)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de junio la tasa de variación anual del IPCA se situó en el 3,6%, dos décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,4%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "eurostat-glossary-labour-force-survey",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Labour force survey (LFS)",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Labour_force_survey_(LFS)",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:53.351086Z",
+ "sections": [
+  {
+   "title": "Glossary. Labour force survey (LFS)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "European Union (EU) labour force survey, abbreviated as EU-LFS, is an inquiry directed to households, designed to obtain information on the labour market and related issues through a series of personal interviews."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS covers all citizens living in private households and excludes those in collective households, such as boarding houses, residence halls and hospitals. The definitions used are common to all EU Member States and are based on international recommendations by the International Labour Organization (ILO)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The survey is conducted in European countries by National Statistical Institutes as the \"Labour Force Survey\"."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

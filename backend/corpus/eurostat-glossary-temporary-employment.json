@@ -1,0 +1,43 @@
+{
+ "id": "eurostat-glossary-temporary-employment",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Temporary employment",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Temporary_employment",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:52.966300Z",
+ "sections": [
+  {
+   "title": "Glossary. Temporary employment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Temporary employment includes work under a fixed-term contract, as against permanent work where there is no end-date. A job may be considered temporary employment (and its holder a temporary employee) if both employer and employee agree that its end is decided by objective rules (usually written down in a work contract of limited life). These rules can be a specific date, the end of a task, or the return of another employee who has been temporarily replaced."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Typical cases are:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "people in seasonal employment;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "people engaged first by an agency or employment exchange and then hired to a third party to do a specific task (unless there is a written work contract of unlimited life);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "people with specific training contracts."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

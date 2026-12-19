@@ -1,0 +1,136 @@
+{
+ "id": "ine-ipc-2025-12",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Diciembre 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC1225.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-12-01",
+  "end": "2025-12-31"
+ },
+ "published_at": "2026-01-15",
+ "retrieved_at": "2026-12-19T15:04:00.949839Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de diciembre se situó en el 2,9%, una décima por debajo de la registrada en noviembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente se mantuvo en el 2,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,0%, dos décimas por debajo del mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Éste es el último índice que se publica en base 2021. Con el IPC de enero de 2026 se implantará la nueva base 2025."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Diciembre 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de diciembre fue del 2,9%, una décima inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual disminuyó medio punto, hasta el 1,8%. Este descenso fue debido a la bajada de los precios de los carburantes y lubricantes para vehículos personales, frente a la subida en diciembre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que situó su variación anual en el 0,5%, lo que supuso siete décimas por debajo de la del mes pasado. Este comportamiento se debió a los precios de los paquetes turísticos, cuya subida fue menor que en diciembre del año anterior; y a los precios de los servicios recreativos y deportivos, que bajaron mientras que en el mismo mes de 2024 subieron."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre los grupos con influencia positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, cuya tasa anual aumentó dos décimas, hasta el 3,0%. Este comportamiento se debió, principalmente, a la subida de los precios de las legumbres y hortalizas y de los aceites y grasas, frente a la bajada en diciembre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se se situó en el 2,6%, la misma que en el mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En diciembre la tasa de variación mensual del IPC general fue del 0,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del 2,8%, debida al aumento de los precios de los paquetes turísticos. Este grupo repercutió 0,229 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del 0,6% y una repercusión de 0,071, a causa del incremento de los precios de la electricidad."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en diciembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunidad de Madrid presentó la tasa más elevada (3,7%) y Región de Murcia la más baja (2,4%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de diciembre la tasa de variación anual del IPCA se situó en el 3,0%, dos décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,3%."
+    }
+   ]
+  },
+  {
+   "title": "Nueva base del IPC",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC del mes de diciembre de 2025 es el último que se calcula en base 2021. Con la publicación del índice adelantado referido al mes de enero de 2026 se implantará la nueva base 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De esta forma se adelanta un año la entrada en vigor del cambio de base, que habitualmente se realiza cada cinco años, para implantar así la nueva clasificación internacional de consumo, ECOICOP v2, de manera conjunta en el IPC y en el IPCA, tal como establece el Reglamento Delegado (UE) 2024/3159 de la Comisión."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

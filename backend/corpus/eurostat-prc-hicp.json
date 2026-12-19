@@ -1,0 +1,598 @@
+{
+ "id": "eurostat-prc-hicp",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Harmonised index of consumer prices (HICP). Metadata",
+ "url": "https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1996-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-04-21",
+ "retrieved_at": "2026-12-19T15:04:50.204107Z",
+ "sections": [
+  {
+   "title": "3.1. Data description",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The Harmonised Index of Consumer Prices (HICP) gives comparable measures of inflation for the countries and country groups for which it is produced. It is a macroeconomic indicator that measures the change over time of the prices of consumer goods and services acquired by households. In other words, it is a set of consumer price indices (CPIs) calculated according to a harmonised approach and definitions as laid down in Regulations and Recommendations."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In addition, the HICP provides the official measure of consumer price inflation in the euro area monetary policy purposes and the assessment of inflation convergence as required under the Maastricht criteria for accession to the euro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP is available for all EU Member States, Iceland, Norway and Switzerland. Liechtenstein does not produce HICP."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In addition to the country series there are three country-groups:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the euro area (EA)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the European Union (EU), and"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the European Economic Area (EEA)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EEA country-group covers Iceland and Norway, in addition to the EU members."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The official indices for the country-groups reflect the changing country composition of the EA, the EU and the EEA."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP for new Member States is chained into the aggregate indices at the time of accession. For analytical purposes Eurostat also computes country-group indices with stable country composition over time (for example, EA21; EU27)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "HICP for Albania, Georgia, Montenegro, North Macedonia, Serbia, Türkiye (enlargement countries), as well as Kosovo (*) are also published. Comparability of their data might differ, given that these countries are in process of aligning their practices to the EU acquis and that the conformity with the HICP methodological requirements has not been fully evaluated by Eurostat."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A proxy-HICP for the all-items index is also available for the USA."
+    },
+    {
+     "kind": "paragraph",
+     "text": "National HICPs are produced by National Statistical Institutes (NSIs), while European aggregates (EU, EA and EEA) are produced by Eurostat."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The data are released monthly in Eurostat's database and include price indices and rates of change (monthly, annual and 12-month moving average changes). In addition to the headline total (formerly called 'all-items HICP'), over 500 sub-indices for different goods and services and over 30 special aggregates are available, including the HICP at administered prices (HICP-AP)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Every year, with the release of the January data, weights for all the indices and the special aggregates (item weights) as well as the individual countries' weight within the country-groups (country weights) are published."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The composition of the HICP for administered prices (HICP-AP), showing which sub-indices have prices that are set or affected by decisions of government bodies in each country, is updated at the same time. More information on HICP-AP can be found under the Specific topics on the web page: Information on data - Harmonised Indices of Consumer Prices (HICP) - Eurostat (europa.eu) (#HICP - administered prices)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Eurostat publishes early estimates, called 'flash estimate', of the euro area overall inflation and its selected components. These are published monthly, usually on the last working day of the reference month or shortly thereafter."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP at constant tax rates (HICP-CT) is also published every month and follows the same principles as the HICP, but with prices that include tax rates based in December of the previous year. The comparison with the standard HICP can show the potential impact of changes in taxes on products, such as value-added tax (VAT) and excise duties, on the overall inflation. More information can be found in the statistics explained article HICP at constant tax rates - Statistics Explained - Eurostat."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Flags used in the Eurostat online database provide information about the status of the data or a specific data value. The list of used flags can be found in the web page Database - Eurostat (europa.eu), above the tree, through the 'i' box 'information on the database' and then 'Flags and special values' topic."
+    },
+    {
+     "kind": "paragraph",
+     "text": "(*) Kosovo*: This designation is without prejudice to positions on status, and is in line with UNSCR 1244/1999 and the International Court of Justice (ICJ) Opinion on the Kosovo declaration of independence."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Coverage - sector",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICP is a consumer price index, that is, it covers the consumption expenditures of the household sector."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Statistical concepts and definitions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "From 2026, the base year 2025=100 together with a new the classification ECOICOP version 2 came into force."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Statistical unit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Each published index or rate of change refers to the 'household final monetary consumption expenditure' of the corresponding geographical entity."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Statistical population",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The target universe is the 'household final monetary consumption expenditure' (HFMCE) within the economic territories of the countries compiling the HICP. The economic territory of the Member State follows the definition in paragraph 2.05 of Annex A to the European System of Accounts (ESA 2010), with the exception that the extraterritorial enclaves situated within the boundaries of the Member State are included and the territorial enclaves situated in the rest of the world are excluded. Households as referred to in points (a) and (b) of paragraph 2.119 of Annex A to ESA 2010 include all individuals or groups of individuals, irrespective of the type of area in which they live, their position in the income distribution and their nationality or residence status."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP comprises all products and services purchased in monetary transactions by households, both resident and non-resident (i.e 'domestic concept'), within the territory of a country. The categories of ECOICOP listed in concept '3.2 Classification system' are excluded from the HICP coverage."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Reference area",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Official European aggregates:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "European Union (EU)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Euro area (EA)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "European Economic Area (EEA) (excluding Liechtenstein)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Country series:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "EU Member States"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Iceland"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Norway"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Switzerland"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Albania"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Georgia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Montenegro"
+    },
+    {
+     "kind": "paragraph",
+     "text": "North Macedonia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Serbia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Türkiye"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Kosovo (under United Nations Security Council Resolution 1244/99and is in line with UNSCR 1244/1999 and the International Court of Justice (ICJ) Opinion on the Kosovo declaration of independence)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "USA (proxy-HICP)"
+    }
+   ]
+  },
+  {
+   "title": "3.8. Coverage - Time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICP is published since March 1997 and covers the time period from January 1996 onwards."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For most countries, the HICP-CT is published since 2002."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Base period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "From 2026, the HICP index reference period is 2025=100, as set in EU regulation 2025/1182."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Indices are available in the ECOICOP version 2 datasets in the common index reference periods 2025=100 and 2015=100"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The indices under the old ECOICOP classification, now archived, include the index reference periods 1996=100, 2005=100 and 2015=100 The categories of ECOICOP listed in section 3.2 are excluded from the HICP coverage."
+    }
+   ]
+  },
+  {
+   "title": "4. Unit of measure",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Index (2025=100)."
+    }
+   ]
+  },
+  {
+   "title": "5. Reference Period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Month (indices and rates)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Year (weights, indices and rates)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Moving 12-month (rates)."
+    }
+   ]
+  },
+  {
+   "title": "12.1. Relevance - User Needs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The euro area (EA) index is used by the European Central Bank (ECB) as the inflation target for monetary policy. The ECB and the European Commission's Directorate-General for Economic and Financial Affairs (DG ECFIN) use the HICP for assessing price stability and price convergence required for entry into the European Monetary Union (euro area)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In addition to being a general measure of inflation, the HICP may also be used in the areas of:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "wages, social benefits, contracts and bonds indexation"
+    },
+    {
+     "kind": "paragraph",
+     "text": "economic forecasting and analysis"
+    },
+    {
+     "kind": "paragraph",
+     "text": "measuring specific price trends"
+    },
+    {
+     "kind": "paragraph",
+     "text": "accounting purposes and deflating other series"
+    },
+    {
+     "kind": "paragraph",
+     "text": "inflation targeting by central banks"
+    },
+    {
+     "kind": "paragraph",
+     "text": "cross-country economic comparisons."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Users include National Central Banks, OECD, IMF, financial institutions, economic analysts, academia, the media and the public at large."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Note for the acronyms:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "OECD (Organisation for Economic Co-operation and Development)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "IMF (International Monetary Fund)."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Relevance - User Satisfaction",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Eurostat runs a regular user satisfaction survey for monitoring the degree to which Eurostat’s products and services fulfil their users’ expectations, for quality, trust and presentation of data and information on its website. The 2024 user satisfaction survey showed a global high satisfaction for 'Economy and finance - Price Statistics' information."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Completeness",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "HICP indices and weights are available since January 1996."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Accuracy - overall",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The accuracy of the source data is monitored by assessing the methodological soundness of price and weight sources and the adherence to the legal framework and methodological recommendations."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All private households in the economic territory of the country are covered, both resident and non-resident, irrespective of their income."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICP is a statistical estimate that is subject to sampling errors because it is based on a sample of consumer products and household expenditures, not on the complete universe of all products and expenditures consumed by households."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The NSIs responsible for the compilation of national indices generally do not produce numerical estimates of HICP sampling errors, which are difficult to quantify due to the complexity of price index structures and the common use of non-probability sampling. Consequently, no estimate for a global HICP sampling error is available."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The NSIs try to reduce the sampling errors by using a sample of products that is as large as possible, under their resource constraints. To minimise the variance of the all-items index, the NSIs often use models that optimise the allocation of resources by indicating the number of prices that should be observed in each geographical area and each product."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Several countries have in recent years replaced sampling procedures by the use of transaction and web scraped data that provide data for the universe of transactions or products taking place within an outlet or chain of outlets. This reduces sampling error."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Non-sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICP non-sampling errors are not quantified. Eurostat and the NSIs try to reduce non-sampling errors through continuous methodological improvements and data collection process improvements, such as electronic data transmission and the use of tablets for in-person price collection."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparability - geographical",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Definitions and classifications have been harmonised in a series of legal acts. The HICP is produced based on minimum standards that may be applied with some flexibility as long as the effect on the value of the indicator remains below 0.1 percentage point on average over one year against the previous year, according to Article 4 of Regulation 2016/792 of the European Parliament and the Council."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The continuous work carried out for the harmonisation of methodologies across the EU Member States is expected to further improve the comparability of the HICP across countries."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparability - over time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "HICP data are considered to be comparable over time. However, due to several methodological improvements since the start of the HICP, some breaks in the time series emerge. In such cases, if the needed data are available, back calculations may be performed and historical series revised."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Potential breaks in the HICP data for January 2026 are possible as a result of the classification changes and the applied methodological change for the series compilation. More information can be found in the document 'Questions and answers on the improvements in the Harmonised Index of Consumer Prices (HICP) - 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "See also point 17, on revisions."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherence - cross domain",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICP datasets to be used are now those compiled under the ECOICOP version 2 classification and the dataset ECOICOP1 is archived and frozen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Identical data are shown in several data collections."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The methods and results may differ compared to national CPIs."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherence - internal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICPs are internally coherent. Higher level aggregations are derived from detailed indices according to well-defined procedures."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Data revision - policy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HICP series, including back data, is revisable at any point in time under the terms set in Articles 16 to 20 of Commission Implementing Regulation (EU) 2020/1148."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In practice, HICP data are rarely revised, apart from finalising provisional estimates."
+    },
+    {
+     "kind": "paragraph",
+     "text": "See also concept ‘15.2. Comparability - over time’."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Data revision - practice",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "General"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP is published as final. Nevertheless, the HICP can be revised when errors or mistakes are found."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP data are released on the publication dates, even if data is missing for certain countries, and data flagged as provisional, or of low reliability, as applicable. As set in Article 16 of Regulation 2020/1148, provisional figures are usually finalised in the following month."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All aggregates (including the European ones) and HICP components are updated for consistency with new country data. Revised data are added, overwriting the previously published figures."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The impact of major revisions is communicated with the first publication of data affected by such changes through an explanatory note in the euro indicators inflation news release and/or the HICP dedicated section on Eurostat’s website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Timing of revisions"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HICP data are released monthly. The validated revised data are disseminated according to the Release calendar for Euro indicators - Eurostat."
+    },
+    {
+     "kind": "paragraph",
+     "text": "According to the legislation in force, countries submit to Eurostat revisions arising from mistakes as quickly as possible and those are incorporated at the next publication. Major revisions could take several months to be incorporated."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For the countries of the euro area and other countries also supplying estimates, the HICP data is released bi-monthly. Differences between the flash estimate data (flagged ‘e’) and the monthly HICP are not considered a revision."
+    },
+    {
+     "kind": "paragraph",
+     "text": "First published data"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The data as first published on the day of the HICP monthly releases are available in the 'HICP – First published data' (prc_hicp_fpd) dataset. It includes the monthly HICP indices for all countries, as well as the HICP monthly and annual rates (selectable under 'Unit of measure'). Data are available from January 2024, for the data compiled according to the ECOICOP version 2 classification and since 1996, for the data compiled according to the ECOICOP classification"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Latest major revisions"
+    },
+    {
+     "kind": "paragraph",
+     "text": "With the publication of the January 2019 HICP, Germany’s methodology for package holidays changed. The previously published index for package holidays for Germany was revised back to 2015 using the new methodology. As a consequence, aggregates that include German package holidays were also revised."
+    },
+    {
+     "kind": "paragraph",
+     "text": "More information on the revision can be found in the document: 'Improved calculation of the HICP aggregates and German package holidays methodological change'."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Source data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The main data source for the HFMCE used for the compilation of the weights are National Accounts data (from y-2 or y-1) further complemented with data from the Household Budget Survey, sectoral statistics and other sources. The HFMCE is adjusted to exclude narcotics, imputed rentals for housing, prostitution, life insurance, FISIM, purchases abroad, and pension contributions are price updated to December of the previous year (y-1)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "HICPs are based on the continuous measurement of prices for a sample of specified goods and services, in selected locations and outlets. Sampling of products, outlets and locations and data collection are carried out by the NSIs. The HICP samples are sufficiently large and representative of consumption behaviours to yield reliable and comparable results, taking into account the national diversity of products and outlets. The HICP samples are kept updated to remain representative of the target universe. To achieve that, every year, the HICP must incorporate in the sample new products that achieved a representative share of over one part per thousand of the total consumer expenditure and exclude products that dropped below that threshold."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Prices data are collected by transaction data, web scraped data, administrative data, physical shops and service providers and central collection via mail, e-mail, online."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Given that the HICP aims at measuring 'pure' price changes, it should be unaffected by changes in the quality of goods and services. Therefore, when a product needs to be replaced, prices need to be adjusted for such quality changes. For example, the features of a car model released in the current year with that of the same car model but released five years before are substantially different. Thus, to make a price comparison the ‘value’ of new features is used to adjust the prices. Differences among quality adjustment procedures in Member States and other countries using HICP could give rise to incomparability in results."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frequency of data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Price collection takes place across at least once per month around one working week in mid-month. When products are known to be volatile, e.g. to show sharp and irregular price changes within the same month, prices are collected over a period of more than once per month as defined in Article 8 of Commission Implementing Regulation (EU) 2020/1148."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "HICP data, both indices and weights, are provided by the NSIs (see national reference metadata list at the top of this document."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Data validation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data validation is done by the NSIs; additional quality and consistency checks are also carried out by Eurostat."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Data compilation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The country-group indices for the euro area, EU and EEA, as well as special aggregates are calculated by Eurostat using the HICP data provided by the countries. The computation consists of two main steps:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The change in the headline HICP and country aggregates since December (y-1) are computed with a weighted average of the HICP sub-indices transmitted by the NSIs and the weights of the countries and of the sub-indices concerned."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The resulting indices are chain-linked to the index of December (y-1) in order to provide a long term series with a common reference period."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The euro area index is compiled as a weighted average of the Member States' indices whose currency is the euro. The country weights are derived from National Accounts data for the HFMCE expressed in euros. The index is computed as an annual chain index allowing for country weights to change each year and for adding new Member States as they join the euro area (e.g. Bulgaria from 1 January 2026). For the EU and EEA HICP indices, the euro area is treated as a single entity to which data for the other countries is then added (the weights are derived from National Accounts data, converted into purchasing power standards) and measured in per thousand. Note that for any mid-year changes in the composition, chain-linking was also added to the specific month to maintain the correct country coverage for both the EU and EEA aggregates."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Adjustment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data are not seasonally adjusted."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

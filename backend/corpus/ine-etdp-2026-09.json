@@ -1,0 +1,115 @@
+{
+ "id": "ine-etdp-2026-09",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Septiembre 2026. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0926.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-09-01",
+  "end": "2026-09-30"
+ },
+ "published_at": "2026-11-17",
+ "retrieved_at": "2026-12-19T15:04:23.470944Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En septiembre se inscribieron en los registros de la propiedad 182.813 fincas, un 7,2% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 13,4% respecto a septiembre de 2025."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Septiembre 2026. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de septiembre fue de 182.813, lo que supuso un 7,2% menos que en el mismo mes de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 102.238, con un descenso anual del 12,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Septiembre 2026"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 87,9% de las compraventas registradas en septiembre correspondieron a fincas urbanas y el 12,1% a rústicas. En el caso de las urbanas, el 60,7% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas se redujo un 2,8% en septiembre en tasa anual y el de fincas urbanas un 13,8%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 13,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Septiembre 2026"
+    }
+   ]
+  },
+  {
+   "title": "Compraventas de viviendas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 93,8% de las viviendas transmitidas por compraventa en septiembre eran libres y el 6,2% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas disminuyó un 12,8% en septiembre en tasa anual y el de protegidas un 21,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 22,3% de las viviendas transmitidas por compraventa en septiembre eran nuevas y el 77,7% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas se redujo un 11,6% respecto a septiembre de 2025 y el de usadas un 14,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Septiembre 2026"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Galicia (18,7%), Aragón (5,2%) y Comunidad Foral de Navarra (2,7%) registraron en septiembre las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las que registraron los mayores descensos fueron País Vasco (-21,1%), Comunidad de Madrid (-16,9%) y Comunitat Valenciana (-11,1%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, Comunidad Foral de Navarra (0,0%) fue la única comunidad que no registró tasa anual negativa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, País Vasco (-23,1%), Illes Balears (-22,4%) y Comunidad de Madrid (-21,2%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

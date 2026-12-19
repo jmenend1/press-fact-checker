@@ -1,0 +1,131 @@
+{
+ "id": "ine-ipc-2024-04",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Abril 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0424.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-04-01",
+  "end": "2024-04-30"
+ },
+ "published_at": "2024-05-14",
+ "retrieved_at": "2026-12-19T15:03:56.951398Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de abril se situó en el 3,3%, una décima por encima de la registrada en marzo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó cuatro décimas, hasta el 2,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,4%, una décima por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Abril 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de abril fue del 3,3%. Esta tasa fue una décima superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el aumento de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual aumentó 2,5 puntos, hasta el 4,0%. Este comportamiento fue debido a la subida de los precios del gas, frente a la bajada en abril del año pasado. También, aunque en menor medida, a los precios de electricidad, que descendieron menos que en abril de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, que situó su tasa en el 4,7%, cuatro décimas por encima de la del mes pasado. Este incremento se debió, en su mayor parte, a la subida de los precios de frutas y legumbres y hortalizas, frente a la bajada en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, con una tasa anual del 2,2%, 1,6 puntos por debajo de la del mes anterior. Esta bajada se debió, principalmente, al descenso de los precios de los paquetes turísticos, que subieron en abril de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoteles, cafés y restaurantes, cuya tasa anual disminuyó siete décimas, hasta el 4,8%. Este descenso se debió, en su mayor parte, a los precios de servicios de alojamiento, que subieron menos que en en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) disminuyó cuatro décimas, hasta el 2,9%. Es la tasa más baja desde enero de 2022."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En abril la tasa de variación mensual del IPC general fue del 0,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con una variación mensual del 7,1%, que recogió el comportamiento de los precios de la nueva temporada de primavera-verano. Este grupo repercutió 0,249 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoteles, cafés y restaurantes, que presentó una variación del 0,8%, debida a la subida de los precios de los servicios de alojamiento. Este grupo repercutió 0,118 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, con una variación mensual del 0,7%, debida al aumento de los precios de casi todos sus componentes. Destacaron las frutas, legumbres y hortalizas, carnes y pescado y marisco. La repercusión de este grupo en el IPC general fue 0,130."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el único grupo con repercusión mensual negativa fue:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una tasa del -0,4% y una repercusión de -0,038, por la bajada de los precios de los paquetes turísticos."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en abril. Galicia presentó la más elevada (3,7%) y Comunidad Foral de Navarra la más baja (2,9%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de abril la tasa de variación anual del IPCA se situó en el 3,4%, una décima más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,6%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

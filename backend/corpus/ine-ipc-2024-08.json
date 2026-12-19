@@ -1,0 +1,127 @@
+{
+ "id": "ine-ipc-2024-08",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Agosto 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0824.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-08-01",
+  "end": "2024-08-31"
+ },
+ "published_at": "2024-09-12",
+ "retrieved_at": "2026-12-19T15:03:57.750728Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de agosto se situó en el 2,3%, cinco décimas por debajo de la registrada en julio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente descendió una décima, hasta el 2,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,4%, cinco décimas por debajo del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Agosto 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de agosto fue del 2,3%. Esta tasa fue cinco décimas inferior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que situó su variación anual en el -1,3%, lo que supuso 3,7 puntos por debajo de la del mes pasado. Este descenso se debió, en su mayor parte, a la bajada de los precios de los carburantes y lubricantes, frente a la subida en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, cuya tasa anual disminuyó seis décimas, hasta el 2,5%. Este comportamiento fue debido, principalmente, a la bajada de los precios de los aceites y grasas y de las legumbres y hortalizas, frente a la subida en agosto del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual aumentó ocho décimas, hasta el 4,0%. Este incremento se debió a que la subida de los precios de la electricidad fue mayor que en agosto de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) bajó una décima respecto julio, y se situó en el 2,7%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En agosto la tasa de variación mensual del IPC general fue del 0,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del 1,4%, debida a la subida de los precios de los paquetes turísticos. Este grupo repercutió 0,123 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del 0,7% y una repercusión de 0,082 a causa del aumento de los precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que presentó una variación del -0,8%, debida al descenso de los precios de los carburantes y lubricantes. Este grupo repercutió -0,111 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentación y bebidas no alcohólicas, cuya tasa del -0,4%, que repercutió -0,068, fue consecuencia del descenso en los precios de las frutas."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en agosto. País Vasco presentó la más elevada (2,6%) y Cantabria, Castilla y León, Castilla-La Mancha y Región de Murcia las más bajas (2,0% las cuatro)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de agosto la tasa de variación anual del IPCA se situó en el 2,4%, cinco décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,0%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

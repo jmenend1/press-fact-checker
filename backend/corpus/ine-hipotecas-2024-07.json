@@ -1,0 +1,99 @@
+{
+ "id": "ine-hipotecas-2024-07",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Hipotecas (H). Julio 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/H0724.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-07-01",
+  "end": "2024-07-31"
+ },
+ "published_at": "2024-09-27",
+ "retrieved_at": "2026-12-19T15:04:25.269270Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas sobre viviendas inscritas en los registros de la propiedad en julio fue de 36.260, un 23,5% más en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El importe medio de las hipotecas sobre viviendas aumentó un 6,2% y se situó en 151.944 euros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tipo de interés medio en las nuevas hipotecas sobre viviendas se situó en el 3,17%."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Hipotecas (H). Julio 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas constituidas sobre viviendas fue de 36.260, un 23,5% más que en julio de 2023. El importe medio de estas operaciones fue de 151.944 euros, con un aumento del 6,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El importe medio de las hipotecas sobre el total de fincas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) aumentó un 3,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas constituidas. Julio 2024"
+    }
+   ]
+  },
+  {
+   "title": "Tipo de interés de las hipotecas sobre viviendas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Para las hipotecas constituidas sobre viviendas, el tipo de interés medio fue del 3,17% y el plazo medio de 25 años. El 41,0% de las hipotecas sobre viviendas se constituyó a tipo variable y el 59,0% a tipo fijo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tipo de interés medio al inicio fue del 2,99% para las hipotecas sobre viviendas a tipo variable y del 3,32% para las de tipo fijo."
+    }
+   ]
+  },
+  {
+   "title": "Hipotecas con cambios registrales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número total de hipotecas con cambios en sus condiciones inscritas en los registros de la propiedad aumentó un 34,1% en julio en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las novaciones (o modificaciones con la misma entidad financiera) aumentaron un 31,8% y las subrogaciones al deudor (cambia el titular) un 279,4%. Por el contrario, las subrogaciones al acreedor (cambia de entidad) disminuyeron un 24,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas con cambios registrales. Julio 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 81,6% de las 13.871 hipotecas con cambios en sus condiciones se debieron a modificaciones en los tipos de interés."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las comunidades con las mayores tasas de variación anual en el número de hipotecas sobre viviendas en julio fueron Comunidad Foral de Navarra (63,3%), Cantabria (52,0%) y Galicia (40,2%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las que presentaron las menores tasas anuales fueron Aragón (-12,9%), Illes Balears (-5,5%) y Andalucía (11,4%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2025-01",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Enero 2025. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0125.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-01-01",
+  "end": "2025-01-31"
+ },
+ "published_at": "2025-03-20",
+ "retrieved_at": "2026-12-19T15:04:17.202716Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En enero se inscribieron en los registros de la propiedad 200.987 fincas, un 3,7% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas aumentaron un 11,0% respecto a enero de 2024."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Enero 2025. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de enero fue de 200.987, lo que supuso un 3,7% más que en el mismo mes de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 117.973, con un crecimiento anual del 8,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Enero 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 88,0% de las compraventas registradas en enero correspondieron a fincas urbanas y el 12,0% a rústicas. En el caso de las urbanas, el 58,4% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas disminuyó un 4,0% en enero en tasa anual, mientras que el de fincas urbanas aumentó un 10,3%. Dentro de estas últimas, las compraventas de viviendas registraron un incremento anual del 11,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Enero 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 93,0% de las viviendas transmitidas por compraventa en enero eran libres y el 7,0% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa aumentó un 11,0% y el de protegidas un 10,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 23,4% de las viviendas transmitidas por compraventa en enero eran nuevas y el 76,6% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 30,9% respecto a enero de 2024 y el de usadas un 6,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Enero 2025"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Andalucía (12,4%), Región de Murcia (8,6%) y Principado de Asturias (8,3%) registraron en enero las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Cantabria (-11,6%), Castilla y León (-10,8%) y Comunidad Foral de Navarra (-9,9%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron La Rioja (24,4%), Canarias (22,7%) y Principado de Asturias (21,8%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Cantabria (-10,3%) fue la única comunidad que registró tasa anual negativa."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

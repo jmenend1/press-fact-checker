@@ -1,0 +1,55 @@
+{
+ "id": "eurostat-glossary-consumer-price-index",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Consumer price index (CPI)",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Consumer_price_index_(CPI)",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:54.360416Z",
+ "sections": [
+  {
+   "title": "Glossary. Consumer price index (CPI)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The consumer price index, abbreviated as CPI, measures the change over time in the prices of consumer goods and services acquired, used or paid for by households. It is an important measure of inflation in the European Union (EU)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "CPIs aim to cover the whole set of goods and services consumed within the territory of a country by the population. To do this, a representative set is selected; the so-called “consumer basket”. Consumer goods and services include, for example, food and beverages, products for personal hygiene, newspapers and periodicals, expenditure on housing, water, electricity, gas and other fuels, health, transport, communications, education, restaurants and hotels."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Many of these goods and services are bought frequently or consumed on a daily basis."
+    },
+    {
+     "kind": "paragraph",
+     "text": "CPIs may be used for a wide variety of purposes, including:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as a guide for monetary policy;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "for the indexation of commercial contracts, wages, social protection benefits or financial instruments;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as a tool for deflating the national accounts or calculating changes in national consumption or living standards."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Eurostat compiles harmonised indices of consumer prices (HICPs) to allow international comparisons of consumer price inflation. HICPs are used by the European Central Bank to monitor inflation in the euro area and to assess inflation convergence, as required under Article 121 of the Treaty of Amsterdam."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

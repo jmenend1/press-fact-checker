@@ -1,0 +1,78 @@
+{
+ "id": "ine-ipv-2t2025",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda (IPV). Base 2015. Segundo trimestre 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPV2T25.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-04-01",
+  "end": "2025-06-30"
+ },
+ "published_at": "2025-09-05",
+ "retrieved_at": "2026-12-19T15:04:06.950803Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del Índice de Precios de Vivienda se situó en el 12,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la vivienda nueva fue del 12,1% y la de segunda mano del 12,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda subieron un 4,0% respecto al trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda (IPV). Base 2015. Segundo trimestre 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda (IPV) en el segundo trimestre de 2025 aumentó 0,5 puntos y se situó en el 12,7%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, la tasa anual de la vivienda nueva disminuyó 0,1 puntos, hasta el 12,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, la variación de la vivienda de segunda mano se situó en el 12,8%, con un incremento de 0,5 puntos respecto a la registrada el trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución trimestral de los precios de vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación trimestral del IPV general en el segundo trimestre fue del 4,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, los precios de la vivienda nueva aumentaron un 2,6% en el segundo trimestre de 2025 respecto al primero. Por su parte, los de la vivienda de segunda mano subieron un 4,2%."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda presentaron tasas anuales positivas en todas las comunidades y ciudades autónomas en el segundo trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mayores subidas de precios se produjeron en Región de Murcia (14,6%), La Rioja (13,7%) y Aragón (13,7%). Y las menores, Cantabria (10,8%) y Castilla-La Mancha (11,3%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

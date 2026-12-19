@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2025-08",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Agosto 2025. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0825.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-08-01",
+  "end": "2025-08-31"
+ },
+ "published_at": "2025-10-23",
+ "retrieved_at": "2026-12-19T15:04:20.872037Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En agosto se inscribieron en los registros de la propiedad 155.256 fincas, un 2,6% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 3,4% respecto a agosto de 2024."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Agosto 2025. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de agosto fue de 155.256, lo que supuso un 2,6% menos que en el mismo mes de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 91.157, con un descenso anual del 1,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Agosto 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluye: concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejecuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 88,9% de las compraventas registradas en agosto correspondieron a fincas urbanas y el 11,1% a rústicas. En el caso de las urbanas, el 58,9% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas no varió en agosto en tasa anual, mientras que el de fincas urbanas disminuyó un 1,3%. Dentro de estas últimas, las compraventas de viviendas registraron un descenso anual del 3,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Agosto 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 93,4% de las viviendas transmitidas por compraventa en agosto eran libres y el 6,6% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa disminuyó un 2,6% y el de protegidas un 12,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 21,2% de las viviendas transmitidas por compraventa en agosto eran nuevas y el 78,8% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 2,9% respecto a agosto de 2024, mientras que el de usadas disminuyó un 4,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Agosto 2025"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Comunidad Foral de Navarra (14,6%), La Rioja (13,5%) y Castilla y León (7,3%) registraron en agosto las mayores tasas anuales de variación en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Aragón (-15,0%), Principado de Asturias (-10,5%) y Extremadura (-9,4%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron La Rioja (33,7%), Castilla y León (11,3%) y Aragón (8,6%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Principado de Asturias (-23,2%), Canarias (-15,2%) y Región de Murcia (-8,2%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

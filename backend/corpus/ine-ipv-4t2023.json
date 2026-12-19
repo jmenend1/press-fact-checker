@@ -1,0 +1,82 @@
+{
+ "id": "ine-ipv-4t2023",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda (IPV). Base 2015. Cuarto trimestre 2023",
+ "url": "https://www.ine.es/dyngs/Prensa/IPV4T23.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2023-10-01",
+  "end": "2023-12-31"
+ },
+ "published_at": "2024-03-07",
+ "retrieved_at": "2026-12-19T15:04:05.749852Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del Índice de Precios de Vivienda se situó en el 4,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la vivienda nueva fue del 7,5%, y la de segunda mano del 3,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda bajaron un 1,1% entre el tercer y cuarto trimestre de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda (IPV). Base 2015. Cuarto trimestre 2023",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda (IPV) en el cuarto trimestre de 2023 bajó tres décimas y se situó en el 4,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, la tasa anual de la vivienda nueva disminuyó 3,5 puntos, hasta el 7,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, la variación de la vivienda de segunda mano se situó en el 3,6%, cuatro décimas por encima de la registrada el trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución trimestral de los precios de vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación trimestral del IPV general en el cuarto trimestre fue del -1,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, los precios de la vivienda nueva disminuyeron un 1,4% entre el tercer y cuarto trimestre. Por su parte, los precios de la vivienda de segunda mano bajaron un 1,0%."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda presentaron tasas anuales positivas en todas las comunidades."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mayores subidas de precios se produjeron en Andalucía (5,3%), Comunidad Foral de Navarra (4,7%), Canarias y Comunidad de Madrid (4,5% ambas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y las menores en Castilla-La Mancha (2,1%), Extremadura (2,2%) y Galicia (3,4%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

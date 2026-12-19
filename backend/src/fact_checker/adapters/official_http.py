@@ -12,6 +12,8 @@ from fact_checker.application.ports import SourceUnavailable
 ALLOWED_HOSTS = frozenset({"servicios.ine.es", "ec.europa.eu"})
 TIMEOUT_SECONDS = 10.0
 MAX_RESPONSE_BYTES = 2_000_000
+# El tiempo máximo de httpx es por lectura: una descarga gota a gota no lo alcanza
+MAX_DOWNLOAD_SECONDS = 60.0
 MAX_ATTEMPTS = 3
 FIRST_WAIT_SECONDS = 0.5
 # Como mucho, cinco peticiones por segundo
@@ -31,6 +33,7 @@ def build_client(transport: httpx.BaseTransport | None = None) -> httpx.Client:
 @dataclass
 class OfficialHttpClient:
     client: httpx.Client = field(default_factory=build_client)
+    allowed_hosts: frozenset[str] = ALLOWED_HOSTS
     sleep: Callable[[float], None] = time.sleep
     monotonic: Callable[[], float] = time.monotonic
     _next_request: float = field(default=0.0, init=False)
@@ -38,7 +41,7 @@ class OfficialHttpClient:
 
     def get(self, url: str) -> bytes:
         parsed = httpx.URL(url)
-        if parsed.scheme != "https" or parsed.host not in ALLOWED_HOSTS or parsed.port:
+        if parsed.scheme != "https" or parsed.host not in self.allowed_hosts or parsed.port:
             raise ValueError("dirección no permitida")
         for attempt in range(MAX_ATTEMPTS):
             if attempt:
@@ -65,9 +68,12 @@ class OfficialHttpClient:
             if response.status_code != httpx.codes.OK:
                 raise SourceUnavailable(f"{url.host} responde {response.status_code}")
             content = bytearray()
+            deadline = self.monotonic() + MAX_DOWNLOAD_SECONDS
             for chunk in response.iter_bytes():
                 content += chunk
                 # Se corta durante la descarga: el tamaño anunciado puede ser falso
                 if len(content) > MAX_RESPONSE_BYTES:
                     raise SourceUnavailable(f"la respuesta de {url.host} es demasiado grande")
+                if self.monotonic() > deadline:
+                    raise SourceUnavailable(f"{url.host} tarda demasiado")
             return bytes(content)

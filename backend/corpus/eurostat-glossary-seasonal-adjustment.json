@@ -1,0 +1,35 @@
+{
+ "id": "eurostat-glossary-seasonal-adjustment",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Seasonal adjustment",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Seasonal_adjustment",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:53.562835Z",
+ "sections": [
+  {
+   "title": "Glossary. Seasonal adjustment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Seasonal adjustment (or the adjustment of seasonal changes) is a statistical method for removing the effects of recurring seasonal influences which have been observed in the past from an economic time series, thus showing non-seasonal trends more clearly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The level and direction of the seasonal effects depend on several factors such as the economic activity (e.g. the turnover of hotels typically increases during holidays, while the industrial production index develops more weakly during the summer). Seasonal effects vary between economies and countries (e.g. depending on which industries are particularly important in the economic structure) and between indicators."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Seasonal effects are one of the four main components that determine the development of economic indicators (apart from the general trend, cyclical effects and irregular components) and seasonal adjustment are a central element of time series analysis."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

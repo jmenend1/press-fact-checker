@@ -1,0 +1,116 @@
+{
+ "id": "ine-ecp-3t2024",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística Continua de Población (ECP). 1 de octubre de 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ECP3T24.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-07-01",
+  "end": "2024-10-01"
+ },
+ "published_at": "2024-11-07",
+ "retrieved_at": "2026-12-19T15:04:03.951535Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población de España aumentó en 134.890 personas durante el tercer trimestre de 2024 y se situó en 48.946.035 habitantes a 1 de octubre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes fueron la colombiana, la marroquí y la española."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunitat Valenciana (0,54%), Comunidad de Madrid (0,46%) y Cataluña (0,39%) experimentaron los mayores aumentos de población."
+    }
+   ]
+  },
+  {
+   "title": "Estadística Continua de Población (ECP). 1 de octubre de 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población residente en España aumentó en 134.890 personas en el tercer trimestre y se situó en 48.946.035 habitantes a 1 de octubre de 2024. Es el valor máximo de la serie histórica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el crecimiento poblacional estimado fue de 425.801 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2023"
+    }
+   ]
+  },
+  {
+   "title": "Población por nacionalidad y lugar de nacimiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El crecimiento poblacional de España se debió al incremento de personas nacidas en el extranjero, ya que el número de personas nacidas en España disminuyó. Esta población nacida en el extranjero –de 9.193.988 personas– fue mayor que la de nacionalidad extranjera, debido a los procesos de adquisiciones de nacionalidad española."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, el número de extranjeros aumentó en 101.568 personas durante el trimestre, hasta 6.735.487. La población de nacionalidad española aumentó en 33.322 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución de la población en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tercer trimestre de 2024"
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hogares se situó en 19.430.660 a 1 de octubre de 2024, con un aumento de 52.913 durante el tercer trimestre de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evolución del número de hogares en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos provisionales desde el 1 de abril de 2021"
+    }
+   ]
+  },
+  {
+   "title": "Migraciones exteriores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las principales nacionalidades de los inmigrantes durante el tercer trimestre de 2024 fueron la colombiana (con 34.600 llegadas a España), la marroquí (25.500) y la española (25.200)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las nacionalidades más numerosas de los emigrantes fueron la española (con 10.100 salidas), la marroquí (7.600) y la colombiana (6.600)."
+    }
+   ]
+  },
+  {
+   "title": "Población por comunidades y ciudades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Durante el tercer trimestre de 2024 la población creció en todas las comunidades autónomas y en las ciudades autónomas de Ceuta y Melilla. Los mayores incrementos se dieron en Comunitat Valenciana (0,54%), Comunidad de Madrid (0,46%) y Cataluña (0,39%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

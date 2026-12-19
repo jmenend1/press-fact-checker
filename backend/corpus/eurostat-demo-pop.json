@@ -1,0 +1,624 @@
+{
+ "id": "eurostat-demo-pop",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Population (national level). Metadata",
+ "url": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1960-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-02-09",
+ "retrieved_at": "2026-12-19T15:04:50.606968Z",
+ "sections": [
+  {
+   "title": "3.1. Data description",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Eurostat’s annual data collections on population are structured as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "POPSTAT - Population statistics data collection: The most in-depth annual national and regional demographic and migration data collection. The data relate to populations, births, deaths, immigrants, emigrants, marriages and divorces, and is broken down into several categories (Article 3 of Regulation (EU) No 1260/2013 and Article 3 of Regulation (EU) No 862/2007)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "URESPOP - Usually resident population: Usually resident population for the purpose of the qualified majority voting."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more specific information, please see the metadata on Usually resident population (Article 4 of Regulation (EU) No 1260/2013)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Member States send population data to Eurostat data as on of 31 December for the reference year under Regulation 1260/2013 on European demographic statistics. The data are conventionally published by Eurostat as population on 1 January of the following year (reference year + 1)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The aim is to collect annual mandatory and voluntary demographic data from the national statistical institutes. Mandatory data are those defined by the legislation listed under ‘6.1. Institutional mandate — legal acts and other agreements’."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The completeness of the demographic data collected on a voluntary basis depends on the availability and completeness of information provided by the national statistical institutes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information on mandatory/voluntary data collection, see 6.1. Institutional mandate — legal acts and other agreements."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The following statistics are available."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Population on 1 January by sex and by:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "single age and educational attainment / marital status / broad group of citizenship / broad group of country of birth;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "five-year age group and citizenship / country of birth;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "citizenship and broad group of country of birth / country of birth and broad group of citizenship;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "broad age group and NUTS 3 (under regional data population folder);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "single age and NUTS 2 (under regional data population folder);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "five-year age group and NUTS 2 / NUTS 3 (under regional data population folder)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Population structure statistics: median age of population, proportion of population by various age groups, old age dependency ratio."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Statistical concepts and definitions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Population on 1 January"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Eurostat aims to collect population data as on 1 January from the EU Member States. The recommended definition is the \"usually resident population\" which represents the number of inhabitants of a given area on 1 January of the year in question (or on 31 December of the previous year). However, the population transmitted by the countries can also be either based on data from the most recent census adjusted by the components of population change produced since the last census, either based on population registers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Usual residence means the place where a person normally spends the daily period of rest, regardless of temporary absences for purposes of recreation, holidays, visits to friends and relatives, business, medical treatment, or religious pilgrimage. The following persons alone are considered to be usually residents of the geographical area in question:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "those who have lived in their place of usual residence for a continuous period of at least 12 months before the reference time; or"
+    },
+    {
+     "kind": "paragraph",
+     "text": "those who arrived in their place of usual residence during the 12 months before the reference time with the intention of staying there for at least 1 year."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Citizenship denotes the particular legal bond between an individual and their State, acquired by birth or naturalization, whether by declaration, choice, marriage or other means according to national legislation."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Country of birth is the country of residence (in its current borders, if the information is available) of the mother at the time of the birth or, in default, the country (in its current borders, if the information is available) in which the birth took place."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Young age dependency ratio is the ratio of the persons aged 0-14 years old (1st variant) or 0-19 years old (2nd variant) or 0-19 years old (3rd variant) or 0-24 years old (4th variant) divided by the number of persons conventionally considered of working age (respectively aged 15-64 (1st variant) or 20-59 years old (2nd variant) or 20-64 years old (3rd variant) or 25-64 (4th variant))."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Old age dependency ratio is the number of persons of an age when they are conventionally considered economically inactive (aged 65 years and over (1st variant) or 60 years and over (2nd variant) or aged 65 years and over (3rd variant) or aged 65 years and over (4th variant)) to the number of persons conventionally considered of working age (respectively aged 15-64 (1st variant) or 20-59 years old (2nd variant) or 20-64 years old (3rd variant) or 25-64 (4th variant))."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The total age dependency ratio is the sum of the young and old age dependency ratios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Median age of population"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The age that divides a population into two numerically equal groups, meaning half of the people are younger than median age and half are older."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Open-ended age class concept (Y_OPEN code) is a solution for presenting different open-ended age classes for data on population that are reported by the countries."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The open-ended age classes for data on population are the following: 85 and over (+), 90+, 95+, 99+, 100+ with the exceptions:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bulgaria: 80+ for the years 1994, 1995 and 1996"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cyprus: 80+ for the years 1990, 1991 and 1992"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Turkey: 75+ for the years 2009, 2010 and 2011"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Open-ended age class contains all the people aged more than the last single age for which a country can report. For example, if a country can provide data on its population by single year of age up to 94 years old, the ''open ended age class'' contains population 95 years old and over."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Statistical unit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Statistical unit used is ''person'' as indicated in the online database or deductible from the title of tables."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Statistical population",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Statistical population is total population as defined in 3.4. Statistical concepts and definitions."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Reference area",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The population statistics are disseminated by single country, by region and by aggregates of countries, as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The Member States of the European Union and their regional structure as defined in the Nomenclature of territorial units for statistics."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EU candidate countries and their agreed Statistical Regions following the same rules as the Nomenclature of territorial units for statistics."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EU potential candidate countries and their agreed Statistical Regions following the same rules as the Nomenclature of territorial units for statistics."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EFTA countries and their agreed Statistical Regions following the same rules as the Nomenclature of territorial units for statistics."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Other countries: Andorra, Armenia, Azerbaijan, Belarus, Monaco, the Russian Federation, San Marino and the United Kingdom."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The geographical aggregates European Union and Euro Area, on which the dissemination covers at least the current and the previous version of their composition, the European Economic Area (EEA) and the European Free Trade Association (EFTA)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For details on geographical changes over time see the notes by country under 15.2 Comparability over time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "National refers to the territory of a Member State within the meaning of Regulation (EC) No 1059/2003 applicable at the reference time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Regional refers to NUTS level 1, NUTS level 2 or NUTS level 3 as defined in the Regulation (EC) No 1059/2003 and available according to the classification in force at the reference time; where this term is used in connection with countries that are not members of the European Union, \"regional\" means the Statistical Regions at level 1, 2 or 3, as agreed between those countries and the Commission (Eurostat), at the reference time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Statistics from the UK are available only until the withdrawal of the UK from the EU."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Coverage - Time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The available time series collected and published in Eurostat database varies with the population breakdowns, with the longest time series starting in 1960 for national data and 1990 for regional data and continuing to the latest available reference year."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The completeness of the time series of the demography and migration statistics collected on voluntary basis before the entering into force of the regulations listed in \"6.1 Institutional mandate – legal acts and other agreements\" and of the statistics which continue to be supplied to Eurostat on voluntary basis today depends on the availability of data transmitted by the national statistical institutes."
+    }
+   ]
+  },
+  {
+   "title": "4. Unit of measure",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Population figures are disseminated in integer numbers and as shares of various age groups in total population (see dataset on population structure indicators)."
+    }
+   ]
+  },
+  {
+   "title": "5. Reference Period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data referring to population on 31 December of the reference year are transmitted by the Member States to Eurostat under the Regulation (EU) No 1260/2013 on European demographic statistics. The data are conventionally published by Eurostat as on 1 January of the following year (reference year + 1)."
+    }
+   ]
+  },
+  {
+   "title": "12.1. Relevance - User Needs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Population statistics are widely used for planning actions, monitoring and evaluating programmes in a number of policy areas in the social and economic fields, such as:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Analysis of population ageing and its effects on sustainability and welfare."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evaluation of fertility as a background for family policies."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Evaluation of the economic impact of demographic change."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Calculation of 'per capita' indicators."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Key input for the EU decision-making process, as population defines the weight of each Member State in the Qualified Majority Voting of the Council of the EU."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Relevance - User Satisfaction",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No user satisfaction surveys are carried out."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Completeness",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Statistical data completeness depends on the availability of raw data transmitted by the National Statistical Institutes."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparability - geographical",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The recommended definition of the \"population\" for the statistics on population reported under Article 3 of the Regulation 1260/2013 and under Article 3 of the Regulation 862/2007 is the \"usually resident population\" meaning all the persons having their usual residence in a Member State at the reference time. Where the circumstances described above cannot be established, \"usual residence\" can be taken to mean the place of legal or registered residence."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The reported reference populations based on which population statistics are transmitted by the national statistical institutes to Eurostat:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Usually Resident Population ([1]): BE, BG, CZ[4], CY, DE, EE, EL, ES, FR, HR, HU, IE, IT, LT, LV, MT, PL, PT, RO, SI, SK[5], UK, AL, RS, GE, AM."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Legal Residence Population ([2]): CH, LI, FI, TR."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Registered Residence Population ([3]): AT, CZ, DE, DK, ES, IS, LU, NL, NO, SE."
+    },
+    {
+     "kind": "paragraph",
+     "text": "[1] 'Usually Resident Population' as stated in Article 2 of Regulation 1260/2013."
+    },
+    {
+     "kind": "paragraph",
+     "text": "[2] 'Legal Residence Population' is composed of those persons who are entitled to be settled in the country at the reference date, either by holding the national citizenship or by other authorization issued by national authorities."
+    },
+    {
+     "kind": "paragraph",
+     "text": "[3] 'Registered Residence Population' is composed of those persons who are listed on one or more registers owned by national authorities at the reference date. Each registered person shall be counted only once."
+    },
+    {
+     "kind": "paragraph",
+     "text": "[4] for non-nationals."
+    },
+    {
+     "kind": "paragraph",
+     "text": "[5] permanent residence."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Note: The information above is based on statistics and metadata on population reported by the countries, reflecting the latest updates. Some countries place themselves in two categories, explanation can be found in the national metadata files linked above."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparability - over time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Comparability over time could be disturbed by breaks in data series. The breaks in population series due to methodological, data processing changes or revisions in population counts reported by the countries are documented in Eurostat’s database with the flag b (break in time series)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The population data for the year 2021 and after take into account the results of the latest population census (held in 2021-2022). Following Eurostat’s recommendations to ensure consistency of statistics over time, several Member States (Bulgaria, Ireland, Spain, Croatia, Italy, Cyprus, Lithuania, Hungary, Malta, Poland, Portugal) have revised their population time series between the reference years of the population and housing censuses held in 2011 and 2021. Revisions were transmitted and released in 2024/2025 (for more information about data revision per country, see also 17. Data revision). While the processing of population revisions is ongoing, it may happen that EU aggregates are not fully synchronised with the corresponding sum of countries."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Over time there have been geographical changes for certain countries, and changes in the methodology for producing population figures, as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "FX stands for Metropolitan France, including Corsica, excluding the overseas departments (DOM). With the entering into force of the Regulation (EU) No 1260/2013 of the European Parliament and of the Council on European demographic statistics, data for FX are no longer available."
+    },
+    {
+     "kind": "paragraph",
+     "text": "FR stands for the whole France, including the overseas departments (DOM). Data on Saint Barthelemey are excluded starting with 1 January 2012. Data on Mayotte are included starting with the statistics on vital events for the reference year 2014 and with the statistics on population on 1 January 2015."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The European geographical aggregates (EU, EA and EEA) include FX until 1997 and FR from 1998 on. This change is indicated by a flag b (break in time series) in the EU statistics for 1998."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The time series for Germany (DE_TOT) refer to the Federal Republic within its frontiers after 3 October 1990."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Starting with 1 January 1975, data for Cyprus (CY) refer to the government-controlled area."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Up to 1 January 2000, population data for Malta (MT) refer to the Maltese population only while, starting with 2001, figures include also foreign residents. This is indicated by a flag b in the figures for 2001."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Starting with 1 January 2010, the statistics on the permanent resident population of Switzerland (CH) includes all persons in the asylum process who have been residing in Switzerland since 12 months or more. The change appears in Eurostat population figures starting with population reported for 1 Januray 2011."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Starting with 1 January 2010, Poland (PL) revised the methodology used to estimate the usually resident population. This is indicated by a flag b in the figures for 2010."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Starting with 1 January 2011, Belgium (BE) population figures at national level refer to all registered persons including asylum seekers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Starting with 1 January 2012, the reported Estonian (EE) population includes the migration component, whereas this was not included before."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for Georgia (GE) refer to the government-controlled area."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for Moldova (MD) refer to the government-controlled area."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for Ukraine (UA) exclude the illegally annexed Autonomous Republic of Crimea and the City of Sevastopol."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For breakdowns by country of birth and country of citizenship, up to and including 2022, Georgia, Armenia and Azerbaijan are categorised under Asia."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherence - cross domain",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The population figures transmitted by the National Statistical Institutes to Eurostat in the framework of demography domain may differ from those available in other domains such us National Accounts, Labour Force Survey or in the survey on Income and Living Conditions. The difference is given by the population coverage (see metadata specific to each domain)."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherence - internal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "See 8.1. Release calendar."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Data revision - policy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "To further specify the general Eurostat revision policy, the following revision policy has been established for demographic and migration statistics (as available in Commission Implementing Regulation (EU) No 205/2014, art 5):"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Member States shall inform the Eurostat of any planned revision of the data already supplied no later than one week before the release of the revised data in the Member State concerned."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Member States shall provide any revised data to the Eurostat no later than one week after the release of these data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Member States shall ensure that any revised data provided to the Eurostat is consistent with the whole set of data already provided."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information please see also in the Eurostat dedicated section on demography, population stocks and balance."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The policy of Eurostat is to make updates as soon as data is received and at any time during the year."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For the usually resident population for the purpose of the Qualified Majority Voting see the specific metadata."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Data revision - practice",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Population statistics are revised according to the most recent data released and transmitted to Eurostat by the National Statistical Institutes. The demographic indicators are accordingly revised."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The status of the data is indicated by using flags (flag p = provisional data; flag e = estimated; flag b = break in time series; flag f = forecast)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The revision practice effectively corresponds to the revision policy of the domain listed under sub‑concept 17.1 (data revision – policy)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All reported errors (once validated) result in corrections of the disseminated data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reported errors are corrected in the disseminated data as soon as the correct data have been validated."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data may be published even if they are missing for certain countries or flagged as provisional or estimated for certain countries. They are replaced with final data once transmitted and validated. European aggregates and demographic indicators are updated for consistency with new country data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whenever new data are provided and validated, the already disseminated data are updated and demographic indicators are accordingly revised."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data are usually revised for the last period. Countries however may choose the length of the revisions depending on the need."
+    },
+    {
+     "kind": "paragraph",
+     "text": "European aggregates and components are revised soon after a data revision is received by Eurostat, and no later than the following quarter. While the processing of population revisions is ongoing, it may happen that EU aggregates are not fully synchronised with the corresponding sum of countries."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are no routine revisions aiming at adjusting monthly time series of live births and deaths to have temporal consistency with the yearly series."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For most of the countries data are considered final with the first sending, except in case of errors discovered after transmitting data to Eurostat and in case of post-census revisions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Revisions are published continuously soon after they are received by Eurostat."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Routine revisions are documented and monitored internally and communicated in the metadata files available in dissemination."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The impact of major revisions is analysed in working documents produced for experts' meetings held with representatives of National Statistical Institutes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Time series breaks caused by major revisions are not flagged, to provide break-free data, back-calculation is applied."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Major revisions are pre-announced and documented in the metadata files available in dissemination."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The impacts of major revisions are communicated in working documents produced for experts meetings held with representatives of National Statistical Institutes."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Source data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Population data are collected by Eurostat from National Statistical Institutes."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frequency of data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data are collected annually."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The annual population data collections are carried out by Eurostat from the National Statistical Institutes to collect updated data. The demographic data collections contain both mandatory and voluntary data (see 3.1. Data description)."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Data validation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Controls are carried out on raw data transmitted by the National Statistical Institutes to check if the total of a variable is consistent with the breakdown by different variables. Consistencies between different breakdowns of the same variable are verified by cross-validations. More information can be found in the page on quality of the dedicated section on Population and demography."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Based on the detailed collected data, Eurostat is computing a series of demographic statistics. The regular calculated demographic indicators are further submitted to several validations concerning the most updated annual value but also the available time series. These validations include checking on the plausibility of the most updated annual value and on two consecutive annual values. Mathematical verifications using standard deviation and weighted average are applied, for example for breakdowns of the life expectancy by educational attainment."
+    },
+    {
+     "kind": "paragraph",
+     "text": "More general information on data validation can be found in the dedicated page in Eurostat website."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Data compilation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Based on the national detailed figures on population and other demographic events transmitted by the National Statistical Institutes, Eurostat derives/calculates demographic variables and geographical aggregates by applying common calculation method."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Geographical aggregation"
+    },
+    {
+     "kind": "paragraph",
+     "text": "For population data expressed in number, the geographical aggregation is done by arithmetical sum, when there are no missing values among the components of the respective geographical aggregate. Otherwise, they are not calculated. For certain indicators like the average population, the EU value may not coincide with the sum of individual countries due to rounding."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For population structure statistics the geographical aggregates are calculated by applying the same method applied to an individual country. The input for calculation is the aggregated data described above. Therefore, for statistics like ''median age'' of EU is not the average of median age for individual countries. Instead, it is computed as median age across all Member States, meaning that 50% of the total EU population are younger and 50% of the total EU population are older than the median age."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

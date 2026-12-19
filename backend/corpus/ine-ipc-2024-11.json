@@ -1,0 +1,115 @@
+{
+ "id": "ine-ipc-2024-11",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Noviembre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC1124.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-11-01",
+  "end": "2024-11-30"
+ },
+ "published_at": "2024-12-13",
+ "retrieved_at": "2026-12-19T15:03:58.350157Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de noviembre se situó en el 2,4%, seis décimas por encima de la registrada en octubre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó una décima, hasta el 2,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,4%, seis décimas por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Noviembre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de noviembre fue del 2,4%, seis décimas superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el aumento de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que situó su variación anual en el 7,4%, lo que supuso 3,2 puntos por encima de la del mes pasado. Este incremento fue consecuencia de la subida de los precios de la electricidad, frente a la bajada en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual aumentó dos puntos, hasta el -1,0%. Este comportamiento se debió, en su mayor parte, a la subida de los precios de los carburantes y lubricantes para vehículos personales, frente a la bajada en noviembre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) disminuyó una décima respecto octubre, y se situó en el 2,4%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En noviembre la tasa de variación mensual del IPC general fue del 0,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del 1,6% y una repercusión de 0,196, a causa del aumento de los precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que presentó una variación del 4,2%, que incluye los últimos efectos de la entrada de la temporada de invierno. Este grupo repercutió 0,157 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del -1,5%, debida al descenso de los precios de los paquetes turísticos. Este grupo repercutió -0,127 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en noviembre. País Vasco presentó la tasa más elevada (2,9%) y Castilla-La Mancha la más baja (2,0%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de noviembre la tasa de variación anual del IPCA se situó en el 2,4%, seis décimas más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,0%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

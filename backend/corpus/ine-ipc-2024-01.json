@@ -1,0 +1,176 @@
+{
+ "id": "ine-ipc-2024-01",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Enero 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0124.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-01-01",
+  "end": "2024-01-31"
+ },
+ "published_at": "2024-02-15",
+ "retrieved_at": "2026-12-19T15:03:56.349478Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de enero se situó en el 3,4%, tres décimas por encima de la registrada en diciembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó dos décimas, hasta el 3,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,5%, dos décimas por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Enero 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de enero fue del 3,4%. Esta tasa fue tres décimas superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El grupo que más destacó por su influencia en el aumento de la tasa anual fue:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, cuya tasa anual aumentó 7,4 puntos, hasta el 1,5%. Este comportamiento fue debido a la subida de los precios de la electricidad, frente a la disminución en enero del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que situó su tasa en el -0,1%, cuatro puntos por debajo de la del mes pasado. Esta bajada se debió, principalmente, al descenso de los precios de carburantes y lubricantes para vehículos personales, que aumentaron en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunicaciones, con una tasa anual del 0,5%, 2,6 puntos por debajo de la del mes pasado. Este comportamiento fue debido a que la subida de los precios de los servicios de telefonía fue menor que en enero del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) disminuyó dos décimas, hasta el 3,6%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En enero la tasa de variación mensual del IPC general fue del 0,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una variación del 3,3% y una repercusión de 0,399 a causa de la subida de la electricidad y, en menor medida, del gas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, que presentó una variación del 0,5%, debida, principalmente, a la subida de los precios del pescado y marisco, legumbres y hortalizas y aceites y grasas. Este grupo repercutió 0,100 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con una variación mensual del -10,7%, debida a las bajadas de precios de la campaña de rebajas de invierno. Este grupo repercutió -0,421 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, con una tasa del -2,1%, consecuencia de la bajada de precios de los paquetes turísticos. La repercusión de este grupo en el IPC general fue -0,182."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en enero. Canarias presentó la más elevada (4,0%) y Comunidad de Madrid la más baja (2,7%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de enero la tasa de variación anual del IPCA se situó en el 3,5%, dos décimas más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del -0,2%."
+    }
+   ]
+  },
+  {
+   "title": "Anexo informativo. Novedades metodológicas en el IPC e IPCA 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Actualización de las ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Instituto Nacional de Estadística ha llevado a cabo la actualización anual de las ponderaciones utilizadas para el cálculo del Índice de Precios de Consumo (IPC), de acuerdo con la metodología del Sistema base 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El IPC, base 2021, se caracteriza por su dinamismo y capacidad de adaptación al cambio del comportamiento de los consumidores, a través del análisis de la evolución del gasto. Con este objetivo, cada año se realiza un estudio detallado de los cambios acaecidos en el mercado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fruto de este estudio, en 2024 se ha actualizado la estructura de ponderaciones del IPC. La información utilizada para esta actualización procede de la Contabilidad Nacional, la Encuesta de Presupuestos Familiares (EPF) y de otras fuentes. De esta forma, el IPC refleja los cambios en los hábitos de los consumidores en el último año"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La siguiente tabla muestra las ponderaciones utilizadas durante el año 2023 y las que se utilizarán durante el año 2024 para el cálculo del IPC general y de los grupos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ponderaciones de grupos (tanto por cien)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Implantación de la recogida informatizada"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Como ya se avanzó hace un año, en junio de 2023 se implantó en el IPC un procedimiento de recogida de precios basado en la utilización de dispositivos electrónicos, que sustituyó a la tradicional recogida mediante cuestionarios en papel. Esta medida supone un avance fundamental para la producción de este indicador, ya que se simplifica el proceso de obtención de información y se agiliza la gestión de la misma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta novedad en el proceso de recogida está en consonancia con la línea de actuación destinada a adaptar el IPC a los cambios en el mercado para captar los movimientos de los precios de forma más precisa, y reducir la carga a los informantes. Para ello, el INE continúa trabajando para extender el uso de los métodos de recolección automatizada de la información en más sectores, mediante el aprovechamiento de las bases de datos de las empresas (scanner data) y la recogida automatizada de internet (web scraping)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Como es habitual, la incorporación de estos cambios se ha producido también en el IPC Armonizado (IPCA), lo que situa a ambos indicadores entre los más avanzados de los países de nuestro entorno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Asimismo, es preciso remarcar que los cambios introducidos no afectan a la continuidad de las series de IPC, base 2021, ya que la fórmula de cálculo del Sistema 2021 consiste en encadenar los índices, de forma que no se produzca una ruptura."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

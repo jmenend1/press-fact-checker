@@ -1,0 +1,31 @@
+{
+ "id": "eurostat-glossary-percentage-point",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Percentage point",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Percentage_point",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:53.744997Z",
+ "sections": [
+  {
+   "title": "Glossary. Percentage point",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The term percentage point is used when comparing two different percentages. The abbreviation is pp."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Example: A rate was 10% and it increased to 12%, then it increased by 2 percentage points."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

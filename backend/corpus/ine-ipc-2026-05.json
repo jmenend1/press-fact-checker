@@ -1,0 +1,131 @@
+{
+ "id": "ine-ipc-2026-05",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Mayo 2026",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0526.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2026-05-01",
+  "end": "2026-05-31"
+ },
+ "published_at": "2026-06-12",
+ "retrieved_at": "2026-12-19T15:04:01.949878Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de mayo se situó en el 3,2%, la misma que la registrada en abril."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente aumentó dos décimas, hasta el 3,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 3,6%, una décima por encima de la del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Mayo 2026",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de mayo fue del 3,2%, la misma que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia positiva en la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividades recreativas, deporte y cultura, con una tasa anual del 2,6%, casi dos puntos por encima de la del mes pasado. Este aumento se debió, principalmente, a los precios de los paquetes turísticos, que bajaron menos que en mayo de 2025."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya variación anual subió casi un punto, hasta el 7,4%. Este aumento se explica, principalmente, por el incremento de los precios del transporte de pasajeros por vía aérea, frente a la bajada en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con tasa anual del -1,1%, dos puntos y medio por debajo de la del mes anterior. Este descenso se debió a los precios de las prendas de vestir, que bajaron mientras que en mayo de 2025 subieron."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, que situó su variación anual en el 2,2%, cuatro décimas por debajo de la del mes anterior. En este comportamiento influyó la evolución de los precios de las frutas y frutos de cáscara, que subieron menos que en mayo de 2025, y la de los precios de las hortalizas, legumbres y patatas, que disminuyeron más que en mayo del año pasado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) se situó en el 3,0%, dos décimas por encima de la del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En mayo la tasa de variación mensual del IPC general fue del 0,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El grupo con mayor repercusión positiva en la tasa mensual del IPC fue:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Restaurantes y servicios de alojamiento, con una variación del 0,6%, consecuencia del aumento de precios tanto en servicios de alojamiento, como en restaurantes, cafés, establecimientos de comida rápida y similares. Este grupo repercutió 0,106 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, con una tasa del -0,2%, a causa del descenso de los precios de combustibles y lubricantes para vehículos personales. Este grupo repercutió -0,026 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Actividades recreativas, deporte y cultura, con una variación mensual del -0,3% y una repercusión de -0,023, a causa del descenso de los precios de los paquetes turísticos."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en mayo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunidad de Madrid presentó la tasa más elevada (3,8%) y Extremadura la más baja (2,5%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de mayo la tasa de variación anual del IPCA se situó en el 3,6%, una décima más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,1%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

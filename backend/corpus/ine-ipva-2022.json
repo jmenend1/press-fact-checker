@@ -1,0 +1,189 @@
+{
+ "id": "ine-ipva-2022",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda en Alquiler (IPVA). Base 2015. Año 2022",
+ "url": "https://www.ine.es/dyngs/Prensa/IPVA2022.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2022-01-01",
+  "end": "2022-12-31"
+ },
+ "published_at": "2024-05-09",
+ "retrieved_at": "2026-12-19T15:04:08.149966Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda alquilada subieron un 2,7% en 2022."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los nuevos contratos incrementaron sus precios un 5,3%, mientras que los contratos existentes lo hicieron en un 2,1%."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda en Alquiler (IPVA). Base 2015. Año 2022",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda en Alquiler (IPVA) en el año 2022 fue del 2,7%. Esta tasa, más de un punto superior a la de 2021, es la segunda más alta desde el inicio de la serie, en 2012."
+    }
+   ]
+  },
+  {
+   "title": "Evolución de los precios de los contratos nuevos frente a los existentes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación de los precios de los arrendamientos fue diferente dependiendo del año de firma del contrato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Así, los nuevos contratos incrementaron sus precios un 5,3%, mientras que los precios de los contratos que ya existían antes de 2022 aumentaron un 2,1%."
+    }
+   ]
+  },
+  {
+   "title": "Resultados según las características de la vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de edificación, las viviendas colectivas (aquellas ubicadas en edificios) incrementaron sus precios un 2,7%, lo que supuso 1,2 puntos más que en 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, los precios de la vivienda unifamiliar alquilada subieron un 2,5% en 2022, seis décimas más que en 2021."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda alquilada aumentaron en 2022 frente a 2021 en todas las comunidades autónomas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los mayores incrementos se produjeron en Illes Balears, Comunitat Valenciana e Islas Canarias, con subidas del 3,7%, 3,5% y 3,0%, respectivamente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Principado de Asturias (1,8%), Castilla y León (2,0%) y Extremadura (2,3%) presentaron las menores subidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tasas anuales del IPVA por comunidades autónomas. Año 2022"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Porcentaje"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por municipios capitales de provincia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los municipios capitales de provincia donde más subieron los precios de la vivienda en alquiler en 2022 fueron Valencia (4,4%), Málaga (3,8%) y Palma (3,7%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde el año base, 2015, hasta 2022 los mayores aumentos se dieron también en estos municipios. En los tres, con subidas superiores al 21%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la siguiente tabla se muestran las 20 capitales de provincia con mayores incrementos desde 2015. En ellos se concentra una de cada tres viviendas en alquiler en 2022."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Capitales de provincia con mayor variación anual del alquiler desde 2015 hasta 2022"
+    }
+   ]
+  },
+  {
+   "title": "Nota metodológica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Vivienda en Alquiler tiene como principal objetivo medir la evolución del precio de la vivienda alquilada como residencia habitual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tipo de estadística:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "experimental, anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Período base:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2015."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ámbito geográfico:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "por tratarse de una explotación de fuentes tributarias, el ámbito geográfico lo constituye el territorio fiscal común, es decir, todo el territorio nacional excepto Comunidad Foral de Navarra y País Vasco."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Clasificación funcional:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "tipo de edificación (vivienda colectiva/unifamiliar), tamaño de la vivienda y antigüedad de contrato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desagregación geográfica:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "comunidad autónoma, provincia, municipio (los de menos de 10.000 habitantes agrupados en una única categoría) y por distrito de todas las capitales de provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Método general de cálculo:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "fórmula Paasche encadenado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Periodo de referencia de las ponderaciones:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "las ponderaciones vigentes en un año determinado se calculan con la información sobre las viviendas arrendadas de dicho año con los precios del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Método de recogida:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Registros administrativos (AEAT)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las estadísticas del INE se elaboran de acuerdo con el Código de Buenas Prácticas de las Estadísticas Europeas. Más información en Calidad en el INE y Código de Buenas Prácticas."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

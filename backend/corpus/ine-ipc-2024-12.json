@@ -1,0 +1,111 @@
+{
+ "id": "ine-ipc-2024-12",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Diciembre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC1224.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-12-01",
+  "end": "2024-12-31"
+ },
+ "published_at": "2025-01-15",
+ "retrieved_at": "2026-12-19T15:03:58.551129Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de diciembre se situó en el 2,8%, cuatro décimas por encima de la registrada en noviembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente aumentó dos décimas, hasta el 2,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,8%, cuatro décimas por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Diciembre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de diciembre fue del 2,8%, cuatro décimas superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el aumento de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual aumentó 1,6 puntos, hasta el 0,6%. Este comportamiento se debió a la subida de los precios de los carburantes y lubricantes para vehículos personales, frente a la bajada en diciembre del año 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que situó su variación anual en el 3,2%, lo que supuso 1,2 puntos por encima de la del mes pasado. Este incremento fue debido, principalmente, a la subida de los precios de los paquetes turísticos, mayor que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) aumentó dos décimas respecto noviembre, y se situó en el 2,6%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En diciembre la tasa de variación mensual del IPC general fue del 0,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del 3,5%, debida al aumento de los precios de los paquetes turísticos. Este grupo repercutió 0,294 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del 0,6% y una repercusión de 0,071, a causa del incremento de los precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que presentó una variación del 0,4%, debida a la subida de los precios de los carburantes y lubricantes para vehículos personales. Este grupo repercutió 0,054 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en diciembre. País Vasco presentó la tasa más elevada (3,6%) y Canarias la más baja (2,2%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de diciembre la tasa de variación anual del IPCA se situó en el 2,8%, cuatro décimas más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del 0,4%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

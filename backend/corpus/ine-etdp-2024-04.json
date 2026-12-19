@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-04",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Abril 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0424.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-04-01",
+  "end": "2024-04-30"
+ },
+ "published_at": "2024-06-21",
+ "retrieved_at": "2026-12-19T15:04:13.125983Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En abril se inscribieron en los registros de la propiedad 191.286 fincas, un 20,8% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas aumentaron un 24,0% respecto a abril de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Abril 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de abril fue de 191.286, lo que supuso un 20,8% más que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 103.950, con un aumento anual del 21,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Abril 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejeuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 86,7% de las compraventas registradas en abril correspondieron a fincas urbanas y el 13,3% a rústicas. En el caso de las urbanas, el 58,9% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas aumentó un 17,5% en abril en tasa anual y el de fincas urbanas un 21,7%. Dentro de estas últimas, las compraventas de viviendas registraron un aumento anual del 24,0%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Abril 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 93,1% de las viviendas transmitidas por compraventa en abril eran libres y el 6,9% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa aumentó un 25,6% y el de protegidas un 6,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 20,1% de las viviendas transmitidas por compraventa en abril eran nuevas y el 79,9% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas subió un 31,7% respecto a abril de 2023 y el de usadas un 22,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Abril 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Canarias (43,9%), Castilla y León (37,7%) y Principado de Asturias (35,2%) registraron las tasas anuales de variación más elevadas en abril en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Comunidad de Madrid (-1,3%) presentó la única tasa anual negativa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Castilla-La Mancha (49,2%), Principado de Asturias (45,0%) y Aragón (44,5%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Extremadura (1,2%), Comunidad de Madrid (6,1%) y País Vasco (15,0%) registraron los menores aumentos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,1109 @@
+{
+ "id": "eurostat-employ",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Employment and unemployment (Labour force survey). Metadata",
+ "url": "https://ec.europa.eu/eurostat/cache/metadata/en/employ_esms.htm",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-12-11",
+ "retrieved_at": "2026-12-19T15:04:50.033807Z",
+ "sections": [
+  {
+   "title": "3.1. Data description",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The domain 'Employment and unemployment (Labour force survey)' is mainly but not only based on the results of the European Union Labour Force Survey (EU-LFS). Few indicators use other data sources like National Accounts employment or registered unemployment."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The structure of this domain is as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "'LFS main indicators' consists of a selection of the most important monthly, quarterly and annual labour market indicators, most of them based on EU-LFS."
+    },
+    {
+     "kind": "paragraph",
+     "text": "'LFS series - detailed quarterly survey results' and 'LFS series - detailed annual survey results' is a more comprehensive selection of data from the EU-LFS."
+    },
+    {
+     "kind": "paragraph",
+     "text": "'LFS series - specific topics' report sub-national data (NUTS II and degree of urbanisation), data on households (both household demographics and labour market results by household type) as well as data on labour mobility and recent immigrants."
+    },
+    {
+     "kind": "paragraph",
+     "text": "'LFS series - ad-hoc modules' report results for EU-LFS ad-hoc modules since 2000."
+    },
+    {
+     "kind": "paragraph",
+     "text": "More specific information for some of those domains can be found in the respective ESMS pages (please see links in section 'related metadata')."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS is a quarterly household sample survey carried out in the Member States of the European Union, EFTA countries (except for Liechtenstein) and Candidate Countries (Bosnia and Herzegovina, Montenegro, North Macedonia, Serbia and Turkey). It is the main source of information about the situation and trends on the labour market in the European Union."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Since 1 January 2021, the EU-LFS is based on Regulation (EU) 2019/1700, also called the Integrated European Social Statistics Framework Regulation (IESS FR), and its Commission Implementing Regulation (EU) 2019/2240."
+    },
+    {
+     "kind": "paragraph",
+     "text": "According to the regulations in force since 1 January 2021, the EU-LFS is organised in 9 topics:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Technical items"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Person and household characteristics;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Labour market participation;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Educational attainment and background;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Job tenure, work biography and previous work experience;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Working conditions including working hours and working time arrangements;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Participation in education and training;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Health: status and disability, access to, availability and use of health care and health determinants;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Income, consumption and elements of wealth, including debts."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The survey's target population consists of all persons usually residing in private households in the territory of the reporting country."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Information is provided for:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person of whatever age on the topics ‘technical items’ and ‘person and household characteristics’;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person aged 15 to 74 on the ‘participation in education and training’ topic;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person aged 15 to 89 for quarterly, annual and biennial variables on all other topics;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person aged 15 to 74 for the eight-yearly variables of the detailed topics on ‘labour market situation of migrants and their immediate descendants’ and ‘accidents at work and other work-related health problems’;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person aged 50 to 74 for the eight-yearly variables of the detailed topic on ‘pensions and labour market participation’;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person aged 15 to 34 for the eight-yearly variables of the detailed topics on ‘young people on the labour market’ and ‘educational attainment — details, including education interrupted or abandoned’;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every person aged 18 to 74 for the eight-yearly variables of the detailed topic on ‘reconciliation of work and family life’;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "every employed person aged 15 to 74 for the eight-yearly variables of the detailed topic on ‘work organisation and working time arrangements’."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In addition, since 1999, a set of variables is added each year to the core EU-LFS to provide users with statistics on a specific topic concerning the labour market. Until 2020, these annual sets of variables were called “ad hoc modules”.. From 2021 onwards, they are named either \"regular modules\", when the variables have a eight-yearly periodicity, or \"modules on an ad hoc subject\" for variables not included in the regular data sets."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Detailed information on the main features, legal basis, methodology, data dissemination and historical development of the EU-LFS is available on the EU-LFS (Statistics Explained) webpage."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Coverage - sector",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "As a general rule the EU-LFS covers all economic sectors."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Statistical concepts and definitions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS provides population estimates for the main labour market characteristics, such as employment, unemployment, people outside the labour force, hours of work, occupation, economic activity and other labour related variables, as well as important socio-demographic characteristics, such as sex, age, education, household characteristics and regions of residence."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The definitions of employment and unemployment, as well as other survey characteristics follow the definitions and recommendations of the International Labour Organisation (ILO). The definitions are clearly stated in the Article 2 of the aforementioned Commission Implementing Regulation 2019/2240."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more details on the methodology applicable from 2021 onwards, please consult: EU Labour Force Survey - new methodology from 2021 onwards - Statistics Explained (europa.eu). The methodology before 2021 can be found at: EU labour force survey - Methodology - Statistics Explained (europa.eu)."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Statistical unit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Persons and households"
+    }
+   ]
+  },
+  {
+   "title": "3.6. Statistical population",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS covers all persons usually residing in private households in the territory of the reporting country (Member States of the European Union, EFTA countries (Iceland, Norway and Switzerland) and Candidate Countries (Bosnia and Herzegovina, Montenegro, North Macedonia, Serbia and Turkey). Persons living in collective or institutional households do not belong to the target population and are excluded from the EU-LFS."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In particular, persons performing compulsory military service (conscripts) are excluded from the private household population for the EU-LFS (see Article 3 of Commission Implementing Regulation (EU) 2019/2181)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more details on the methodology applicable from 2021 onwards, please consult: EU Labour Force Survey - new methodology from 2021 onwards - Statistics Explained (europa.eu). The methodology before 2021 can be found at: EU labour force survey - Methodology - Statistics Explained (europa.eu)."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Reference area",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "European Union, Euro area, EU Member States, EFTA Countries (Iceland, Norway and Switzerland), Candidate Countries (Bosnia and Herzegovina, Montenegro, North Macedonia, Serbia and Turkey), USA and Japan for some tables in the LFS Main Indicators."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data up to the third quarter of 2020 are also available for the United Kingdom."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data for Cyprus only refers to the areas of Cyprus controlled by the Government of the Republic of Cyprus."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Since 2014, data for France also includes the French overseas departments Guadeloupe, Martinique, Guyane, La Réunion) and Mayotte from 2024."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Coverage - Time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data for all EU Member States and the United Kingdom are mostly available from 1999 or 2000 onwards. Data relating to the former EU-15 are available from 1995 onwards. Data relating to the former EU-12 are available from 1987 onwards (LFS main indicators for unemployment are available since 1983 for some countries). Results for EFTA countries date back to 1995 and for Candidate Countries to 2002. Household data with tabulation by household composition, number of children, age of the youngest child and household working status are available from 2005."
+    }
+   ]
+  },
+  {
+   "title": "4. Unit of measure",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most results measure number of persons (thousands). Some indicators are reported as rates (employment, unemployment rates). Some variables are reported in other units (ages in years, working time in hours, etc.)."
+    }
+   ]
+  },
+  {
+   "title": "5. Reference Period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS is designed as a continuous quarterly survey with interviews spread uniformly over all weeks of a quarter. The reference week starts on Monday and ends on Sunday. By convention, the first week of the year is the week including the first Thursday, and the 1st reference quarter consists of 13 consecutive weeks starting from that week. Specific rules are foreseen in case of a quarter with 14 weeks. A similar Thursday rule is applied to months in order to derive the reference month. All reference weeks (13 in general) are basically assigned to define the reference quarter according to this rule as well."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual data encompass the four reference quarters in the year."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before early 2000s the EU-LFS was conducted annually in spring, rather than quarterly. Spring was considered a period representative of the labour situation in the whole year. The changeover from an annual survey to a continuous, quarterly survey took place between 1998 and 2004, depending on the Member State. For more information on the transition to a quarterly continuous survey, please consult: EU-LFS (Statistics Explained) - Development and history."
+    }
+   ]
+  },
+  {
+   "title": "12.1. Relevance - User Needs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "EU-LFS results are used by DG Employment and a number of other Directorates-General of the Commission mainly for measurement and monitoring of policy agenda purposes. The European Central Bank (ECB) uses short term EU-LFS statistics related to Euro area. Key users include NSI's, international organizations, news agencies and researchers which use various aspects of EU-LFS data for international or intra EU comparisons. Finally, EU-LFS data are used by Eurostat for compiling detailed regional indicators, for estimates on current education and educational attainment, higher education and research, and for accurate estimates of labour input of National Accounts."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Several indicators stemming from the EU-LFS are used for monitoring and measurement of core policy objectives of the EU, for example in the context the European Pillar of Social Rights, the Sustainable Development Goals and the Macroeconomic Imbalance Procedure. For more information and a complete list of indicators, please consult EU policy indicators."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Relevance - User Satisfaction",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Eurostat does not carry out regular satisfaction surveys targeted only at users of labour market statistics but a general Eurostat User Satisfaction Survey is carried out every year to collect feedback on the quality of its statistics. The survey is usually addressed to the registered Eurostat users who are mainly students, academic, private users, business government and international organizations."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Based on users needs, the list of EU-LFS variables have been reviewed and topics have been added in the context of the new regulations in force since 1 January 2021. Additional variables namely concern the health status and disability, the migratory context, the participation in education and training activities in the last 12 months. The collection of some topics have also been further improved in terms of comparability across countries, such as the working hours and the income from work, to answer users requests."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Completeness",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Please consult Quality reports and methodological publications."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Accuracy - overall",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The overall accuracy of the EU-LFS is considered as high."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS is a sample survey with a relatively large sample size. The achieved quarterly sample in all participating countries concerns about 1.7 million individuals (EU: 1.4 million), corresponding to around 0.3% of the total population."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All countries apply a probability sampling. The chosen method varies across countries but most of them use multi-staged stratified random sample design, especially those that do not have central population registers available."
+    },
+    {
+     "kind": "paragraph",
+     "text": "As the EU-LFS data are based on a population sample and are mostly collected by interview, they are subject to the usual types of errors associated with sampling techniques and interviewing. Sampling and non-sampling errors, are calculated for each country and documented in the Quality Report of the European Union Labour Force Survey. Subject to Eurostat's quality screening, figures on employment fulfil the Eurostat requirements concerning reliability."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The participating countries provide Eurostat with an estimate of the relative standard error of three main indicators on which the survey precision requirements are based (see Annex II of the Regulation (EU) 2019/1700):"
+    },
+    {
+     "kind": "paragraph",
+     "text": "employment ratio to population aged 15-74;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "unemployment ratio to population aged 15-74 (both national and at NUTS 2 level);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "youth unemployment rate 15-24."
+    },
+    {
+     "kind": "paragraph",
+     "text": "These relative standard errors can also be expressed as confidence limits, i.e. the range of values that 95% of times would capture the true value in the population. The estimates and confidence limits are calculated for each country and documented in the Quality Report of the European Union Labour Force Survey."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Non-sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Coverage errors"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Non-existent or inhabited houses or population no longer living in the country are main causes of over-coverage, especially for the countries who use the Census list. Under-coverage problems are caused by the time lag in registering new residents or newly constructed dwellings. Fieldwork problems during the survey are also found on multiple households which are recorded as one household in the framing list or the opposite."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Measurement errors"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Measurement errors are complicated to asses. For the EU-LFS, the level of proxy interviews can be used as an indicator for at least part of the measurement error, namely part of the influence of the respondent. Proxy interviews are interviews where a person (the proxy) answers questions on behalf of someone else."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Processing errors"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Between data collection and the beginning of statistical analysis for the production of statistics, data must undergo a certain processing: coding, data entry, data editing, imputation, etc. Due to the lack of detailed information, Eurostat cannot provide estimates about the degree of processing errors in the EU-LFS data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Non-response errors"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most countries calculate non-response on the basis of the household unit, except Denmark, Estonia, Luxembourg, Finland, Sweden, Iceland, Norway and Switzerland, which compute non-response at the level of individuals.For more details please consult Quality reports and methodological publications"
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparability - geographical",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Comparability of the EU-LFS across countries is considered as high and is achieved through various regulations ensuring harmonisation of concepts, definitions and methodologies."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Regulation (EU) 2019/1700 and its Commission Implementing Regulation (EU) 2019/2240 further enhance the comparability between countries, with namely the input harmonisation of employment and unemployment."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A high level of comparability across the EU-LFS participating countries is namely ensured by:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the use of the same definitions for all countries;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the transmission to Eurostat of the same list of variables with the same coding;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the same flow for the questions determining the labour status (in line with the recommendations of the International Labour Organisation);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the provision by Eurostat of model questions to be applied as closely as possible by countries in their national questionnaire;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the use of common classifications (e.g. NACE for economic activity);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the central processing of data done by Eurostat."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information on the EU-LFS definitions and methodology applicable from 2021 onwards, please consult: EU Labour Force Survey - new methodology from 2021 onwards - Statistics Explained (europa.eu). The methodology before 2021 can be found at: EU labour force survey - methodology - Statistics Explained (europa.eu)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information on the classifications used, please see: EU labour force survey - documentation - Statistics Explained (europa.eu)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information about comparability across countries, please consult: EU-LFS (Statistics Explained) - Data and publications. For a detailed description of the national LFS please consult: The European Union Labour Force Survey: main characteristics of the national surveys."
+    },
+    {
+     "kind": "paragraph",
+     "text": "As most of the variables are defined in accordance with recommendations of the International Labour Organisation and other international organisations, the main statistics from the EU-LFS are directly comparable to those of other industrialised countries, especially those of the other members of the Organisation for Economic Co-operation and Development (OECD)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Therefore, geographical comparability of the EU-LFS has historically been very high and has further improved with the implementation of the new regulations in force since 1 January 2021. However, some countries are still in the process of implementing the regulations or have other national quality concerns that may impact geographical comparability:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Spain: After the outbreak of the COVID crisis, Spain was including in employment persons on lay-off paid by a governmental scheme and not directly from the employer. Due to the COVID crisis, Spain continues to apply this rule of job attachment for people in temporary lay-off even after 1 January 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "France: Also, due to the COVID crisis, France continues from 1 January 2021 onwards to test the job attachment of employed people on temporary lay-off as implemented until end 2020."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The Netherlands: The new regulations are gradually implemented over the year 2021 in all waves (one additional wave in each quarter). In addition, data is still collected using a rolling reference week instead of a fixed reference week, i.e. interviewed persons are asked about the situation of the week before the interview rather than a pre-selected week (irrespective of the interview time). Delays in interviews (due to re-attempts, drawing from a reserve sample list, etc.) can consequently have in this country a knock-on effect on the distribution of the reference weeks, leading to differences between the theoretical and actual final distribution of the sample over the weeks of the quarter."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Germany: Due to technical issues with the introduction of the new German system of integrated household surveys, including the LFS, the figures for Germany in 2020 are not direct estimates from LFS micro-data, but based on a larger sample including additional data from other integrated household surveys. Moreover, for the first and second quarters of 2021, data of one federal region, Bremen, is not included in the estimates, but national estimates are reweighted to be in line with population margins."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sweden: The data on educational attainment and related indicators in Swedish series are biased due to the sample composition. Please note that Sweden plans to review the method for calculation of educational attainment to improve quality."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Additional information by country can be found in the following national publications:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Belgium:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Employment and unemployment."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Changes labour force survey lfs 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Measures to improve the quality of the LFS survey."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bulgaria:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "See the annex below: LFS_Results_Q1_2021 - Bulgaria."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Czechia:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "News release: Employment and unemployment as measured by the lfs 1 quarter of 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly publication: Employment and unemployment as measured by the labour force survey quarterly data 1 quarter of 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Denmark:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: DST website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Statistical documentation: DST website - Statistics labour force survey."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estonia:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Stat website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: Stat website - Methodology estonian labour force survey."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ireland:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Implications of IESS: CSO website - Releases and publications."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Greece:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Statistics publication."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Spain:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "INE website"
+    },
+    {
+     "kind": "paragraph",
+     "text": "INE website - Epa cambios 2021 en."
+    },
+    {
+     "kind": "paragraph",
+     "text": "INE website - Medida_efecto_epa_cambios2021_en."
+    },
+    {
+     "kind": "paragraph",
+     "text": "France:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Results: INSEE website statistiques."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: INSEE website statistiques (in English) and INSEE website statistiques (in French)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Additional information : INSEE website - Documentation methodologique (in French) and INSEE webiste (in French)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Croatia:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: Državni zavod za statistiku - Labour Force Survey (gov.hr)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Italy:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: ISTAT website - Press release labour market q1 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: ISTAT website - Labour force 2021 whats new in the survey."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cyprus:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Labour Force Survey (cystat.gov.cy)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Key Figures: MOF gov. website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Latvia:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Stat website - Press releases employment 1st quarter 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lithuania:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Lithuanian Data Portal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: OSP Stat website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hungary:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "KSH website - Press release."
+    },
+    {
+     "kind": "paragraph",
+     "text": "KSH webite - Press release."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Malta:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Labour Force Survey – 2021 new methodology"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Netherlands:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "See the annex below: LFS 2021 Methodological note - Netherlands."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Austria:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: Standarddokumentation (statistik.at)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Poland:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "News release: Stat gov - Information regarding the labour market in the first quarter of 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Portugal:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: INE website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "(in english): INE website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Romania:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: INSSE website employment and unemployment."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Slovenia:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Stat website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: Stat website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Finland:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "News release: Tilastokeskus website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Methodology: Tilastokeskus website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "(in Finnish) Tilastokeskus website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sweden"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Press release: Labour force surveys lfs 1st quarter 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Iceland:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "News release: Hagstofa website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Norway:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "See the annex below: LFS-Norway-Release."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annexes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "LFS_Main_Results_Q1_2021 - Bulgaria"
+    },
+    {
+     "kind": "paragraph",
+     "text": "LFS 2021 Methodological note - Netherlands"
+    },
+    {
+     "kind": "paragraph",
+     "text": "LFS-Norway-Release"
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparability - over time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Since 1983, improved comparability between results of successive surveys has been achieved, mainly due to the greater stability of content and the higher frequency of surveys. However, the following factors may somewhat detract from perfect comparability:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the population figures used for the population adjustment are revised at intervals on the basis of new population censuses (however, it is common practice to disseminate basic recalculated series);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the reference period may not remain the same for a given country due to the transition to a quarterly continuous survey;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "in order to improve the quality of results, some countries may change the content or order of their questionnaire;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "countries may modify their survey designs and/or methodology;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the manner in which certain questions are answered may be influenced by the political, economical or social circumstances at the time of interview."
+    },
+    {
+     "kind": "paragraph",
+     "text": "From 2021 onwards, Regulation (EU) 2019/1700 provides the new framework for the EU-LFS. Its Commission Implementing Regulation (EU) 2019/2240 for the labour market domain updates some crucial definitions, including the Eurostat operational definitions of the three ILO labour statuses (employed, unemployed and outside the labour force). The changes in the operational definition and derivation of the labour status can cause breaks in the time series of the quarterly and annual LFS indicators. In order to provide stakeholders with the most relevant labour market policy indicators, Member States and Eurostat are producing break-corrected series to ensure data comparability over time. These series will be gradually available on the Eurostat website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more details on the comparability over time (break in series), please consult: EU-LFS (Statistics Explained) - Data and Publication >>> Comparability over time."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherence - cross domain",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "a) Coherence with population statistics"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Population statistics and EU-LFS demographic statistics are not fully comparable, some conceptual differences must be considered:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "EU-LFS statistics usually cover the population in private households, while population statistics cover the whole population, including those living in collective households (e.g. conscripts)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sometimes the rules for defining the usual resident population differ in the EU-LFS from the rule in population statistics."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Population statistics usually refer to particular dates, e.g. 1st January or mid-year for population level and characteristics. The EU-LFS statistics generally refer to the average quarterly or annual situation."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Coherence with employment estimates in National Accounts"
+    },
+    {
+     "kind": "paragraph",
+     "text": "LFS and National Accounts are the two main sources of employment data. These sources are not independent; indeed LFS is frequently an input to National Accounts employment estimates. Although the ILO concepts reflect the National Accounts concepts, both have their own aims and measurement approaches, which may lead to different results. In addition, other statistics based on business surveys also provide estimates of employment which may differ."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS is a sample survey of individuals and households. By contrast, National Accounts is a conceptual framework (specified in the European System of Accounts - ESA2010) comprising definitions, classifications, variables and presentational arrangements. National Accounts are compiled by comparing and combining all the relevant data sources available in the country. This is a key feature of National Accounts: it allows taking the best from each source, increasing coherence and obtaining more comprehensive results. For the variable employment, this means more robust estimates and improved consistency with other key National Accounts variables, such as salaries and output. The National Accounts integration is however done at macro level, meaning that the results are produced for the whole economy plus a few standard industry breakdowns. Certain breakdowns, such as sex and age, which are available for the LFS are not available from National Accounts. The macro-level adjustments and the absence of certain breakdowns do not make it possible to cross National Accounts employment with other variables in the way LFS allows."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The integration of data sources into the National Accounts is done differently in each country. In general, the LFS is the most important single source used for National Accounts employment. Other sources are business surveys, employment registers, social security registers, population census, etc. Some countries use LFS as the only source for National Accounts employment, many others complement the LFS with other sources and a few countries do not use LFS. Whenever LFS is used in National Accounts, some scope alignments are needed prior to any integration. Those scope alignments plus the integration of LFS with other sources (in countries where done) leads National Accounts employment to be different from LFS."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All in all, National Accounts is judged more suitable to measure employment levels, employment growth and industry breakdowns. LFS is more adequate to measure participation in the labour market (i.e. employment rates, unemployment rates, flows between employment and unemployment, etc.), demographic or social breakdowns (e.g. by age, sex or educational attainment level) and it is more suitable for socio-demographic studies."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Furthermore, key concepts used in National Accounts, such as domestic employment, have no correspondence in the EU-LFS, which uses instead number of persons employed based on residency within the national border (national employment). There are also differences in coverage, the EU-LFS employment covers the age groups 15 and older in private households only, while the National Accounts employment cover all persons regardless of age or residence. In addition, the EU-LFS does not consider conscripts and unpaid trainees as employed whereas these are explicitly or implicitly accounted for in the National Accounts. The reference period for the measurement could also contribute to some differences. The EU-LFS represent one average week in the year with all the weeks of the year measured. When data are derived from administrative sources or establishment surveys the reference period is usually different, the month, the whole year or a single day within the year or month."
+    },
+    {
+     "kind": "paragraph",
+     "text": "When comparing EU-LFS data and National Account statistics, users are also interested in whether or not the two approaches show the same trend, i.e. change from one period to another. A comparison between EU-LFS and National Accounts data on employment growth shows that both sources are broadly comparable with relation to the direction of the employment growth. The reasons for the disparities, either in levels or in the direction of the employment growth are not fully known. Some indicative reasons can, however, be mentioned:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "National Accounts may use sources different from LFS (or LFS combined with other sources) to estimate employment."
+    },
+    {
+     "kind": "paragraph",
+     "text": "National Accounts may introduce adjustments to reach consistency between the employment reported by its sources and other related variables, like salaries or production."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The National Accounts approach, by comparing and combining different sources, is also more prone than LFS to identify underreporting or systematic biases."
+    },
+    {
+     "kind": "paragraph",
+     "text": "LFS estimates are subject to sampling error, both with regard to levels and changes between periods. Thus, when there are relatively small changes between periods, these could easily be shown numerically differently in the different estimates, just because the changes are within the margin of error."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Coherence with employment estimates stemming from business surveys"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Business statistics, whether Structural Business Statistics (SBS) or Short-term Business Statistics (STS), are focused on production-related variables like output, turnover or value added, but they also produce some estimates of employment. These estimates may be and frequently are different from EU-LFS results. The main reasons for the differences are:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Different scope: business surveys gather information on production units operating in the territory whereas LFS gathers information on people living in the country. Cross-border workers or seasonal workers are correspondingly recorded in different countries."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Different coverage: the LFS usually does not collect information for people living in collective households (Business Statistics do not exclude the information). The LFS covers all economic activities and all firm sizes, whereas Business Statistics typically do not gather information on agriculture, government or some service activities. In addition, business registers used to compile Business Statistics may not include small enterprises below a certain threshold or may leave out employment not included in the payroll or in the accounting books such as family workers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Different units: business surveys estimate the number of jobs whereas LFS counts jobholders. Business surveys rarely have access to jobholders’ features like age, sex, etc. for which LFS is the only source."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Different classification approach: The economic activity in the LFS should be coded as the activity of the local unit where workers actually work while business surveys refer to the industry of the employer. This applies, for example, to persons with a contract with a temporary employment agency."
+    },
+    {
+     "kind": "paragraph",
+     "text": "LFS is more adequate to measure the total employment levels. However, the identification of economic activity (industry) is generally more accurate from business surveys than from household surveys, because the information is directly obtained from the production units while in LFS information is reported by the respondents that could not be fully aware about the economic activity of the local unit where they carry out their job. As comparisons between business surveys and LFS can only be done at industry level (because some activities are out of business surveys scope, as explained above), weaknesses in both sides undermine comparisons."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherence - internal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "EU-LFS estimates for a given reference period have full internal coherence, as they are all based on the same corpus of microdata and they are calculated using the same estimation methods. Arithmetic and accounting identities in the production of EU-LFS datasets are observed."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is also the issue of coherence between annual and quarterly estimates. Coherence is ensured whenever annual estimates are produced as average of quarterly results. Since 2006, it is possible to collect data for EU-LFS annual variables from a sub-sample spread over the full year. In that case, small discrepancies between annual estimates and averaged quarterly estimates may exist. For this reason, consistency of totals for the ILO labour status by sex and broad age groups is required by regulation."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Data revision - policy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "To further specify the general Eurostat revision policy, the following revision policy has been established for EU-LFS revision policy."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The policy is presented in “EU-LFS data submission and validation manual”, a document providing rules for data transmission to the data providers (the NSIs)."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Data revision - practice",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "EU-LFS results are usually considered final with first dissemination. However, occasional revisions can occur if irregularities are discovered during in depth analysis or use or in case of change or improvements in the methodology. There are few exceptions to this: if new population estimates for past periods become available after a new census round, or in the context of back data revisions of regional coding. In such cases EU-LFS results are revised whenever revised quarterly or yearly LFS data become available, and main users informed accordingly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All reported errors (once validated) result in corrections of the disseminated data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reported errors are carried out in connection with the regular scheduled data dissemination."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data may be published even if they are missing for certain countries or flagged as provisional or of low reliability for certain countries. They are replaced with revised data once transmitted and validated."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whenever new data are provided and validated, the already disseminated data are updated with next regular production cycle."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Routine revisions:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Revisions of seasonally adjusted data may occur due to changes in the adjustment models used. Seasonal adjustment is done by Eurostat for most Member States on a disaggregated level (country by gender by age group, indirect approach) using TRAMO/SEATS. Seasonally adjusted data are thus revised 4 times a year for quarterly and annual data. Parameters used in the ARIMA models and for seasonal adjustment are reviewed annually."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Major revisions:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The impact of major revisions is analysed."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Major revisions are documented into the metadata and by means of Statistics Explained methodological articles available to all users."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Time series breaks caused by major revisions are flagged. Whenever possible break-free data is provided."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Due to back series revisions it may happen that new estimates of population from a population census are incorporated into the data, or changes are necessary to overcome methodological breaks."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Breaks due to census 2021 revisions: the introduction of new population figures triggered by Census 2021, led to a break in series in several countries. Back data revisions have been also performed in those countries accordingly. In this regard, a “break” flag has been introduced for countries and quarters as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "BG: 2019 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "DE: 2021 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "IE: 2021 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "ES: 2021 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "HR: 2007 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "IT: 2018 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "HU: 2018 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "PL: 2019 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "PT: 2011 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "ME: 2019 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "RS: 2021 Q1"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Unscheduled revisions:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "No unscheduled revisions were known for the reference period up to 2024 Q2."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For further information on EU-LFS data revisions, please consult: EU-LFS (Statistics Explained) - Data and publication."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Source data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS is a random sample survey of persons in private households. The sampling units are dwellings, households or individuals depending on the sampling frame. Different schemes are used to sample the units, ranging from the simple random sampling method to complex stratified multi-stage sampling methods of clusters. Most countries use a variant of the two-stage stratified random sampling of household units."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Participation in the survey is compulsory in Belgium, Germany, Greece, Spain, France, Italy, Cyprus, Luxembourg, Malta, Austria, Portugal, Slovakia, Norway and Turkey. Part of the data can be supplied by equivalent information from alternative sources, including administrative registers, provided the data obtained are of equivalent quality."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On average, the achieved quarterly sample in 2019 in all participating countries was 1.684 million individuals of which 1.283 million were in the age group 15–74 years. The achieved sample in the EU-LFS is thus approximately 0.28% of the total population."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information please consult the corresponding EU-LFS quality report."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frequency of data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Since the early 2000's, the survey has quarterly periodicity, previously it was an annual survey run in spring. Since the survey became quarterly, it includes both quarterly variables and annual variables (i.e. collected only once a year)."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The EU-LFS data collection is carried out through mainly four modes: personal visits, telephone interviews, web interviews and self-administered questionnaires. About half of the participating countries conduct the first interview always or mainly via CAPI while in subsequent waves the interviews are performed by CATI, if a telephone contact is available."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For more information please consult the corresponding EU-LFS quality report."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Data validation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Prior to the dissemination of transmitted national data, Eurostat checks the data quality and consistency. Eurostat calculates aggregated EU-LFS results which are then validated by the Member States. Afterwards they are published."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Data compilation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "EU and Euro area aggregates are calculated aggregating estimated population totals from Member States. For the data expressed in absolute values for each quarter (i.e. number of persons/households) no further Eurostat weighting is used. Rates/ratios are subsequently calculated from the data expressed in absolute values (i.e. number of persons/households)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Monthly unemployment rates are calculated with different methods. Some indicators like 'duration of working life' or 'population in jobless households' have specific estimation methods too, documented in the respective ESMS pages."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Adjustment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Adjustments of data under the domain 'Employment and unemployment (Labour Force Survey)' depend on the sub-domain:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data under 'LFS main indicators' may be interpolated and breaks in series corrected to ensure correct behaviour of time series. Some integration with other data sources (National Accounts employment) is also done to ensure coherence. Details are given in the ESMS page for main indicators."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data under 'LFS series - detailed quarterly survey results', 'LFS series - detailed annual survey results', 'LFS series - specific topics' and 'LFS - ad-hoc modules' are not adjusted."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual results of quarterly variables are produced as simple averages of the quarterly results. Instead annual results of annual variables are derived directly."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

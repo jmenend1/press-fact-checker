@@ -1,0 +1,190 @@
+{
+ "id": "ine-epa-3t2024",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Encuesta de Población Activa (EPA). Tercer trimestre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/EPA3T24.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-07-01",
+  "end": "2024-09-30"
+ },
+ "published_at": "2024-10-25",
+ "retrieved_at": "2026-12-19T15:03:54.526938Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de ocupados aumentó en 138.300 personas respecto al trimestre anterior y se situó en 21.823.000. En términos desestacionalizados la tasa trimestral fue del 0,37%. El empleo creció en 376.600 personas en los 12 últimos meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El paro bajó en 1.200 personas, hasta 2.754.100. En términos desestacionalizados descendió un 2,39%. En los 12 últimos meses disminuyó en 140.400 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de paro fue del 11,21% este trimestre, siete centésimas menos que en el anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de activos subió en 137.100, hasta 24.577.100. En el último año se incrementó en 236.100 personas."
+    }
+   ]
+  },
+  {
+   "title": "Encuesta de Población Activa (EPA). Tercer trimestre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de ocupados aumentó en 138.300 personas en el tercer trimestre de 2024 y se situó en 21.823.000. La tasa de variación trimestral fue del 0,64%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sexo, el empleo creció este trimestre en 114.800 hombres y en 23.500 mujeres. Por nacionalidad, subió en 65.300 personas en los españoles –incluye doble nacionalidad– y se incrementó en 73.000 en los extranjeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sectores, la ocupación aumentó en los Servicios (152.700 más) y la Industria (23.400), prácticamente no varió en la Construcción (500 más) y bajó en la Agricultura (38.300 menos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El empleo a tiempo completo creció en 287.000 personas. El de tiempo parcial bajó en 148.700. Por su parte, el número de asalariados subió en 224.000 –los que tenían contrato indefinido aumentaron en 102.700 y los de contrato temporal en 121.300–. El número de trabajadores por cuenta propia disminuyó en 87.800 personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El empleo privado se incrementó este trimestre en 155.500 personas, hasta 18.282.200. El empleo público disminuyó en 17.100, hasta 3.540.800."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los 12 últimos meses el empleo aumentó en 376.600 personas, un 1,76%, (con incrementos de 164.600 hombres y 212.000 mujeres). Por sectores, el mayor crecimiento se dio en los Servicios (239.700 ocupados más)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El empleo a tiempo completo subió en 272.400 personas en los 12 últimos meses y el empleo a tiempo parcial en 104.100. Por su parte, el empleo indefinido aumentó en 524.200 personas, mientras que el temporal se redujo en 108.900."
+    }
+   ]
+  },
+  {
+   "title": "Desempleo y tasa de paro",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de parados bajó este trimestre en 1.200 personas, hasta 2.754.100. La variación trimestral del desempleo fue del -0,04%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de paro descendió siete centésimas y se situó en el 11,21%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sexo, el número de hombres en paro aumentó en 4.100 este trimestre, mientras que el de mujeres disminuyó en 5.300. La tasa de paro femenina bajó siete centésimas –hasta el 12,54%– y la masculina en seis centésimas –hasta el 10,02%–."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por nacionalidad, el paro subió entre los españoles –incluye doble nacionalidad– en 36.400 y disminuyó entre los extranjeros en 37.600."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El desempleo se incrementó este trimestre en la Agricultura (20.700 más) y se redujo en la Construcción (12.300 menos), la Industria (-6.900) y los Servicios (-3.600)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El paro descendió en 40.800 entre los que perdieron su empleo hace más de un año y aumentó 41.800 entre las personas que buscan su primer empleo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los 12 últimos meses la cifra total de desempleados se redujo en 140.400 personas (24.500 hombres y 116.000 mujeres menos). La variación anual fue del -4,85%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por sectores, el desempleo disminuyó en el último año en los Servicios (49.500 menos), la Industria (-16.900) y la Agricultura (-10.700). Y subió en la Construcción (15.400). Por su parte, el número de parados que ha perdido su empleo hace más de un año bajó en 69.400 y el de parados que buscan su primer empleo se redujo en 9.400."
+    }
+   ]
+  },
+  {
+   "title": "Población activa y tasa de actividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población activa creció en 137.100 personas en el tercer trimestre de 2024 y se situó en 24.577.100. El número de mujeres activas se incrementó en 18.200 y el de hombres en 118.900."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por nacionalidad, el número de activos aumentó en el trimestre en 101.700 entre los españoles y en 35.400 entre los extranjeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de actividad subió 14 centésimas, hasta el 59,04%. La de los españoles creció 16 centésimas, hasta el 57,42%, mientras que la de los extranjeros se redujo nueve centésimas, hasta el 69,33%. La diferencia entre ambas se debe, fundamentalmente, a la diferente estructura por edades."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, la población activa aumentó en 236.100 personas. La tasa de variación anual fue del 0,97%."
+    }
+   ]
+  },
+  {
+   "title": "Hogares",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los hogares con todos sus miembros activos en paro disminuyeron en 13.700, hasta 854.500. Por su parte, los que tenían a todos sus miembros activos ocupados crecieron en 32.100 y se situaron en 11.798.000."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En los 12 últimos meses el número de hogares con al menos un activo en los que todos los activos están en paro se redujo en 74.800, mientras que los que tienen a todos sus activos ocupados aumentó en 226.500."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas y datos provinciales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El mayor incremento de empleo este trimestre se dio en Cataluña (53.500 más). Y el mayor descenso en Comunitat Valenciana (-42.300)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos relativos, el mayor aumento trimestral se dio en Principado de Asturias (5,36%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En cuanto al paro, la mayor bajada se registró en Cataluña (-21.400). Y el mayor incremento en Comunidad de Madrid (47.000 más)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Illes Balears (6,17%) registró la tasa de paro más baja este trimestre. Andalucía (16,06%), la más elevada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A nivel provincial, se puede acceder a un resumen de resultados en este documento y a toda la información disponible desde este enlace."
+    }
+   ]
+  },
+  {
+   "title": "Series desestacionalizadas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación trimestral del empleo en términos desestacionalizados fue del 0,37%."
+    }
+   ]
+  },
+  {
+   "title": "Encuesta de Población Activa (EPA). Tercer trimestre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En cuanto a los resultados desestacionalizados de paro, se observó un descenso del 2,39%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El modelo de desestacionalización y las series de empleo y paro figuran en este enlace."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

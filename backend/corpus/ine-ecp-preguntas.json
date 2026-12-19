@@ -1,0 +1,183 @@
+{
+ "id": "ine-ecp-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística Continua de Población (ECP). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736177095&idp=1254735572981",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2002-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:42.071598Z",
+ "sections": [
+  {
+   "title": "¿Qué es la Estadística Continua de Población (ECP)?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística Continua de Población (ECP) es una operación del Instituto Nacional de Estadística (INE) que ofrece cifras trimestrales de:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en viviendas familiares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hogares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estimaciones trimestrales de migraciones exteriores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La ECP forma parte del nuevo sistema de producción estadística basado en registros administrativos, que permite generar información demográfica con mayor frecuencia, oportunidad y coherencia respecto a los métodos tradicionales basados en encuestas o censos decenales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Gracias a este enfoque, la ECP posibilita:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Medir la dinámica demográfica con mayor inmediatez, ofreciendo una visión actualizada y continua de la evolución poblacional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Observar cambios casi en tiempo real, incluyendo modificaciones en la estructura de la población y los hogares, así como de los movimientos migratorios recientes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Construir una serie histórica completa de la población residente en España, enlazando los distintos censos y proporcionando estimaciones provisionales a partir del último publicado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En conjunto, la ECP constituye un instrumento clave para el seguimiento trimestral de la evolución demográfica española dentro de un sistema estadístico moderno, basado en la explotación eficiente de registros administrativos."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se construye la ECP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Cada tipo de serie tiene un método de construcción:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en España:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos definitivos están compuestos por los censos de población y las estimaciones intercensales entre dos censos consecutivos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos provisionales se construyen aplicando, al último censo de población publicado, la evolución observada en las variaciones ocurridas en el padrón de habitantes. Los nacimientos y defunciones, procedentes del Registro Civil, pueden registrarse con cierto retraso en la base de datos padronal. Para corregir este efecto, se utilizan los datos de nacimientos y defunciones provisionales, recogidos respectivamente en las estadísticas Estimación del número de defunciones semanales y Estimación mensual de nacimientos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en viviendas familiares y hogares: esta información se obtiene del censo de viviendas. Para fechas posteriores a dicho censo, a la población residente se le aplican las proporciones observadas en el último censo de viviendas publicado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Migraciones exteriores: es una explotación directa de las variaciones padronales asociadas con movimientos migratorios."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué contiene cada serie de la ECP, y desde qué año está disponible?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Población residente en España: aunque la ECP se empezó a construir como una operación nueva a partir del Censo de Población y Viviendas de 2021, también recopila toda la información de población residente anterior: la correspondiente a censos anteriores, así como sus estimaciones intercensales. Por lo tanto, la serie de población residente comparable se inicia en dos momentos distintos, en función del detalle proporcionado por censos anteriores: 1971 o 2002."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde mayo de 2026 se proporciona también la población residente de los principales municipios y capitales de provincia a 1 de enero de cada año. Como no se hicieron estimaciones intercensales anteriores a 2021 a nivel municipal, esta serie comienza en 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en viviendas familiares: desde 2021, porque no se hicieron estimaciones intercensales anteriores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hogares: desde 2021, porque no se hicieron estimaciones intercensales anteriores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estimaciones trimestrales de migraciones exteriores: desde 2023, que es cuando se empezaron a construir."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué detalle territorial ofrece la ECP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La ECP ofrece información con el siguiente nivel de detalle territorial:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente: provincia e isla. Desde mayo de 2026 también proporciona la población a 1 de enero de los principales municipios y capitales de provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este enfoque permite combinar una cobertura regular y coherente a nivel provincial con una mayor resolución en aquellos municipios que concentran una parte significativa de la población o que tienen un papel administrativo relevante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población en viviendas familiares, hogares y migraciones exteriores: provincia."
+    }
+   ]
+  },
+  {
+   "title": "Aparte del detalle territorial, ¿qué otra información ofrece la ECP?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La ECP proporciona información trimestral detallada sobre diversos aspectos demográficos y migratorios de la población residente en España. En concreto, ofrece:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente total, desagregada por:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sexo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Edad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Nacionalidad (española / extranjera para datos provisionales)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "País de nacimiento (España / extranjero para datos provisionales)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en viviendas familiares, con la misma desagregación que la población total, lo que permite conocer la estructura y características demográficas de quienes viven en este tipo de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número total de hogares, clasificado según el tamaño del hogar, facilitando el análisis de la composición y evolución de los hogares en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Migraciones exteriores, con información trimestral para los principales países de nacionalidad y de nacimiento, lo que permite evaluar la coyuntura migratoria y su impacto en la evolución de la población."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

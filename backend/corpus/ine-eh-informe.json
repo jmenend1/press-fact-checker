@@ -1,0 +1,450 @@
+{
+ "id": "ine-eh-informe",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística sobre Ejecuciones Hipotecarias (EH). Informe metodológico",
+ "url": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30153",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2014-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-03-06",
+ "retrieved_at": "2026-12-19T15:04:48.356627Z",
+ "sections": [
+  {
+   "title": "3.1. Descripción de los datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El objetivo principal de la Estadística sobre Ejecuciones Hipotecarias es ofrecer trimestralmente el número de certificaciones de ejecuciones hipotecarias que se inician e inscriben en los Registros de la Propiedad, relativos a la totalidad de fincas rústicas y urbanas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Conviene destacar que no todos los procesos de ejecución de hipoteca iniciados terminan con el lanzamiento de sus propietarios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El lanzamiento es una diligencia específica de los juicios de desahucio, y consiste en desalojar físicamente a los ocupantes de una finca. Si el desalojo fuese voluntario, no sería necesario ejecutar el lanzamiento."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Cobertura por sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La cobertura de la estadística son las certificaciones por ejecución hipotecaria."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Conceptos y definiciones estadísticos",
+   "blocks": [
+    {
+     "kind": "definition",
+     "text": "Carácter de la vivienda: Para las viviendas cuyo titular es una persona física, se diferencia: - Vivienda principal en propiedad.- Cuando la vivienda es el domicilio habitual del propietario; que sea la residencia del propietario y la habite de manera efectiva y con carácter permanente. - Vivienda no principal en propiedad.- Cuando el propietario de la vivienda no tiene en ésta su domicilio habitual."
+    },
+    {
+     "kind": "definition",
+     "text": "Ejecución hipotecaria: Se denomina ejecución de hipoteca a un procedimiento ejecutivo a través del cual se ordena la venta de un bien inmueble, que estaba gravado con una hipoteca, por incumplimiento del deudor de las obligaciones garantizadas con la hipoteca. Se trata de un procedimiento reglado, mediante el cual se busca de forma transparente, normalmente mediante subasta pública, hacer efectivo el valor del bien inmueble para pagar las deudas incumplidas."
+    },
+    {
+     "kind": "definition",
+     "text": "Fecha de inscripción en el registro de la propiedad: Es la fecha en la que la operación de transmisión, de formalización de escritura de hipoteca o de inicio del procedimiento de ejecución, queda inscrita en el Registro de la Propiedad. Se considera como fecha de la inscripción para todos los efectos que ésta deba producir, la fecha del asiento de presentación, que deberá constar en la inscripción misma. La inscripción se hace en el Registro de la Propiedad en cuya circunscripción territorial radiquen los bienes objeto de la hipoteca o susceptibles de la transmisión de derechos. La fecha de inscripción no tiene por qué coincidir con la fecha de formalización de la Transmisión."
+    },
+    {
+     "kind": "definition",
+     "text": "Fincas rústicas: Se denomina una finca como rústica, cuando pertenece al campo o zona rural."
+    },
+    {
+     "kind": "definition",
+     "text": "Fincas urbanas: Se consideran fincas de naturaleza urbana cuando están ubicadas dentro de la ciudad o dentro de un terreno que se acondiciona para crear y desarrollar un núcleo urbano."
+    },
+    {
+     "kind": "definition",
+     "text": "Fincas urbanas diferentes a viviendas y solares: - Local comercial.- En este apartado se incluyen aquellos locales cuya actividad principal es la comercial. - Garajes.- Se incluyen los aparcamientos públicos o privados. También incluyen todos aquellos garajes privados dentro de un edificio de viviendas u otros fines, pero con escritura pública independiente. - Oficina.- Aquellos locales destinados a prestar servicios públicos, pero de uso no comercial. - Trastero.- Incluye aquellos locales con escritura independiente y uso no especificado en las otras rúbricas de locales, tanto los incluidos en el edificio de la vivienda del propietario, como los que estén en otro edificio. - Nave industrial.- Recoge cada uno de los espacios que se extienden entre muros para formar un fábrica, almacén u otra construcción de tipo industrial. Incluye las naves industriales ubicadas tanto en zona urbana como en zona rústica. - Edificio destinado a viviendas.- Son los edificios cuyo uso sea mayoritariamente destinado al uso de viviendas. No excluye que tenga garajes, trasteros o locales comerciales. - Otros edificios no determinados con anterioridad.- En esta clasificación se incluirá cualquier construcción distinta de la anterior de edificios de viviendas. Por ejemplo se emplea para colegios, hospitales, residencias, cines, hoteles, etc. - Aprovechamiento urbanístico.- Edificabilidad total del polígono, sector o unidad de actuación, una vez deducidos los metros cuadrados de construcción destinados a edificación dotacional de cesión obligatoria; se incluirán los aprovechamientos urbanísticos, cuando constituyan finca independiente."
+    },
+    {
+     "kind": "definition",
+     "text": "Hipoteca: Contrato mediante el cual se consigue un crédito con la garantía de un bien (mueble o inmueble), cuyo valor responde del riesgo del impago."
+    },
+    {
+     "kind": "definition",
+     "text": "Mes de referencia: Se toma como mes de referencia la fecha de inscripción en el Registro de la Propiedad por ser el momento en que se formaliza la operación de transmisión, o se inicia el procedimiento de ejecución hipotecaria."
+    },
+    {
+     "kind": "definition",
+     "text": "Naturaleza de la finca: Es la descripción de la finca pudiéndose diferenciar entre rústicas y urbanas."
+    },
+    {
+     "kind": "definition",
+     "text": "Persona física: Se define la persona física como todo individuo del género humano, susceptible de ser sujeto de derechos y obligaciones"
+    },
+    {
+     "kind": "definition",
+     "text": "Persona jurídica: Corporación, asociación o fundación de interés público y reconocida por la ley. No tiene existencia individual física. También lo es toda asociación de interés particular, ya sea civil o mercantil, a la que la ley concede personalidad propia independiente de la de sus asociados"
+    },
+    {
+     "kind": "definition",
+     "text": "Provincia: La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado. Cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica."
+    },
+    {
+     "kind": "definition",
+     "text": "Régimen de la vivienda: El régimen de la vivienda es el régimen de protección en las viviendas, es decir, si éstas son de precio libre o tienen algún régimen de protección oficial. - Vivienda de precio libre.- Si la vivienda no está sometida a ningún tipo de protección. - Vivienda sujeta a algún régimen de protección.- Si la vivienda está sometida a alguna protección oficial: VPO, Tipo VPO u Otro VPO."
+    },
+    {
+     "kind": "definition",
+     "text": "Registro de la propiedad: El Registro de la Propiedad es un Registro público que tiene por objeto la inscripción de bienes inmuebles, de su titularidad así como de todos los cambios y limitaciones que experimenten."
+    },
+    {
+     "kind": "definition",
+     "text": "Solares: Terreno no edificado.- Se refiere al suelo urbano sin edificar, sin prejuzgar su calificación urbanística."
+    },
+    {
+     "kind": "definition",
+     "text": "Titular hipotecario: El titular del préstamo hipotecario es la persona física o jurídica que asume la obligacion de devolver el dinero prestado y sus intereses. Normalmente coincide con el comprador del bien inmueble. Los titulares del bien susceptible de hipoteca o cuya hipoteca se ejecuta pueden ser, entre otras, personas físicas o personas jurídicas."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda de obra nueva: Cuando se trata de obra nueva, es decir, tiene menos de un año de antigüedad desde la finalización de la obra."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda libre: No está sometida a ningún tipo de construcción."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda nueva: Vivienda objeto de la primera transmisión en la escritura de compraventa, normalmente realizada por el promotor o constructor a favor del primer adquiriente."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda protegida: Está sometida a alguna protección oficial. Sólo se hace referencia a si está sujeta a régimen o no, sin hacer distinción del tipo de régimen."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda usada: Cuando no se trata de obra nueva, esto es, tiene más de un año de antigüedad desde la finalización de la obra."
+    },
+    {
+     "kind": "definition",
+     "text": "Viviendas: Es un recinto que está pensado para habitarlo y destinado a su uso por una o varias personas. Dentro de este apartado se diferencia el piso con anejos, el piso sin anejos, vivienda adosada/pareada y vivienda aislada. - Piso con anejos.- Se denomina anejo, aquel elemento que no se puede separar de la vivienda porque sirve para su uso, es decir, en este epígrafe se incluyen aquellas viviendas que además del piso, tienen también un garaje o/y un trastero, no destinado a vivienda y utilizable para otros usos, estando así contemplado en la Ley de división horizontal y constatado en la escritura pública de la vivienda. - Piso sin anejos.- Viviendas que no tienen ningún habitáculo dependiente de ellas. También incluye a los pisos, que teniendo anejos, éstos tengan escritura independiente. - Vivienda adosada o pareada.- Vivienda adosada es una vivienda única dentro de un edificio, estando unida a otros edificios por dos de sus paredes limítrofes. Puede ser de una o varias plantas, tener o no anejos, estar dentro de una parcela de terreno igual o mayor que el edificio. Se anotarán también en esta rúbrica las viviendas pareadas, son viviendas únicas dentro de un edificio, estando unidas a otros edificios por una de sus paredes limítrofes. Pueden ser de una o varias plantas, tener o no anejos, estar dentro de una parcela de terreno igual o mayor que el edificio. - Vivienda aislada.- Es una vivienda única dentro de un edificio, cuyas paredes limítrofes no están unidas a ningún otro edifico. Puede ser de una o varias plantas, tener o no anejos, estar dentro de una parcela de terreno igual o mayor que el edificio."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Unidad estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La unidad estadística es la hipoteca."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Población estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población estadística es la totalidad de certificaciones por ejecución hipotecaria que se inician e inscriben en los registros de la propiedad de todo el terrotorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Ambito geográfico",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El ámbito geográfico de esta estadística abarca todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Cobertura temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística tiene carácter trimestral."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Período base",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística se comienza a publicar en junio de 2014, con referencia a datos del primer trimestre de 2014."
+    }
+   ]
+  },
+  {
+   "title": "4.1. Unidad de medida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Número de las certificaciones de ejecuciones hipotecarias, sobre la totalidad de fincas rústicas y urbanas, que se inician e inscriben en los registros de la propiedad."
+    }
+   ]
+  },
+  {
+   "title": "5.1. Período de referencia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El período de referencia es el trimestre natural."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos referidos al periodo: Trimestral A: 2026 TRI: I"
+    }
+   ]
+  },
+  {
+   "title": "12.1. Necesidades del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Entre los usuarios de la estadística están:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ministerios y otros organismos públicos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Administraciones territoriales (comunidades autónomas, ayuntamientos...), para difusión de sus datos territoriales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Empresas e instituciones sin fines de lucro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Profesionales de la información para la elaboración de artículos periodísticos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada uno de estos usuarios tiene necesidades diferentes según el destino y utilidad de la información que precisan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las necesidades específicas de los usuarios que no se cubren con la información proporcionada por la estadística, son tenidas en cuenta siempre que se llevan a cabo peticiones a medida, y se incorpora a la estadística en la medida de lo posible cuando se actualiza la metodología."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Satisfacción del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No se tienen datos al respecto para este indicador."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Exhaustividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No existe reglamento que establezca las variables que debe proporcionar esta estadística; no obstante se trata en todo momento de proporcionar a los usuarios toda la información que necesitan, como se detalla en 13.2"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La estadística cumple las exigencias de información del Plan Estadístico Nacional en al apartado de información coyuntural para las estadísticas financieras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "R1=100%"
+    }
+   ]
+  },
+  {
+   "title": "13.1. Acuracidad global",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El procedimiento de recogida, control de cobertura, depuración de errores e imputación de la falta de respuesta, permite obtener un alto grado de fiabilidad de la estadística."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Errores de muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos de esta estadística se obtienen exhaustivamente de los Registros de la Propiedad, sin muestreo, por lo que no existen los errores asociados al muestreo."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Errores ajenos al muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Para corregir errores ajenos al muestreo, como la falta de respuesta, se llevan a cabo estimaciones por estratos. Se estratifica la información por estratos y provincias, imputando el valor del estrato, a aquella unidad que a fecha de cierre de los datos provisionales no ha enviado su información."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Se dispone también de información específica sobre la tasa de no respuesta que es inferior al 10%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A4=5,85%"
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparabilidad geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El procesamiento de esta estadística en todas sus fases es la misma para todo el territorio. De esta forma, los resultados son perfectamente comparables para cualquier desagregación geográfica."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparabilidad temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La continuidad en la metodología aplicada desde la implantación de la estadística permite su comparabilidad en el tiempo, por lo que todas las variables que se publican trimestralmente son comparables. La serie tiene una longitud de 49 periodos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "CC2=49"
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherencia - cruce de sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística sigue la misma tendencia que la Estadística Inmobiliaria elaborada por el Colegio de Registradores, en su apartado de Impagos Hipotecarios."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherencia - interna",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos tienen completa coherencia interna, ya que se basan en el mismo conjunto de microdatos y se calculan utilizando los mismos métodos de estimación. Las identidades aritméticas y contables en la producción de conjuntos de datos son observadas."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Revisión de datos - Política",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para algunas estadísticas, en las que los usuarios valoran especialmente la prontitud en disponer de datos, las estimaciones iníciales se publican bajo la expectativa de que se podrán revisar y actualizar cuando estén disponibles nuevos datos. Esto es característico de las estadísticas coyunturales, como las de carácter mensual o trimestral."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Revisión de datos - Práctica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Trimestralmente se difunden datos provisionales de la estadística, y cuando se revisan, se publican los datos definitivos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A6-MAR=126,17"
+    },
+    {
+     "kind": "paragraph",
+     "text": "A6-RMAR=1,59%"
+    },
+    {
+     "kind": "paragraph",
+     "text": "MAR y RMAR calculadas con la variable total de ejecuciones hipotecarias, en base a los datos provisionales/definitivos de los últimos 6 años (trimestres desde 2019T1 hasta 2024T4)."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Datos de origen",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Toda la información sobre los procesos de ejecución hipotecaria iniciados se obtiene a partir de la información contenida en los Registros de la Propiedad de todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frecuencia de la recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La recepción de los datos es mensual."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Colegio de Registradores remite los datos vía mail, en un fichero encriptado, a la Subdirección General de Tecnologías de la Información y de las Comunicaciones."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Validación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El fichero de datos remitido por el Colegio Oficial de Registradores de la Propiedad y Mercantiles de España (CORPME)se somete a programas de depuración y validación para subsanar posibles errores. En la primera fase de depuración se revisan los errores para rectificar o dejarlos como correctos. En los casos donde se tengan dudas se consulta al CORPME aquellos registros atípicos. Luego se pasa una segunda fase de depuración o chequeo de todo lo que se ha hecho en la primera fase. Antes de tabular para la publicación trimestral, se elabora una serie de informes de comprobación y evolución de las variables."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Compilación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En la primera fase de depuración, se lleva a cabo la detección y depuración de errores e inconsistencias en las variables de cada registro, así como la depuración e imputación de errores de contenido. En la segunda fase de depuración, se afianza todo lo llevado a cabo en la primera."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Ajuste",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se aplica ningún ajuste."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

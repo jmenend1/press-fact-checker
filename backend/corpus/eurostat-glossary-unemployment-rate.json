@@ -1,0 +1,47 @@
+{
+ "id": "eurostat-glossary-unemployment-rate",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Unemployment rate",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Unemployment_rate",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:51.370286Z",
+ "sections": [
+  {
+   "title": "Glossary. Unemployment rate",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "An unemployed person is defined by Eurostat, according to the guidelines of the International Labour Organization, as:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "someone aged 15 to 74;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "not employed during the reference week according to the definition of employed;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "currently available for work, i.e. available for paid employment or self-employment before the end of the 2 weeks following the reference week;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "actively seeking work, i.e. had either carried out activities in the four-week period ending with the reference week to seek paid employment or self-employment or found a job to start within a period of at most 3 months from the end of the reference week."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The unemployment rate is the number of people unemployed as a percentage of the labour force."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

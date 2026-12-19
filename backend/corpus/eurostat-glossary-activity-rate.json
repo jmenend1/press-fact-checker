@@ -1,0 +1,31 @@
+{
+ "id": "eurostat-glossary-activity-rate",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "Glossary. Activity rate",
+ "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Activity_rate",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "1983-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:52.768177Z",
+ "sections": [
+  {
+   "title": "Glossary. Activity rate",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Activity rate is the percentage of active persons in relation to the comparable total population."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The economically active population comprises employed and unemployed persons."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

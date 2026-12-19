@@ -1,0 +1,686 @@
+{
+ "id": "eurostat-prc-hpi",
+ "source": "Eurostat",
+ "type": "methodology",
+ "title": "House price and sales. Metadata",
+ "url": "https://ec.europa.eu/eurostat/cache/metadata/en/prc_hpi_esms.htm",
+ "license": "CC BY 4.0",
+ "language": "en",
+ "reference_period": {
+  "start": "2005-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-11-23",
+ "retrieved_at": "2026-12-19T15:04:50.415146Z",
+ "sections": [
+  {
+   "title": "3.1. Data description",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The House Price Index (HPI) measures inflation in the residential property market. The HPI captures price changes of all types of dwellings purchased by households (flats, detached houses, terraced houses, etc.). Only transacted dwellings are considered, self-build dwellings are excluded. The land component of the dwelling is included."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HPI is available for all European Union Member States (except Greece), the United Kingdom (only until the third quarter of 2020), Iceland, Norway and Switzerland. In addition to the individual country series, Eurostat produces indices for the euro area and for the European Union (EU). As from the first quarter of 2020 onwards, the EU HPI aggregate no longer includes the HPI from the United Kingdom."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The national HPIs are produced by National Statistical Offices (NSIs) and the European aggregates by Eurostat, by combining the national indices. The data released quarterly on Eurostat's website include the national and European price indices, rates of change and weights."
+    },
+    {
+     "kind": "paragraph",
+     "text": "From November 2026 onwards, Eurostat also publishes quarterly and annual house price indices for NUTS 3 regions and capital cities, provided by countries on a voluntary basis. These series complement the national HPI by providing additional information on house price developments at subnational level. Coverage is expected to expand over time as more data become available."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In order to provide a more comprehensive picture of the housing market, house sales indicators are also provided. Available house sales indicators refer to the total number and value of dwellings transacted at national level where the purchaser is a household. Eurostat publishes in its database a quarterly and annual house sales index, quarterly and annual rates of change as well as the number of transacted dwellings and their value in national currency."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Coverage - sector",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "ESA 2010 sector S. 14 (Household sector)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The household sector includes all individuals or groups of individuals irrespective of, in particular, the type of area in which they live, their position in the income distribution and their nationality status. This definition follows the national account concepts in the European System of Accounts (ESA 2010)."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Statistical concepts and definitions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HPI is based on market prices of dwellings. Non-marketed dwelling prices are ruled out from the scope of this indicator. Examples of the later include self-build dwellings, dwellings purchased by sitting tenants at discount prices, or dwellings transacted between family members. It encompasses all monetary dwelling transactions regardless of their type, whether through cash purchase or financed through a mortgage loan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HPI measures the price developments of all dwellings purchased by households, irrespective of the institutional sector from which they were bought or the purpose of the purchase. Thus, dwellings bought for purposes other than owner-occupancy, such as for rental (‘buy-to-let housing’), fall within the indicator's scope. The HPI includes all purchases of new and existing dwellings, including those of dwellings transacted between households."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The number and value of house sales cover dwellings transacted at national level where the purchaser is a household. Transactions between households are included. Transfers in dwellings due to donations and inheritances are excluded."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The house sales value reflects the prices paid by household buyers and include both the price of land and the price of the structure of the dwelling. The prices for new dwellings include VAT. Other costs related to the acquisition of the dwelling (e.g. notary fees, registration fees, real estate agency commission, bank fees) are excluded."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data are published with a break down for the total, newly built and existing in 12 tables (8 for house prices and 4 for house sales) as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual House price index (prc_hpi_a)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average index (2025 = 100, 2015 = 100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly House price index (prc_hpi_q)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly index (2025 = 100, 2015 = 100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Item Weights (prc_hpi_inw)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Country weights (prc_hpi_cow)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "For all EU and euro area aggregates"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual House price index by NUTS 3 region (prc_hpi_reg_a)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly House price index by NUTS 3 region (prc_hpi_reg_q)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual House price index by capital city (prc_hpi_cap_a)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly House price index by capital city (prc_hpi_cap_q)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "House sales – number and index - annual data (prc_hpi_hsna)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Number of transacted dwellings"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "House sales – number and index - quarterly data (prc_hpi_hsnq)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Number of transacted dwellings"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Percentage of each quarter in the year"
+    },
+    {
+     "kind": "paragraph",
+     "text": "House sales – value and index - annual data (prc_hpi_hsva)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Value in national currency"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual average rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "House sales – value and index - quarterly data (prc_hpi_hsvq)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Value in national currency"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly index (2025=100)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quarterly rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual rate of change"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Percentage of each quarter in the year"
+    }
+   ]
+  },
+  {
+   "title": "3.5. Statistical unit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The published data refers to transacted dwellings purchased at market prices by households in the corresponding geographical entity. All transacted dwellings are covered, regardless of which institutional sector they were bought from and of the purchase purpose."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Statistical population",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The target universe is all transacted dwellings purchased at market prices by households regardless of which institutional sector they were bought from and of the purchase purpose. These are all types of newly built and existing dwellings that are located on the economic territories of the countries and were the subject of monetary transactions."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Reference area",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Official Country groups:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "European Union (EU),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Euro area (EA),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Individual country series:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "EU Member States (except Greece),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "the United Kingdom (until the third quarter of 2020),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Iceland,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Norway,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Switzerland."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Coverage - Time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HPI data on EU and euro area aggregates start in 2005. At the country level the length of the time series is variable. The break-down per newly built and existing dwellings is available from 2010 onwards for all countries as well as for the EU and euro area aggregates."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The annual data on value of house sales starts for most countries in 2010. The annual data on the number of house sales and the quarterly data for the number and value of house sales start for most countries in 2015."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Base period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "HPI is an annually chain-linked Laspeyres-type price index which uses 2015 as the index reference period (2015=100). Index numbers based on 2010=100 are also available from Eurostat’s website. The indices for house sales have the year 2015 as the index reference period."
+    }
+   ]
+  },
+  {
+   "title": "4. Unit of measure",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Following units are disseminated:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Index (2025=100, 2015=100),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Percentage change on previous period (quarterly rates of change),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Percentage change on the same period of the previous year (annual rates of change),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Weights: expressed as a per mille share of the total,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Value of transacted dwellings in national currency,"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Number of transacted dwellings."
+    }
+   ]
+  },
+  {
+   "title": "5. Reference Period",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The national indices are compiled quarterly based on data for dwellings whose legal ownership was transferred from the seller to the buyer in the quarter of reference. The indices represent the whole calendar quarter."
+    }
+   ]
+  },
+  {
+   "title": "12.1. Relevance - User Needs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HPI has a variety of potential uses, namely:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "for assessing housing affordability over time;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a measure of specific price trends;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "for monetary policy and inflation targeting;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "for monitoring economic imbalances and financial stability purposes;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as input for national accounts purposes;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as input to economic forecasting and analysis;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as input for decision making in respect of the house market."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HPI is suited for cross-country comparisons of the evolution of house prices."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Relevance - User Satisfaction",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No information."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Completeness",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "All EU Member States (except Greece), Iceland, Norway, Switzerland and Türkiye produce and transmit HPIs. These countries provide indices for the total, existing and newly built dwellings, with the exception of Iceland (which does not cover purchases of newly built dwellings), and Switzerland (which only provides the overall index)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Annual indices and rates of change data for house sales values are available for 21 EU Member States, Norway, and the United Kingdom (up to 2019). Quarterly indices and rates of change data for the number and value of house sales are available for 16 EU Member States, Norway, and the United Kingdom (up to 2019)."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Accuracy - overall",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The accuracy of source data is monitored by assessing the methodological soundness of price and weight sources and the adherence to the methodological recommendations. There is a variety of data sources both for weights and prices (administrative data, bank (mortgage) data, construction companies, real estate agents, National Accounts data, Construction Statistics, etc.)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The data collection depends on the data sources used across Member States. In most cases, the whole universe of transactions is used (e.g. administrative data). In a few cases, surveys are used. The type of survey and the price collection methods are designed to ensure sufficient coverage and timeliness."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A potential source of bias can be related to the price concept used. The HPI produced by Member States, Iceland, Norway, and Switzerland generally use transactions prices. This is in line with the objective of the indicator, which is to measure changes in the transaction prices of dwellings purchased by households. Nonetheless, even transaction prices (as recorded in administrative registers, for instance) may, in some cases, be subject to bias (underreporting). The NSIs assess the possibility of this bias, and when it is identified, corrective measures are implemented (for example, with the use of multiple data sources, expert judgement, etc.)."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "In cases where samples are used, the HPIs are statistical estimates subject to sampling errors because they are based on a sample of transactions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The NSIs which are responsible for the compilation of national results do not generally produce numerical estimates of HPI sampling errors because they are difficult to quantify. Nonetheless, the NSIs are reducing the sampling errors by using a sample of transactions that is as large as possible, given data and resource constraints."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Non-sampling error",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "For the HPI non-sampling errors are generally not quantified. Eurostat and the NSIs try to reduce non-sampling errors through the introduction of methodological improvements and the development of data processing systems."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparability - geographical",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The harmonised national HPI series released by Eurostat are suitable for cross-country comparisons."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The regional and capital city indices provided through the voluntary collection reflect national compilation practices and may differ in coverage and methodology from the harmonised national HPI. At this stage, their comparability across countries and their consistency with the corresponding national HPI may therefore vary. These series should be interpreted taking into account the methodological information provided by the reporting countries."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparability - over time",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The HPI data are considered comparable over time. Nonetheless, because of several improvements in methodology, some breaks in time series exist. In such cases, if basic data allowed, back calculations were performed, and historical series were revised. If basic data did not allow, the year or the quarter when the break in the time series took place is marked with a (b) flag."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For the regional and capital city indices provided on a voluntary basis, comparability over time may also be affected by changes in geographical coverage or national compilation practices. Relevant information should be consulted in the accompanying country metadata."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherence - cross domain",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "There is only one set of HPI available."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherence - internal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "HPI data are internally coherent. Higher level aggregations are derived from detailed indices according to well-defined procedures."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Data revision - policy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "To further specify the general Eurostat revision policy, the following has been established for the HPI."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HPI series are revisable under the terms set in articles 27 to 29 of Commission Implementing Regulation (EU) 2023/1470, of 17 July 2023. The published HPI data may be revised due to mistakes, to the revision of provisional data, and other reasons (e.g. improved and new data sources)."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Data revision - practice",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The revision calendar for the domain is aligned to the Eurostat release calendar for the quarterly HPI."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reported errors related to countries or European aggregates are assessed for seriousness to determine whether they should trigger a correction of already disseminated data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reported errors that are deemed to be significant (visible by more than 1 percentage point in the annual rate of change) are corrected in the disseminated data as soon as the correct data have been validated. Corrections for other errors are carried out in connection with the regular scheduled data dissemination."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data may be published even if, for certain countries, they are missing or flagged as provisional or of low reliability. They are replaced with final data once transmitted and validated (with the publication of next reference period). Aggregates and components are revised at the same time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most recent quarterly HPI are often revised. Revisions do not exceed the last 4 quarters."
+    },
+    {
+     "kind": "paragraph",
+     "text": "New data are only used to update disseminated data if provided according to the provision schedule set by Eurostat, or in the case of reported errors."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Country revisions due to changes in methodology or data sources are detailed in the methodology part of the housing price statistics section of the Eurostat website."
+    },
+    {
+     "kind": "paragraph",
+     "text": "House sales values and numbers can be revised by some countries up to the last 8 quarters."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Source data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data collection is carried out by the NSIs. Data sources for prices are mainly administrative (e.g. land register, tax administration database). In some cases, bank (mortgage) data, construction companies, and real estate agents’ data are used. Weights are usually compiled from the same administrative data sources used for prices. In a few cases, national accounts data, Construction Statistics, or other sources are used."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frequency of data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Quarterly for indices and annual for weights."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Data collection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The data collection methods are chosen by the NSIs, depending on access to data, exhaustiveness, data quality, cost, variables available, timeliness and other relevant considerations."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Data validation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Data validation is done by the NSIs. Additional quality checks are also carried out by Eurostat."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Data compilation",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The NSIs obtain the HPI sub-indices in one of the following ways:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as an aggregation of stratum indices calculated either as hedonic indices or indices based on a method that replicates the matched model approach;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as hedonic indices or indices based on a method that replicates the matched model approach;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "as a stratified median or mean index."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The applied compilation methods aim to produce price indices that are unaffected by quality differences between transacted dwellings in the comparison and reference periods."
+    },
+    {
+     "kind": "paragraph",
+     "text": "National HPIs are compiled as weighted averages of the HPI sub-indices. Weights are representative of the year t-1 and based on data on household expenditure on transacted dwellings that belong to the target universe of the HPI. They are adjusted to reflect the prices of the price reference period (the last quarter of the previous year)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Eurostat applies the following rounding procedure before disseminating data provided by countries:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Step 1: Quarterly index: 1 rounding step: quarterly index provided by countries are rounded on 2 decimals (except for CZ, DE and IT: 1 decimal);"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Step 2: Annual average index: 2 rounding steps: the quarterly index provided by countries are rounded (see step 1 above) and then used to calculate the annual average index which are then rounded again on 2 decimals;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Step 3: Percentage change: 2 rounding steps: the quarterly index provided by countries are rounded (see step 1 above) and then used to calculate the quarterly or annual percentage change which are then rounded on 1 decimal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most countries apply the same rounding steps and use the same number of decimals in their national publications. Nevertheless, some countries may apply different rounding approaches that may lead in some cases to a difference of +/-0.01 in indices or +/-0.1 in rates of change expressed in percentage."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The HPI aggregates for the euro area and the EU are calculated by Eurostat using the national HPIs provided by the Member States. The calculation procedure is as follows:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Price changes since the fourth quarter of the previous year are derived from national HPIs;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The weighted average of these price changes is computed using country weights and sub-indices concerned. A country weight is its share in the total GDP of the country group at market prices (based on PPS). The country weights are price-updated to prices of the fourth quarter of the previous year;"
+    },
+    {
+     "kind": "paragraph",
+     "text": "The price change of the country group since the fourth quarter of the previous year is chain-linked to the index of fourth quarter of the previous year in order to provide a series with a common reference period."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Adjustment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most countries do not apply to the HPI data any adjustments other than quality adjustments. The exception is Ireland and Norway. In the case of Ireland, the elementary indices are smoothed using double-exponential Holt-Winters method. Norway provides seasonally adjusted figures for regions, dwelling types and for the total index."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

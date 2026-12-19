@@ -1,0 +1,577 @@
+{
+ "id": "ine-ipv-informe",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Índice de Precios de Vivienda (IPV). Informe metodológico",
+ "url": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30457",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2007-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-06-08",
+ "retrieved_at": "2026-12-19T15:04:42.274697Z",
+ "sections": [
+  {
+   "title": "3.1. Descripción de los datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Vivienda (IPV) tiene como objetivo medir la evolución del precio de compraventa de las viviendas libres adquiridas por los hogares residentes y no residentes en España."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Cobertura por sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV cubre todas las transacciones de viviendas adquiridas por hogares particulares, residentes y no residentes, dentro del territorio económico. Así, quedan fuera del ámbito de este indicador las viviendas adquiridas por personas jurídicas o entidades financieras."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Conceptos y definiciones estadísticos",
+   "blocks": [
+    {
+     "kind": "definition",
+     "text": "Ajuste por cambio de calidad y composición en las viviendas: Ajuste realizado en los precios de escrituración para eliminar los cambios en la composición y calidad de las viviendas transmitidas entre un periodo y otro."
+    },
+    {
+     "kind": "definition",
+     "text": "Índice agregado: Media aritmética ponderada de índices elementales."
+    },
+    {
+     "kind": "definition",
+     "text": "Índice elemental por tipología de vivienda: Cociente entre el precio estimado en el trimestre corriente y el precio estimado en el cuarto trimestre del año anterior, para cada tipología multiplicado por 100."
+    },
+    {
+     "kind": "definition",
+     "text": "Interacción: Interacción: Variable explicativa del modelo de regresión, obtenida como combinación de otras variables explicativas (efectos principales) del modelo."
+    },
+    {
+     "kind": "definition",
+     "text": "Periodo de referencia del índice o periodo base: Periodo para el cual la media de los índices es igual a 100, en el IPV es el año 2015 (2015=100). Con la fórmula de cálculo empleada para el IPV (Laspeyres encadenado) el periodo de referencia de los precios varía cada año y es el último trimestre del año inmediatamente anterior al considerado."
+    },
+    {
+     "kind": "definition",
+     "text": "Ponderación de un producto o agregado: La ponderación de un producto o agregado es la importancia que tiene con respecto al resto de productos o agregados que componen la cesta en función del gasto/ingreso"
+    },
+    {
+     "kind": "definition",
+     "text": "Precios de viviendas: Los precios considerados para el cálculo del IPV son precios de escrituración de la vivienda, sin impuestos."
+    },
+    {
+     "kind": "definition",
+     "text": "Repercusión: La repercusión de un producto o agregación mide cuánto variaría el índice general si únicamente variase el precio de dicho producto o agregación (es decir, si los demás mantuviesen el mismo precio)."
+    },
+    {
+     "kind": "definition",
+     "text": "Variaciones: Muestra la evolución de una variable entre dos periodos de tiempo."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda de segunda mano: Vivienda objeto de segunda y sucesivas transmisiones en la escritura de compraventa."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda nueva: Vivienda objeto de la primera transmisión en la escritura de compraventa, normalmente realizada por el promotor o constructor a favor del primer adquiriente."
+    },
+    {
+     "kind": "definition",
+     "text": "Viviendas adquiridas por los hogares dentro de territorio económico: Se incluye todo tipo de viviendas, tanto nuevas como de segunda mano, pisos o viviendas unifamiliares, e independientemente del modo de pago. Siguiendo criterios del Índice de Precios de Consumo Armonizado (IPCA), se excluyen las viviendas de protección oficial por ser de acceso restringido a una parte de la población."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Unidad estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV estudia la evolución de los precios de las viviendas adquiridas por los hogares dentro del territorio económico español."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Población estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Todos los hogares que adquieren una vivienda dentro del territorio español, tanto residentes como no residentes."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Ambito geográfico",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El ámbito geográfico lo constituye todo el territorio nacional (las 52 provincias)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados están disponibles a nivel nacional y por comunidad autónoma."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Cobertura temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La encuesta se lleva a cabo con carácter trimestral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las series de índices comienzan en el primer trimestre de 2007."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Período base",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Periodo de referencia del índice o periodo base"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El periodo de referencia del índice o periodo base es el año 2025 (2025=100)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Periodo de referencia de los precios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es el periodo con cuyos precios se comparan los precios corrientes, es decir, el periodo utilizado para el cálculo de los índices elementales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con la fórmula de cálculo empleada para el IPV (Laspeyres encadenado) el periodo de referencia de los precios varía cada año y es el último trimestre del año inmediatamente anterior al considerado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Periodo de referencia de las ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es el período al que se refieren los gastos que se utilizan en el cálculo de las ponderaciones del índice. Las ponderaciones se dice que son híbridas cuando las cantidades de un período se valoran a los precios de otro periodo, en este caso el período de referencia de las ponderaciones es el período al que se refieren las cantidades."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ponderaciones se actualizan anualmente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el contexto IPV, el período de referencia de las ponderaciones es el formado por los dos años naturales anteriores. Las cantidades obtenidas con la información de los dos años se valoran a los precios del cuarto trimestre del último año disponible."
+    }
+   ]
+  },
+  {
+   "title": "4.1. Unidad de medida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las series publicadas en el INE tienen las siguientes unidades de medida:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Índices: sin unidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Variaciones de precios trimestrales, en lo que va de año y anuales: tanto por cien."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ponderaciones: tanto por cien."
+    }
+   ]
+  },
+  {
+   "title": "5.1. Período de referencia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El periodo de referencia de los datos es el trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos referidos al periodo: Trimestral A: 2026 TRI: I"
+    }
+   ]
+  },
+  {
+   "title": "12.1. Necesidades del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los principales usuarios del IPV son el Banco de España, el Ministerio de Economía, otras administraciones públicas, empresas e instituciones financieras, analistas económicos y universidades."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El IPV se utiliza para medir la evolución del precio de compraventa de vivienda a lo largo del tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo la demanda de información más detallada, a partir de 2010 se comenzaron a publicar índices por tipo de vivienda (nueva y de segunda mano) por comunidad autónoma. Hasta entonces sólo se publicaban datos regionales para el total de viviendas."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Satisfacción del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    }
+   ]
+  },
+  {
+   "title": "12.3. Exhaustividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se elaboran índices para vivienda nueva y de segunda mano y para el total de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de resultados estadísticos obligatorios disponibles para el IPV, es R1=100%."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Acuracidad global",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El uso de datos administrativos para el cálculo del IPV permite obtener un alto grado de precisión y fiablidad de la estadística."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para la publicación se cuenta prácticamente con la totalidad de las compraventas de viviendas realizadas en el trimestre. Además, en el proceso de producción del índice se llevan a cabo distintas acciones para controlar la calidad de los datos y de los resultados, tales como depuración de errores, imputación de valores perdidos y análisis de observaciones atípicas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, el IPV hace especial hincapié en el ajuste por los cambios que se producen en la composición y calidad de las viviendas que forman parte del cálculo del índice, de un trimestre al siguiente. Para ello, emplea un modelo econométrico, lo que confiere a esta estadística un carácter diferenciador frente a las que se elaboran desde el sector público hasta ahora."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Errores de muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Dado que la estadística obtiene la información de un registro, no por muestreo, este concepto no es aplicable."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Errores ajenos al muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En todo el proceso estadístico se lleva a cabo un control de los errores ajenos al muestreo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los ficheros de datos para el cálculo del IPV disponen de alrededor del 95% de las escrituraciones realizadas en el trimestre de referencia. Por tanto, la tasa de no respuesta por unidad en 2025 es A4=5% aproximadamente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por otra parte, se han desarrollado aplicaciones para detectar y reducir los posibles errores incluidos en los registros y estimar la posible falta de información en algunas variables."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de imputación es A7=0,20%."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparabilidad geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos del IPV son totalmente comparables entre regiones puesto que el método de cálculo de esta estadística en todas sus fases es la misma para todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparabilidad temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos del IPV son totalmente comparables a lo largo del tiempo desde el comienzo de las series (primer trimestre de 2007)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A febrero de 2026, la longitud de las series de datos comparables es CC2=76 trimestres."
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherencia - cruce de sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Son muchas las estadísticas existentes en la actualidad que ofrecen información sobre el precio de la vivienda en España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En particular, desde el sector público, la estadística sobre Precios de la Vivienda que publica el Ministerio de Fomento persigue un objetivo distinto al del IPV como es el de proporcionar precios medios. Para ello, utiliza otra fuente de información (valores de tasación de las viviendas proporcionados por ATASA) y emplea otra metodología de cálculo (no realiza ajuste de calidad)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados de ambas encuestas, aunque muestran tendencias similares, no son los mismos ya que tienen objetivos, fuentes de datos y metodologías diferentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, el IPV es coherente con el índice de precios de vivienda armonizado (HPI), elaborado también por el INE, y enviado a Eurostat para el cálculo de un indicador de precios de vivienda de la Unión Monetaria y Europea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No obstante, como el HPI está concebido con el propósito de tener una medida armonizada de la evolución de los precios de vivienda, presenta algunas diferencias metodológicas con el IPV:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- El índice de precios de vivienda nueva en el HPI incluye el IVA, mientras que el IPV no lo incluye."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Las ponderaciones del HPI se calculan con la información de ventas de vivienda relativa al último año, y para el cálculo de los pesos en el IPV se utilizan dos años de información."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherencia - interna",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los IPV son internamente coherentes. Las agregaciones se realizan desde el nivel más bajo de información hasta el más alto, tanto geográfico como funcional."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Revisión de datos - Política",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos del IPV son definitivos desde la primera vez que se publican y, por tanto, no están sujetos a revisión."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Datos de origen",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La fuente de información utilizada para el cálculo del IPV es el registro de notarios, que contiene entre otros datos los precios oficiales de todas las compraventas que han tenido lugar en el territorio español. Ésta es la mejor fuente teniendo en cuenta los criterios de disponibilidad, puntualidad, cobertura y contenido de la información."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La base de datos de los notarios, además del precio de transmisión de la vivienda, contiene información detallada sobre la calidad de la misma: localización exacta, tamaño, tipo de vivienda, etc."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frecuencia de la recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Consejo General del Notariado a través de la Agencia de Certificación Notarial (ANCERT) envía periódicamente al INE información sobre las transmisiones de viviendas realizadas. Mensualmente se reciben los datos sobre las transmisiones relativas a los cuatro meses anteriores. En cada envío se actualizan los ficheros mensuales anteriores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para el cálculo del IPV se utilizan los ficheros de datos recibidos aproximadamente mes y medio después del periodo de referencia del índice, que contienen alrededor del 95% de las transacciones de viviendas efectuadas en el trimestre."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos se reciben por e-mail en formato electrónico."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Validación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El proceso de validación de datos se centra fundamentalmente en las variables relativas al tamaño de la vivienda y su localización (características más relevantes en el precio del inmueble). En este proceso se realizan las siguientes tareas básicas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estudio y corrección de inconsistencias geográficas (código postal no perteneciente al municipio). Estos errores se detectan automáticamente y se resuelven uno a uno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Control de valores extremos. La mayoría de las observaciones atípicas se detectan a través de los residuos del modelo de regresión. Se trata por tanto de un procedimiento objetivo donde se analizan conjuntamente todas las variables explicativas para determinar si una observación es atípica o no. No obstante, antes de aplicar el modelo de regresión se lleva a cabo un análisis básico de valores extremos, en la superficie y el precio. Se consulta la información catastral de las viviendas con superficie fuera de los límites establecidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Imputación de variables. La información recibida es completa; no obstante, en algunas observaciones donde se han detectado errores en las variables: municipio, código postal, superficie o tipo de vivienda, se imputan los valores correctos. ."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Compilación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPV es un índice de Laspeyres encadenado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Cálculo de índices"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En primer lugar se calculan los índices elementales como el cociente de precios estimados (por el modelo de regresión) para cada tipología de vivienda del trimestre de referencia entre los del último trimestre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Posteriormente, los índices elementales se agregan utilizando una media aritmética ponderada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ponderaciones de cada tipología de vivienda representan el gasto en la compra de ese tipo de vivienda respecto al gasto total en compra de vivienda, en el periodo de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Debido al dinamismo del mercado inmobiliario, el IPV actualiza anualmente el conjunto de tipologías de viviendas y sus ponderaciones para representar la situación del mercado lo más fielmente posible."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ponderaciones anuales se obtienen utilizando cantidades de viviendas vendidas en los dos años naturales anteriores valoradas a precios estimados en el cuarto trimestre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ajuste de calidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El objetivo del IPV es medir la evolución \"pura\" de los precios de transacción de vivienda, por lo que los precios observados deben ser ajustados para excluir los cambios en la composición y calidad de las viviendas transmitidas de un periodo a otro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El método que emplea el IPV para ajustar la calidad combina la estratificación con un modelo de regresión. Éste último permite definir los estratos o tipologías de viviendas de forma más detallada y mejorar considerablemente el ajuste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El modelo econométrico incluye como variables explicativas del precio de la vivienda las principales características de la misma así como su ubicación. Para obtener alguna de estas características (grupos de provincias, municipios y códigos postales) se utiliza información de otras fuentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las variables que se incluyen en el modelo son las siguientes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tipo de vivienda (piso/unifamiliar)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Nueva/segunda mano"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Garaje (s/n)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Trastero (s/n)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Cooperativa (s/n)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Superficie (10 intervalos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Planta (6 categorías)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Cluster de provincias (6 grupos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tamaño municipio (4 clases)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Turístico (4 categorías)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Tipo de entorno (14 tipos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Adquiriente europeo en provincia turística (s/n)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, el modelo incluye algunas de las interacciones dobles más importantes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada trimestre se obtiene una estimación de los parámetros del modelo; éstos representan los precios implícitos de las características, por tanto, el método aplicado consiste en estimar cada trimestre los precios de todas las tipologías de vivienda incluidas en el cálculo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos precios estimados son los que se utilizan para el cálculo de los índices elementales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada año el modelo es objeto de revisión; es posible incorporar nuevas variables así como actualizar aquellas que se crean a partir de otras fuentes, con la última información disponible."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Ajuste",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se han realizado ajustes"
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

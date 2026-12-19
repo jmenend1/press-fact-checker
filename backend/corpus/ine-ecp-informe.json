@@ -1,0 +1,530 @@
+{
+ "id": "ine-ecp-informe",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística Continua de Población (ECP). Informe metodológico",
+ "url": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30282",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2002-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2026-05-07",
+ "retrieved_at": "2026-12-19T15:04:41.879550Z",
+ "sections": [
+  {
+   "title": "3.1. Descripción de los datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística Continua de Población contiene:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- La población residente en España, total y en viviendas familiares, en cada comunidad autónoma, en cada provincia y en cada isla, desagregadas según características demográficas básicas. Además, a partir de 2026 en la publicación de mayo se publican datos a 1 de enero para los principales municipios y capitales de provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- El número de hogares en que reside la población en viviendas familiares según tamaño (número de miembros de hogar), en cada provincia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos datos son empleados como cifras poblacionales de referencia en todas las operaciones estadísticas del INE (encuestas, Contabilidad Nacional, indicadores, etc.) y son las transmitidas a nivel internacional como datos oficiales de población de España a todos los efectos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para la población residente se ofrecen resultados desde 2021, enlazando con los resultados de los sucesivos censos de población elaborados en España hacia atrás, desde 1971 o 2002, según la serie considerada. Todo ello configura la serie histórica de cifras de población de España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las series de población en viviendas familiares y hogares comenzarán con datos desde 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Adicionalmente, esta estadística ofrece información para explicar en parte el cambio poblacional en cada trimestre. Se trata de los movimientos migratorios exteriores (con el extranjero) para las principales nacionalidades o países de nacimiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Serán unos movimientos iniciales de partida, pues consisten solo en un recuento de algunos tipos de variaciones de alta y baja en el Padrón continuo. Estos resultados, al ser producidos de forma casi inmediata, deben ser considerados como resultados parciales, que permitirán ver la evolución, más que los valores absolutos, de los flujos de cada trimestre. Se proporcionarán desde 2023, con el comienzo de la estadística."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos flujos migratorios no pretenden ser unos resultados provisionales de los flujos migratorios definitivos que se proporcionarán a final de año en la Estadística de Migraciones y Cambios de Residencia (EMCR), puesto que en el momento de obtener la ECP no dispondremos de la información censal, necesaria para ajustar los flujos migratorios de la EMCR."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Cobertura por sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Demografía y población"
+    }
+   ]
+  },
+  {
+   "title": "3.4. Conceptos y definiciones estadísticos",
+   "blocks": [
+    {
+     "kind": "definition",
+     "text": "Edad: La edad en años cumplidos se refiere al número de aniversarios del nacimiento transcurridos en la fecha de referencia, es decir, a la edad en el último cumpleaños."
+    },
+    {
+     "kind": "definition",
+     "text": "Hogar según criterio de residencia: Grupo humano formado por una o varias personas que residen habitualmente en una vivienda familiar todo el año o la mayor parte del mismo, no teniendo por qué existir necesariamente vínculos familiares entre los miembros del grupo."
+    },
+    {
+     "kind": "definition",
+     "text": "Lugar de nacimiento: Lugar en que ha nacido una persona, es decir, el lugar de residencia habitual de la madre en el momento del nacimiento, determinado en la fecha de la recogida de datos."
+    },
+    {
+     "kind": "definition",
+     "text": "Nacionalidad: Vínculo jurídico particular entre un individuo y su Estado, adquirido mediante nacimiento, naturalización, declaración, opción, matrimonio y otras fórmulas acordes con la legislación nacional."
+    },
+    {
+     "kind": "definition",
+     "text": "Población residente: Se define como población residente en un determinado ámbito geográfico a aquellas personas que en la fecha de referencia tienen establecida su residencia habitual en el mismo."
+    },
+    {
+     "kind": "definition",
+     "text": "Residencia habitual: Lugar donde una persona normalmente pasa los periodos diarios de descanso, sin tener en cuenta las ausencias temporales por viajes de ocio, vacaciones, visitas a familiares y amigos, negocios, tratamiento médico o peregrinación religiosa. No obstante, se ha de puntualizar que sólo se considerarán residentes habituales en una circunscripción territorial: - Aquellos que, según la definición anterior, hubieran residido habitualmente en la misma por un periodo continuado de al menos doce meses. - Aquellos que, según la definición anterior, hubieran establecido su residencia habitual en la misma hace menos de doce meses pero tuvieran intención de permanecer en ella al menos un año. Cuando no se puedan determinar las circunstancias anteriores, se entenderá por \"residencia habitual\" el lugar de residencia registrada."
+    },
+    {
+     "kind": "definition",
+     "text": "Sexo: El sexo se refiere al sexo biológico de la persona. Según la OMS, el \"sexo\" hace referencia a las características biológicas y fisiológicas que definen a hombres y mujeres, mientras que el \"género\" se refiere a los roles, conductas, actividades y atributos construidos socialmente que una cultura determinada considera apropiados para hombres y mujeres. De acuerdo con esta descripción, la OMS considera que \"hombre\" y \"mujer\" son categorías de sexo, mientras que \"masculino\" y \"femenino\" son categorías de género."
+    },
+    {
+     "kind": "definition",
+     "text": "Tamaño del hogar: Número de miembros del hogar"
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda familiar: Vivienda destinada a ser habitada por una o varias personas que no constituyen un colectivo, independientemente de los vínculos existentes entre ellas."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Unidad estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Personas y hogares."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Población estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Hay varios tipos de poblaciones estadísticas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población residente en España"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Población residente en viviendas familiares (en España); es un subconjunto de la población anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Hogares: hogares en los que viven la población residente en viviendas familiares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Adicionalmente se pueden considerar las migraciones exteriores como un subconjunto de la población residente en España: las emigraciones tendrían como población estadística al conjunto de personas que residen habitualmente en España y emigran al exterior y, análogamente, las inmigraciones tendrían como población estadística al conjunto de personas que, procedentes del extranjero, pasan establecer su residencia habitual en España."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Ambito geográfico",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística cubre el conjunto del territorio nacional, y se difunde para el total nacional, para cada una de las comunidades y ciudades autónomas y para las provincias. Se desagregará también por islas (en las provincias insulares) y principales municipios y capitales de provincia para las series de población."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Cobertura temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "1- Población residente:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde el 1 de enero de 2002 (para algunas series desde 1971)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hasta el 1 de enero de 2021 coincidían con la antigua serie Cifras de Población, que coindice a su vez a 1 de enero de 2021 con el censo de 2021. Desde entonces, los datos corresponden a la nueva metodología propia de la Estadística Continua de Población (ECP), aunque esta abarca toda la serie poblacional anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2- Población residente en viviendas familiares y número de hogares: desde 2021, enlazando a 1 de enero de 2021 con los datos del censo 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3- Migraciones: desde 2023."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Período base",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "1 de enero de 2021"
+    }
+   ]
+  },
+  {
+   "title": "4.1. Unidad de medida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Número de personas y número de hogares."
+    }
+   ]
+  },
+  {
+   "title": "5.1. Período de referencia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Datos referidos al periodo: Trimestral A: 2023 TRI: I"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además de los últimos datos publicados, referidos a un nuevo trimestre, se ofrecen datos de toda la serie con una doble periodicidad:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Dos veces al año: los datos de población residentes estarán referidos a 1 de enero y 1 de julio de cada año, a partir de 2002 (para algunas series desde 1971), que coinciden con la antigua serie Cifras de Población, y que contiene los censos de población decenales hasta 2021, así como las estimaciones intercensales de población entre dos censos consecutivos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Cuatro veces al año: los datos de población residente y el resto de series estarán referidos a 1 de enero, 1 de abril, 1 de julio y 1 de octubre a partir de 2021, ya empezando la nueva metodología propiamente dicha de la Estadística Continua de Población (ECP) a partir de abril de 2021."
+    }
+   ]
+  },
+  {
+   "title": "12.1. Necesidades del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Estos datos conforman, junto a las cifras de los sucesivos censos de población elaborados en España y de las estimaciones intercensales de población que enlazan a las mismas, la serie de población residente de España, en cada comunidad autónoma, en cada provincia y/o en cada isla. El primer usuario de los mismos es el propio sistema estadístico nacional: en particular, son empleados por el INE como cifras de referencia en todos sus productos estadísticos (encuestas, Contabilidad Nacional, indicadores, etc.). Están además a disposición de todos los usuarios que requieran analizar la evolución demográfica del país o ser utilizados, a su vez, en la producción o análisis de otro tipo de información estadística. Además, tales cifras son las empleadas por los organismos internacionales como población oficial de España a todos los efectos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Existe información geográfica más detallada, así como relativa a otras variables, para las poblaciones a 1 de enero, coincidentes con los censos de población, en la sección de la web del INE dedicada a ellos."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Satisfacción del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    }
+   ]
+  },
+  {
+   "title": "12.3. Exhaustividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Esta operación proporciona toda la información requerida por el Reglamento 1260/2013 del Parlamento Europeo y del Consejo Europeo sobre estadísticas demográficas europeas relativo a las cifras de población residente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de resultados obligatorios disponibles es, por tanto, del 100% (R1=100%)."
+    }
+   ]
+  },
+  {
+   "title": "13.1. Acuracidad global",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se dispone de medidas de la acuracidad de los resultados de esta operación. No obstante, esta operación se elabora a partir de la información proporcionada los datos administrativos del Padrón municipal y por otras estadísticas ya elaboradas, como los censos de población y las estadísticas relativas a nacimientos y defunciones, por lo que la acuracidad de sus resultados depende de la de las fuentes de información empleadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al ser la Estadística Continua de Población una operación basada en fuentes administrativas, no se presentan errores de muestreo. Los errores ajenos al muestreo pueden provenir tanto de las fuentes empleadas como del propio tratamiento de la información en esta operación, como cierto retraso en la llegada de los datos, sobre todo para las estimaciones provisionales. La medida directa de la acuracidad en este caso no se considera posible. El principal instrumento para analizar la acuracidad es el análisis de las revisiones. Las revisiones muestran el grado de proximidad entre sucesivos estimadores del mismo valor, y es razonable suponer que los estimadores convergen al valor verdadero cuando se basan en datos mejores y más fiables. (Ver 17.2)"
+    }
+   ]
+  },
+  {
+   "title": "13.2. Errores de muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No aplicable a esta operación, por tratarse de una estadística a partir de fuentes administrativas, y no una encuesta por muestreo."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Errores ajenos al muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística Continua de Población es una operación estadística basada en datos obtenidos de fuentes administrativas y otras operaciones estadísticas (ver apartado 18.1), por lo que los errores ajenos al muestreo de esta operación estadística serán los derivados de dichas fuentes: el Padrón municipal, los Censos y las estimaciones intercensales de población y las estadísticas de nacimientos y defunciones."
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparabilidad geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los resultados guardan total consistencia interterritorial, a todos los niveles de desagregación, pues se calculan al nivel más desagregado posible, y los totales se obtienen agregado resultados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Además, están calculados en base a las definiciones establecidas en el Reglamentos europeo 1260/2013 sobre estadísticas demográficas europeas, y auspiciadas, a su vez, por Naciones Unidas, lo que favorece su comparabilidad internacional."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparabilidad temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La serie de población residente comprenderá dos periodos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hasta 1 de enero de 2021: desde el 1 de enero de 2002 (algunas series desde 1971) hasta el 1 de enero de 2021. Coincidirá con los censos de población y abarcará todas sus estimaciones intercensales. Para cada año, tiene dos fechas de referencia, a 1 de enero y 1 de julio, y anteriormente estos datos estaban enmarcados en la operación Cifras de Población."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde 1 de abril de 2021: para cada año, se proporcionan datos a cuatro fechas de referencia: a 1 de enero, 1 de abril, 1 de julio y 1 de octubre, con la metodología propia de la ECP. Excepto para los principales municipios y capitales de provincia, dónde sólo se proporcionan datos a 1 de enero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Así, la Estadística Continua de Población constituye la serie de población residente en España desde 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La comparabilidad temporal del resto de series será:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Población residente en viviendas familiares y hogares: datos trimestrales empezando el 1 de enero de 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Migraciones exteriores: datos trimestrales empezando el primer trimestre de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Así tendremos una longitud distinta para cada tipo de serie, teniendo en cuenta hasta la primera publicación del año:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "CC2 (ECP-Población residente) = 121"
+    },
+    {
+     "kind": "paragraph",
+     "text": "CC2 (ECP-Población residente en viviendas familiares) = 21"
+    },
+    {
+     "kind": "paragraph",
+     "text": "CC2 (ECP-Número de hogares) = 21"
+    },
+    {
+     "kind": "paragraph",
+     "text": "CC2 (ECP-Migraciones exteriores) = 12"
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherencia - cruce de sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística Continua de Población se construye siguiendo los conceptos y definiciones establecidos por Eurostat en el Reglamento 1260/2013 del Parlamento Europeo y el Consejo sobre estadísticas demográficas europeas, lo que favorece su comparabilidad internacional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La ECP es plenamente coherente con todos los censos de población (coincidente a 1 de enero), pues cuando se dispone de un nuevo censo, la ECP toma ese valor en esa fecha, y se estiman coherentemente los datos a distintas fechas del año entre dos censos consecutivos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La Estadística Continua de Población - o una estimación adelantada de las mismas si el calendario establecido lo requiere - se emplean en el INE para la generalización de la producción estadística a partir de encuestas por muestreo dirigidas a hogares (cálculo de factores de elevación y calibrado), así como el cálculo de los más diversos indicadores estadísticos que precisan datos de población y la Contabilidad Nacional. Son, por tanto, consistentes con los datos proporcionados por dichas fuentes."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherencia - interna",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos guardan total consistencia interterritorial y demográfica."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Revisión de datos - Política",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las revisiones obedecen a la disponibilidad de nuevos datos para la fecha de referencia. En cada publicación se difunde un trimestre nuevo, junto a la actualización de todos los datos provisionales anteriores desde el último censo publicado. Esto produce que haya varios datos provisionales para cada fecha de referencia (que variarán en número según la fecha dentro del año). Cuando haya un nuevo censo se hacen definitivos todos los datos del año previo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Únicamente las migraciones exteriores de cada trimestre no se revisan, por tener ese carácter orientativo del crecimiento poblacional, y ser así comparables con lo que se proporcionó en trimestres anteriores."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Revisión de datos - Práctica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se dispone todavía de los indicadores MAR, RMAR y MR, que miden la magnitud de las revisiones, puesto que la ECP comienza a publicarse en 2023 y no hay datos para su cálculo."
+    }
+   ]
+  },
+  {
+   "title": "18.1. Datos de origen",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística Continua de Población está elaborada haciendo uso de la información disponible en varias fuentes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Padrón continuo: las variaciones contenidas en el Padrón municipal ya están depuradas y validadas para el mantenimiento y gestión de la base padronal, así como para la construcción de los censos de población. No obstante, cuando se emplean para la construcción de los datos provisionales de la ECP, sobre todo los más recientes, pueden presentar un retraso en su registro respecto a su fecha de referencia. Es por eso por lo que se establece un sistema de revisiones de los datos provisionales de la ECP."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Censos de Población: se emplea el resultado final, por lo que estos datos están plenamente consolidados, y nos sirven para construir los datos definitivos de la ECP de un nuevo año."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Nacimientos y defunciones: ya están depurados y validados previamente para la elaboración de las estadísticas de nacimientos y defunciones EMN y EDeS y/o sus estimaciones previas a nivel interno. Además, en este caso se requiere cierta imputación de la variable “Nacionalidad” en los nacimientos, pues tienen un alto grado de “No consta”. Para ello, se recurre principalmente a las leyes y acuerdos con los distintos países en cuanto a la nacionalidad y país de nacimiento de los padres."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frecuencia de la recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Mensual"
+    }
+   ]
+  },
+  {
+   "title": "18.3. Recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Toda la información utilizada en la ECP está obtenida de datos en poder del INE, bien administrativos como el Padrón, bien de operaciones estadísticas elaboradas. Por este motivo, se puede acudir a cada una de esas fuentes para la explicación de su método de recogida original."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Validación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Se realizan múltiples análisis de la coherencia de la evolución de las series de la Estadística Continua de Población y de estas con los datos de las diferentes fuentes estadísticas demográficas."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Compilación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En resumen, la metodología para el cálculo de las series de población residente será diferente para datos definitivos y para los provisionales:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Datos definitivos: las poblaciones a 1 de enero coincidirán con las de los censos de población anuales, de modo que cuando se obtiene un nuevo censo se calculan hacia atrás las poblaciones definitivas trimestrales del año previo (a uno de abril, julio y octubre), entre los dos últimos censos, que corregirán a las poblaciones provisionales previamente publicadas en periodos anteriores. Este cálculo se basa en las operaciones relativas a los censos de población para los uno de enero, y en los movimientos padronales ocurridos entre cada trimestre para las fechas intermedias del año. Además será necesario acudir también a los nacimientos y defunciones procedentes de las Estadísticas del Movimiento Natural de la Población, para un mejor ajuste de los datos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Datos provisionales: el punto de partida será la población publicada en el último censo y, a partir de ahí, se aplicará la evolución observada en la fuente principal, que serán las variaciones registradas en el Padrón continuo, así como una estimación interna de los nacimientos y defunciones de las estadísticas EMN y EDeS, para un mejor ajuste de los datos. Cada vez que se publique un nuevo trimestre, se actualizará toda la serie provisional publicada desde el último censo, pues cada vez se tienen datos más consolidados. Esto permitirá que las correcciones de las poblaciones sean paulatinas, produciéndose un salto menor cuando haya que corregirlas por un nuevo censo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La metodología para el cálculo de las series de población residiendo en viviendas familiares y de los hogares, se basará en aplicar la proporción de estos colectivos observados en los censos de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las migraciones no se revisarán, pues no pretenden ser una estimación provisional de las que se obtendrán a final de año con la Estadística de Migraciones y Cambios de Residencia, sino el de dar una estimación rápida y cualitativa que permita analizar la evolución de las migraciones exteriores de las principales nacionalidades o países de nacimiento, pudiendo diferir cuantitativamente de las migraciones exteriores finales dadas por la EMCR. Estas contendrán las migraciones coherentes entre dos censos consecutivos, cosa que no se puede saber a priori. Son un simple recuento de las siguientes variaciones padronales:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Inmigración exterior:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Altas por Cambio de Residencia procedentes del extranjero"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Altas por Omisión: Se contemplan solo las de nacionalidad extranjera, por considerarse más probable que sean asociadas a inmigraciones exteriores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Emigración exterior:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bajas por Cambio de Residencia con destino al extranjero"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bajas por Caducidad: Nótese que son solo de ciertos extranjeros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Bajas por Inscripción Indebida: Se contemplan solo las de nacionalidad extranjera, por considerarse más probable que sean asociadas a inmigraciones exteriores."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Ajuste",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se realiza ningún tipo de ajuste sobre los resultados obtenidos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

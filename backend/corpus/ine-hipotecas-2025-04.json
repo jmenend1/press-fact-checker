@@ -1,0 +1,99 @@
+{
+ "id": "ine-hipotecas-2025-04",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Hipotecas (H). Abril 2025. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/H0425.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-04-01",
+  "end": "2025-04-30"
+ },
+ "published_at": "2025-06-20",
+ "retrieved_at": "2026-12-19T15:04:27.070179Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas sobre viviendas inscritas en los registros de la propiedad fue de 39.176, un 14,4% más en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El importe medio de las hipotecas sobre viviendas aumentó un 12,4% y se situó en 155.883 euros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tipo de interés medio en las nuevas hipotecas sobre viviendas se situó en el 2,98%."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Hipotecas (H). Abril 2025. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de hipotecas constituidas sobre viviendas fue de 39.176, un 14,4% más que en abril de 2024. El importe medio de estas operaciones fue de 155.883 euros, con un aumento del 12,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El importe medio de las hipotecas sobre el total de fincas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) aumentó un 10,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas constituidas. Abril 2025"
+    }
+   ]
+  },
+  {
+   "title": "Tipo de interés de las hipotecas sobre viviendas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Para las hipotecas constituidas sobre viviendas, el tipo de interés medio fue del 2,98% y el plazo medio de 25 años. El 32,9% de las hipotecas sobre viviendas se constituyó a tipo variable y el 67,1% a tipo fijo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tipo de interés medio al inicio fue del 2,87% para las hipotecas sobre viviendas a tipo variable y del 3,04% para las de tipo fijo."
+    }
+   ]
+  },
+  {
+   "title": "Hipotecas con cambios registrales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número total de hipotecas con cambios en sus condiciones inscritas en los registros de la propiedad disminuyó un 30,8% en abril en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las novaciones (o modificaciones con la misma entidad financiera) disminuyeron un 34,9%, las subrogaciones al deudor (cambia el titular) un 12,3% y las subrogaciones al acreedor (cambia de entidad) un 25,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hipotecas con cambios registrales. Abril 2025"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 77,0% de las 10.559 hipotecas con cambios en sus condiciones se debieron a modificaciones en los tipos de interés."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las comunidades con las mayores tasas de variación anual en el número de hipotecas sobre viviendas en abril fueron Extremadura (84,9%), Comunidad Foral de Navarra (61,7%) y La Rioja (45,3%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, las que presentaron los menores aumentos fueron País Vasco (0,0%), Principado de Asturias (4,3%) y Aragón (5,4%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

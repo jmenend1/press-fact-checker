@@ -1,0 +1,78 @@
+{
+ "id": "ine-ipv-4t2025",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Vivienda (IPV). Base 2015. Cuarto trimestre 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPV4T25.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-10-01",
+  "end": "2025-12-31"
+ },
+ "published_at": "2026-03-06",
+ "retrieved_at": "2026-12-19T15:04:07.351094Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del Índice de Precios de Vivienda se situó en el 12,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación anual de la vivienda nueva fue del 11,2%, y la de segunda mano del 13,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda subieron un 1,8% respecto al trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Vivienda (IPV). Base 2015. Cuarto trimestre 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación anual del Índice de Precios de Vivienda (IPV) en el cuarto trimestre de 2025 aumentó 0,1 puntos, y se situó en el 12,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, la tasa anual de la vivienda nueva aumentó 1,5 puntos, hasta el 11,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, la variación de la vivienda de segunda mano se situó en el 13,1%, con una disminución de 0,3 puntos respecto a la registrada el trimestre anterior."
+    }
+   ]
+  },
+  {
+   "title": "Evolución trimestral de los precios de vivienda",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La variación trimestral del IPV general en el cuarto trimestre fue del 1,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tipo de vivienda, los precios de la vivienda nueva aumentaron un 2,2% en el cuarto trimestre de 2025 respecto al tercero. Por su parte, los de la vivienda de segunda mano subieron un 1,8%."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas. Tasas de variación anual",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los precios de la vivienda presentaron tasas anuales positivas en todas las comunidades y ciudades autónomas en el cuarto trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mayores subidas de precios se produjeron en Castilla y León (15,3%), Aragón, Región de Murcia y La Rioja (las tres con un 14,4%). Y las menores, en Canarias (11,0%) y Cataluña (10,9%)."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

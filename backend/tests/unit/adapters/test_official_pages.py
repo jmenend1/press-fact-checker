@@ -169,8 +169,8 @@ def test_visible_orders_mark_the_document():
 
 def test_no_markup_survives():
     nasty = "<p>Uno<script>alert(1)</script><img src=x onerror=alert(1)> dos</p></article>"
-    text = str(read(press(ARTICLE.replace("</article>", nasty))).sections)
-    assert "alert" not in text and "<" not in text
+    ((_, texts),) = sections(read(press(ARTICLE.replace("</article>", nasty))))
+    assert texts[-1] == "Uno dos"
 
 
 @pytest.mark.parametrize(

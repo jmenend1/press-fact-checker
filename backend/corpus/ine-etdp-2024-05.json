@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-05",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Mayo 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0524.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-05-01",
+  "end": "2024-05-31"
+ },
+ "published_at": "2024-07-15",
+ "retrieved_at": "2026-12-19T15:04:13.326978Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En mayo se inscribieron en los registros de la propiedad 155.241 fincas, un 22,6% menos que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 21,5% respecto a mayo de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Mayo 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de mayo fue de 155.241, lo que supuso un 22,6% menos que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 85.378, con una disminución anual del 22,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Mayo 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejeuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 86,9% de las compraventas registradas en mayo correspondieron a fincas urbanas y el 13,1% a rústicas. En el caso de las urbanas, el 59,3% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas bajó un 22,6% en mayo en tasa anual y el de fincas urbanas un 22,0%. Dentro de estas últimas, las compraventas de viviendas registraron una disminución anual del 21,5%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Mayo 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 92,3% de las viviendas transmitidas por compraventa en mayo eran libres y el 7,7% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa disminuyó un 21,7% y el de protegidas un 19,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 20,7% de las viviendas transmitidas por compraventa en mayo eran nuevas y el 79,3% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas se redujo un 14,4% respecto a mayo de 2023 y el de usadas un 23,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Mayo 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Castilla y León (-7,4%), Comunidad Foral de Navarra (-9,0%) y País Vasco (-14,5%) registraron los menores descensos en mayo en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Galicia (-34,3%), La Rioja (-32,2%) y Castilla-La Mancha (-27,8%) presentaron las mayores bajadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los menores descensos fueron País Vasco (-3,0%), La Rioja (-8,6%) y Extremadura (-14,2%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, Principado de Asturias (-25,8%), Andalucía (-25,0%) y Cataluña (-24,5%) registraron las tasas más negativas."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

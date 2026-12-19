@@ -1,0 +1,351 @@
+{
+ "id": "ine-eh-preguntas",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística sobre Ejecuciones Hipotecarias (EH). Preguntas frecuentes",
+ "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&menu=faq&cid=1254736176993&idp=1254735576606",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2014-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": null,
+ "retrieved_at": "2026-12-19T15:04:49.737505Z",
+ "sections": [
+  {
+   "title": "¿Qué es la Estadística sobre Ejecuciones Hipotecarias (EH)?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística sobre Ejecuciones Hipotecarias (EH) es una operación trimestral que ofrece información sobre las certificaciones de ejecuciones hipotecarias que se inician e inscriben en los registros de la propiedad durante el periodo de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Su objetivo es conocer la evolución de los procedimientos de ejecución hipotecaria relativos a fincas rústicas y urbanas en España, así como analizar sus características según el tipo de finca, la titularidad y otras variables relacionadas con las viviendas afectadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La estadística permite estudiar la evolución de estos procedimientos y conocer cuántos afectan a viviendas, diferenciando, entre otros aspectos, las viviendas de personas físicas y jurídicas y las viviendas habituales de las personas físicas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es importante señalar que la operación contabiliza procedimientos iniciados e inscritos, no necesariamente viviendas que hayan sido adjudicadas o cuyos ocupantes hayan sido desalojados."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información proporciona la EH?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística proporciona información trimestral sobre el número de certificaciones por ejecuciones hipotecarias iniciadas e inscritas en los registros de la propiedad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los resultados incluyen información sobre el conjunto de fincas rústicas y urbanas y permiten distinguir entre viviendas, solares y otras fincas urbanas. También ofrecen desgloses específicos sobre las viviendas afectadas según su titularidad, régimen de protección y estado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre otros datos, la operación permite conocer:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de certificaciones por ejecuciones hipotecarias iniciadas sobre fincas rústicas y urbanas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de viviendas afectadas por estos procedimientos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La titularidad de las viviendas, distinguiendo entre personas físicas y jurídicas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si las viviendas de personas físicas son habituales o no habituales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El régimen de protección de las viviendas y si son nuevas o usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La distribución territorial de los procedimientos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta información permite analizar la evolución de las ejecuciones hipotecarias y sus características, aunque no ofrece una medición directa del número de desahucios ni de las viviendas que finalmente se adjudican a una entidad financiera o a un tercero."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué se considera una ejecución hipotecaria?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Una ejecución hipotecaria es un procedimiento judicial mediante el cual se ordena la venta de un bien inmueble que está gravado con una hipoteca, cuando el deudor incumple las obligaciones de pago garantizadas por ella."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El objetivo del procedimiento es hacer efectivo el valor del inmueble, normalmente mediante una subasta pública, para satisfacer la deuda pendiente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La ejecución hipotecaria constituye un procedimiento reglado y puede desarrollarse a lo largo de distintas fases. Su inicio no significa necesariamente que la vivienda haya sido adjudicada, que el propietario haya perdido definitivamente su titularidad o que sus ocupantes hayan sido desalojados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la estadística del INE se contabilizan las certificaciones de ejecuciones hipotecarias que se inician e inscriben en los registros de la propiedad durante el trimestre correspondiente."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué diferencia existe entre una ejecución hipotecaria y un desahucio?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Una ejecución hipotecaria y un desahucio son procedimientos jurídicos diferentes, aunque en determinadas circunstancias pueden estar relacionados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La ejecución hipotecaria es un procedimiento destinado a hacer efectivo el valor de un inmueble hipotecado para satisfacer una deuda garantizada con ese bien. Se inicia cuando el deudor incumple las obligaciones del préstamo hipotecario y puede culminar con la venta o adjudicación del inmueble."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El desahucio es un procedimiento judicial relacionado con la recuperación de la posesión de un inmueble. Puede producirse por distintas causas, como el impago del alquiler o la finalización de un contrato de arrendamiento. El lanzamiento es la actuación judicial que consiste en desalojar físicamente a los ocupantes de una finca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tanto, una ejecución hipotecaria no equivale automáticamente a un desahucio. No todos los procedimientos de ejecución hipotecaria terminan con el lanzamiento de sus ocupantes y, si el desalojo se produce voluntariamente, no es necesario realizar esa actuación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La Estadística sobre ejecuciones hipotecarias recoge los procedimientos iniciados e inscritos en los registros de la propiedad, no el número de lanzamientos o desalojos efectuados."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué tipos de fincas se incluyen en la estadística?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística incluye certificaciones de ejecuciones hipotecarias correspondientes a fincas rústicas y urbanas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las fincas rústicas son aquellas pertenecientes a zonas rurales o relacionadas con el campo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las fincas urbanas comprenden distintas categorías, entre ellas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Viviendas: inmuebles destinados a uso residencial."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Solares: terrenos urbanos sin edificar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Otras fincas urbanas: incluyen locales comerciales, garajes, oficinas, trasteros, naves industriales y otros edificios o construcciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta clasificación permite conocer qué tipo de bienes inmuebles están afectados por los procedimientos de ejecución hipotecaria y analizar su evolución de forma diferenciada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las viviendas, la estadística ofrece información adicional sobre la titularidad, el carácter habitual o no habitual de la vivienda cuando su titular es una persona física, su régimen de protección y su estado como nueva o usada."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué diferencia existe entre las ejecuciones hipotecarias sobre viviendas de personas físicas y las de personas jurídicas?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística distingue las viviendas afectadas por ejecuciones hipotecarias según la naturaleza de su titular: persona física o persona jurídica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las viviendas de personas físicas son aquellas cuyo titular es una persona particular."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las viviendas de personas jurídicas son aquellas cuyo titular es una entidad con personalidad jurídica propia, como una sociedad mercantil, una cooperativa, una asociación u otra organización."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta distinción permite analizar si los procedimientos afectan a viviendas cuya titularidad corresponde a particulares o a entidades. En el caso de las personas físicas, la estadística ofrece además información sobre si la vivienda es habitual o no habitual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es importante tener en cuenta que la titularidad del inmueble no equivale necesariamente a la identidad de la persona que lo ocupa. Por ello, los datos no permiten determinar por sí solos cuántas personas o familias se ven afectadas por los procedimientos."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo se obtienen los datos?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística sobre ejecuciones hipotecarias se elabora a partir de información procedente de los registros de la propiedad de todo el territorio nacional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Colegio de Registradores de la Propiedad, Mercantiles y Bienes Muebles de España (CORPME) suministra al INE, de forma centralizada, la información administrativa relativa a las certificaciones de ejecuciones hipotecarias iniciadas e inscritas durante el trimestre de referencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE procesa esta información y la clasifica según las características de las fincas y las viviendas afectadas, así como según la titularidad y otras variables recogidas en los registros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al tratarse de una estadística basada en registros administrativos, no se realiza una encuesta a los propietarios, a las entidades financieras ni a las personas afectadas por los procedimientos."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué información se recoge sobre las viviendas afectadas por ejecuciones hipotecarias?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Además del número de viviendas con una ejecución hipotecaria iniciada e inscrita, la estadística recoge información sobre distintas características de los inmuebles."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Entre las variables disponibles se encuentran:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Titularidad: distingue entre viviendas cuyo titular es una persona física y aquellas cuyo titular es una persona jurídica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Carácter de la vivienda: en las viviendas de personas físicas, diferencia entre vivienda habitual y no habitual. Se considera habitual cuando constituye el domicilio permanente del propietario y este la habita de forma efectiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Régimen de protección: permite distinguir entre viviendas de precio libre y viviendas sujetas a algún régimen de protección oficial."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estado de la vivienda: diferencia entre viviendas nuevas y usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La información permite analizar qué características presentan las viviendas afectadas por los procedimientos. No obstante, estas variables no permiten conocer por sí solas la situación económica o familiar de sus ocupantes ni determinar si la vivienda será finalmente adjudicada o desalojada."
+    }
+   ]
+  },
+  {
+   "title": "¿Con qué periodicidad se publican los resultados de la EH?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La EH tiene periodicidad trimestral. Su periodo de referencia es el trimestre natural y recoge las certificaciones de ejecuciones hipotecarias que se inician e inscriben en los registros de la propiedad durante ese periodo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La información también se presenta en series anuales, que permiten analizar la evolución de los procedimientos a lo largo del tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos más recientes pueden tener carácter provisional y revisarse posteriormente. Por ello, al consultar los resultados es conveniente comprobar el trimestre de referencia y el estado de los datos publicados."
+    }
+   ]
+  },
+  {
+   "title": "¿Qué diferencia existe entre una ejecución hipotecaria iniciada y una adjudicación de la vivienda?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Una ejecución hipotecaria iniciada es un procedimiento judicial que comienza por el incumplimiento de las obligaciones garantizadas mediante una hipoteca. En la estadística se contabiliza cuando la certificación correspondiente se inicia y queda inscrita en el registro de la propiedad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La adjudicación de la vivienda es una fase posterior del procedimiento, en la que el inmueble se atribuye a un comprador o acreedor, por ejemplo, tras una subasta o mediante los mecanismos legalmente previstos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por tanto, el inicio de una ejecución hipotecaria no implica que la vivienda haya sido adjudicada ni que el propietario haya perdido ya la titularidad del inmueble."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La estadística contabiliza las certificaciones de ejecuciones hipotecarias iniciadas e inscritas, no las adjudicaciones posteriores. Por ello, sus resultados no permiten conocer directamente cuántas viviendas han pasado finalmente a manos de una entidad financiera o de otro titular."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo deben interpretarse los principales indicadores de la EH?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los indicadores permiten conocer la evolución del número de certificaciones de ejecuciones hipotecarias iniciadas e inscritas y analizar las características de las fincas y viviendas afectadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número total de ejecuciones hipotecarias ofrece una visión general de los procedimientos registrados durante un trimestre. Los datos desglosados por tipo de finca permiten distinguir los procedimientos que afectan a viviendas, solares, otras fincas urbanas o fincas rústicas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los indicadores relativos a las viviendas de personas físicas y jurídicas permiten analizar la titularidad de los inmuebles afectados. En el caso de las personas físicas, la distinción entre vivienda habitual y no habitual aporta información adicional sobre el tipo de vivienda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las tasas de variación trimestral y anual muestran cómo cambia el número de procedimientos respecto al trimestre anterior y respecto al mismo trimestre del año precedente. Una tasa positiva indica un aumento y una tasa negativa, una disminución."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Es fundamental recordar que estos indicadores reflejan procedimientos iniciados e inscritos, no el número de viviendas finalmente adjudicadas ni el de personas desalojadas. Tampoco permiten determinar por sí solos las causas económicas o sociales que explican la evolución de las ejecuciones hipotecarias."
+    }
+   ]
+  },
+  {
+   "title": "¿Cómo garantiza el INE la calidad y fiabilidad de los datos?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE utiliza información procedente de los registros de la propiedad de todo el territorio nacional, que se recibe de forma centralizada a través del Colegio de Registradores de la Propiedad, Mercantiles y Bienes Muebles de España."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al tratarse de una operación basada en registros administrativos, la información se obtiene a partir de los actos registrales correspondientes y se procesa siguiendo los criterios de clasificación y tratamiento establecidos en la metodología estadística."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE realiza comprobaciones sobre la información recibida y organiza los datos según las características de las fincas y viviendas, la titularidad y las demás variables contempladas en la operación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La documentación metodológica permite conocer el origen de los datos, el ámbito de estudio y las definiciones utilizadas, lo que facilita la interpretación de los resultados y su comparación entre distintos periodos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los datos más recientes pueden ser provisionales y revisarse cuando se dispone de información actualizada o corregida."
+    }
+   ]
+  },
+  {
+   "title": "¿Dónde pueden consultarse los resultados?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los resultados de la EH están disponibles en INEbase, el sistema de difusión de información estadística del INE."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el apartado dedicado a esta operación pueden consultarse las notas de prensa trimestrales, las tablas sobre ejecuciones hipotecarias iniciadas e inscritas en los registros de la propiedad y los desgloses por tipo de finca, provincia, titularidad y características de las viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "También se encuentra disponible la documentación metodológica, que explica el origen de la información, las definiciones utilizadas y los criterios de clasificación de los resultados."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

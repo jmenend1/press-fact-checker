@@ -1,0 +1,110 @@
+{
+ "id": "ine-etdp-2024-01",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Enero 2024. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/ETDP0124.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-01-01",
+  "end": "2024-01-31"
+ },
+ "published_at": "2024-03-21",
+ "retrieved_at": "2026-12-19T15:04:10.358191Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En enero se inscribieron en los registros de la propiedad 192.398 fincas, un 2,2% más que en el mismo mes del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las compraventas de viviendas inscritas disminuyeron un 2,1% respecto a enero de 2023."
+    }
+   ]
+  },
+  {
+   "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Enero 2024. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de fincas transmitidas inscritas en los registros de la propiedad (procedentes de escrituras públicas realizadas anteriormente) en el mes de enero fue de 192.398, lo que supuso un 2,2% más que en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de las compraventas de fincas registradas, el número de transmisiones fue de 108.364, con un aumento anual del 2,3%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fincas transmitidas registradas según título de adquisición. Enero 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1Incluye concentraciones parcelarias, divisones horizontales, operaciones conjuntas o mezclas de varios títulos de transmisión, transmisiones sin título de adquisición, dación en pago, ejeuciones hipotecarias y adjudicaciones judiciales."
+    }
+   ]
+  },
+  {
+   "title": "Compraventas inscritas en los registros de la propiedad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 86,5% de las compraventas registradas en enero correspondieron a fincas urbanas y el 13,5% a rústicas. En el caso de las urbanas, el 58,0% fueron compraventas de viviendas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de compraventas de fincas rústicas aumentó un 10,5% en enero en tasa anual y el de fincas urbanas un 1,2%. Dentro de estas últimas, las compraventas de viviendas registraron una disminución anual del 2,1%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Compraventas registradas por naturaleza de la finca. Enero 2024"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 92,9% de las viviendas transmitidas por compraventa en enero eran libres y el 7,1% protegidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En términos anuales, el número de viviendas libres transmitidas por compraventa disminuyó un 0,9% y el de protegidas un 15,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 20,1% de las viviendas transmitidas por compraventa en enero eran nuevas y el 79,9% usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de operaciones sobre viviendas nuevas aumentó un 3,6% respecto a enero de 2023, mientras que el de usadas bajó un 3,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Número de compraventas de viviendas registradas. Enero 2024"
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Castilla y León (30,5%), Galicia (15,9%) y Comunidad Foral de Navarra (15,7%) registraron las tasas anuales de variación más elevadas en enero en el número total de fincas transmitidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, País Vasco (-9,1%), Andalucía (-5,9%) y Comunitat Valenciana (-5,4%) presentaron las tasas anuales más bajas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atendiendo a las compraventas de viviendas registradas, las comunidades autónomas que presentaron los mayores aumentos fueron Castilla¿La Mancha (25,8%), Castilla y León (21,1%) y Galicia (20,5%)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, La Rioja (-12,8%), Comunidad de Madrid (-11,6%) y País Vasco (-11,5%) registraron los mayores descensos."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

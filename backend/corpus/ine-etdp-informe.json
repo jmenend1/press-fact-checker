@@ -1,0 +1,474 @@
+{
+ "id": "ine-etdp-informe",
+ "source": "INE",
+ "type": "methodology",
+ "title": "Estadística de Transmisiones de Derechos de la Propiedad (ETDP). Informe metodológico",
+ "url": "https://www.ine.es/dynt3/metadatos/es/RespuestaDatos.html?oe=30168",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2007-01-01",
+  "end": "9999-12-31"
+ },
+ "published_at": "2025-01-20",
+ "retrieved_at": "2026-12-19T15:04:43.882945Z",
+ "sections": [
+  {
+   "title": "3.1. Descripción de los datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La Estadística de Transmisiones de Derechos de la Propiedad ofrece información sobre transmisiones de derechos de la propiedad, es decir, sobre el número de derechos sobre bienes inmuebles trasmitidos durante el mes de referencia, a nivel nacional, por provincias y comunidades autónomas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Toda esta información se desagrega en base a diversas variables como el título de adquisición o la naturaleza de la finca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La información sobre transmisiones de derechos de la propiedad se obtiene a partir de la información contenida en los Registros de la Propiedad de todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "3.3. Cobertura por sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La cobertura de la estadística son los derechos de pleno dominio."
+    }
+   ]
+  },
+  {
+   "title": "3.4. Conceptos y definiciones estadísticos",
+   "blocks": [
+    {
+     "kind": "definition",
+     "text": "Adquirente o receptor: Es el nuevo titular del bien, es decir, la persona que adquiere o recibe el bien, cuyo derecho se transmite."
+    },
+    {
+     "kind": "definition",
+     "text": "Compraventa: Por el contrato de compraventa uno de los contratantes se obliga a entregar una cosa determinada y el otro a pagar por ella un precio cierto, en dinero o signo que lo represente."
+    },
+    {
+     "kind": "definition",
+     "text": "Derecho de propiedad transmitido: La propiedad es el derecho de gozar y disponer de una cosa, sin más limitaciones que las establecidas en las leyes. El propietario tiene acción contra el tenedor y el poseedor de la cosa para reivindicarla. El propietario transmite este derecho."
+    },
+    {
+     "kind": "definition",
+     "text": "Donación: Es un acto de liberalidad por el cual una persona dispone gratuitamente de una cosa en favor de otra que la acepta. Para que sea válida la donación de la cosa inmueble ha de hacerse en escritura pública, expresándose en ella individualmente los bienes donados y el valor de las cargas que deba satisfacer el donatario."
+    },
+    {
+     "kind": "definition",
+     "text": "Fecha de formalización de la operación de transmisión: Es la fecha en la que se formaliza la operación de la transmisión del derecho de propiedad entre el transmitente y el nuevo titular de ese derecho. A partir de este momento el derecho de propiedad tiene nuevo titular."
+    },
+    {
+     "kind": "definition",
+     "text": "Fecha de inscripción en el registro de la propiedad: Es la fecha en la que la operación de transmisión, de formalización de escritura de hipoteca o de inicio del procedimiento de ejecución, queda inscrita en el Registro de la Propiedad. Se considera como fecha de la inscripción para todos los efectos que ésta deba producir, la fecha del asiento de presentación, que deberá constar en la inscripción misma. La inscripción se hace en el Registro de la Propiedad en cuya circunscripción territorial radiquen los bienes objeto de la hipoteca o susceptibles de la transmisión de derechos. La fecha de inscripción no tiene por qué coincidir con la fecha de formalización de la Transmisión."
+    },
+    {
+     "kind": "definition",
+     "text": "Fincas rústicas: Se denomina una finca como rústica, cuando pertenece al campo o zona rural."
+    },
+    {
+     "kind": "definition",
+     "text": "Fincas urbanas: Se consideran fincas de naturaleza urbana cuando están ubicadas dentro de la ciudad o dentro de un terreno que se acondiciona para crear y desarrollar un núcleo urbano."
+    },
+    {
+     "kind": "definition",
+     "text": "Fincas urbanas diferentes a viviendas y solares: - Local comercial.- En este apartado se incluyen aquellos locales cuya actividad principal es la comercial. - Garajes.- Se incluyen los aparcamientos públicos o privados. También incluyen todos aquellos garajes privados dentro de un edificio de viviendas u otros fines, pero con escritura pública independiente. - Oficina.- Aquellos locales destinados a prestar servicios públicos, pero de uso no comercial. - Trastero.- Incluye aquellos locales con escritura independiente y uso no especificado en las otras rúbricas de locales, tanto los incluidos en el edificio de la vivienda del propietario, como los que estén en otro edificio. - Nave industrial.- Recoge cada uno de los espacios que se extienden entre muros para formar un fábrica, almacén u otra construcción de tipo industrial. Incluye las naves industriales ubicadas tanto en zona urbana como en zona rústica. - Edificio destinado a viviendas.- Son los edificios cuyo uso sea mayoritariamente destinado al uso de viviendas. No excluye que tenga garajes, trasteros o locales comerciales. - Otros edificios no determinados con anterioridad.- En esta clasificación se incluirá cualquier construcción distinta de la anterior de edificios de viviendas. Por ejemplo se emplea para colegios, hospitales, residencias, cines, hoteles, etc. - Aprovechamiento urbanístico.- Edificabilidad total del polígono, sector o unidad de actuación, una vez deducidos los metros cuadrados de construcción destinados a edificación dotacional de cesión obligatoria; se incluirán los aprovechamientos urbanísticos, cuando constituyan finca independiente."
+    },
+    {
+     "kind": "definition",
+     "text": "Herencia: Disposición testamentaria o legal de la propiedad de un bien perteneciente a una persona fallecida. Podrán suceder por testamento o abintestato los que no estén incapacitados por la ley."
+    },
+    {
+     "kind": "definition",
+     "text": "Mes de referencia: Se toma como mes de referencia la fecha de inscripción en el Registro de la Propiedad por ser el momento en que se formaliza la operación de transmisión, o se inicia el procedimiento de ejecución hipotecaria."
+    },
+    {
+     "kind": "definition",
+     "text": "Municipio: El municipio es la entidad local básica de la organización territorial del Estado. Tiene personalidad jurídica y plena capacidad para el cumplimiento de sus fines."
+    },
+    {
+     "kind": "definition",
+     "text": "Naturaleza de la finca: Es la descripción de la finca pudiéndose diferenciar entre rústicas y urbanas."
+    },
+    {
+     "kind": "definition",
+     "text": "Nuda propiedad: Propiedad gravada con un usufructo, por lo que el propietario sólo tiene derecho de disposición sobre el bien, pero no a sus frutos."
+    },
+    {
+     "kind": "definition",
+     "text": "Permuta: La permuta es un contrato por el cual cada uno de los contratantes se obliga a dar una cosa para recibir otra."
+    },
+    {
+     "kind": "definition",
+     "text": "Persona física: Se define la persona física como todo individuo del género humano, susceptible de ser sujeto de derechos y obligaciones"
+    },
+    {
+     "kind": "definition",
+     "text": "Persona jurídica: Corporación, asociación o fundación de interés público y reconocida por la ley. No tiene existencia individual física. También lo es toda asociación de interés particular, ya sea civil o mercantil, a la que la ley concede personalidad propia independiente de la de sus asociados"
+    },
+    {
+     "kind": "definition",
+     "text": "Pleno dominio: Se define como de pleno derecho cuando el derecho a usar y disponer de un bien es total, sin más limitaciones que las que previenen las leyes y reglamentos."
+    },
+    {
+     "kind": "definition",
+     "text": "Provincia: La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado. Cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica."
+    },
+    {
+     "kind": "definition",
+     "text": "Régimen de la vivienda: El régimen de la vivienda es el régimen de protección en las viviendas, es decir, si éstas son de precio libre o tienen algún régimen de protección oficial. - Vivienda de precio libre.- Si la vivienda no está sometida a ningún tipo de protección. - Vivienda sujeta a algún régimen de protección.- Si la vivienda está sometida a alguna protección oficial: VPO, Tipo VPO u Otro VPO."
+    },
+    {
+     "kind": "definition",
+     "text": "Registro de la propiedad: El Registro de la Propiedad es un Registro público que tiene por objeto la inscripción de bienes inmuebles, de su titularidad así como de todos los cambios y limitaciones que experimenten."
+    },
+    {
+     "kind": "definition",
+     "text": "Solares: Terreno no edificado.- Se refiere al suelo urbano sin edificar, sin prejuzgar su calificación urbanística."
+    },
+    {
+     "kind": "definition",
+     "text": "Título de adquisición: Es aquel por el que una persona es propietaria de un bien. Los títulos de adquisición se desagregan en compraventa, donación, permuta, herencia, etc. No contempla la transmisión de hipotecas, por estar éstas incluidas dentro de Subrogación de hipotecas."
+    },
+    {
+     "kind": "definition",
+     "text": "Transmitente: Es el titular del bien, cuyo derecho a la propiedad se transmite, se distingue si es persona física o persona jurídica."
+    },
+    {
+     "kind": "definition",
+     "text": "Usufructo: Es el derecho a usar un bien ajeno, con la obligación de conservar su forma y sustancia. Se constituye por ley por la voluntad de las partes y por prescripción. El usufructo sobre un bien puede constituirse sobre todo o parte del bien y a favor de una o de varias personas."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda de obra nueva: Cuando se trata de obra nueva, es decir, tiene menos de un año de antigüedad desde la finalización de la obra."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda libre: No está sometida a ningún tipo de construcción."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda nueva: Vivienda objeto de la primera transmisión en la escritura de compraventa, normalmente realizada por el promotor o constructor a favor del primer adquiriente."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda protegida: Está sometida a alguna protección oficial. Sólo se hace referencia a si está sujeta a régimen o no, sin hacer distinción del tipo de régimen."
+    },
+    {
+     "kind": "definition",
+     "text": "Vivienda usada: Cuando no se trata de obra nueva, esto es, tiene más de un año de antigüedad desde la finalización de la obra."
+    },
+    {
+     "kind": "definition",
+     "text": "Viviendas: Es un recinto que está pensado para habitarlo y destinado a su uso por una o varias personas. Dentro de este apartado se diferencia el piso con anejos, el piso sin anejos, vivienda adosada/pareada y vivienda aislada. - Piso con anejos.- Se denomina anejo, aquel elemento que no se puede separar de la vivienda porque sirve para su uso, es decir, en este epígrafe se incluyen aquellas viviendas que además del piso, tienen también un garaje o/y un trastero, no destinado a vivienda y utilizable para otros usos, estando así contemplado en la Ley de división horizontal y constatado en la escritura pública de la vivienda. - Piso sin anejos.- Viviendas que no tienen ningún habitáculo dependiente de ellas. También incluye a los pisos, que teniendo anejos, éstos tengan escritura independiente. - Vivienda adosada o pareada.- Vivienda adosada es una vivienda única dentro de un edificio, estando unida a otros edificios por dos de sus paredes limítrofes. Puede ser de una o varias plantas, tener o no anejos, estar dentro de una parcela de terreno igual o mayor que el edificio. Se anotarán también en esta rúbrica las viviendas pareadas, son viviendas únicas dentro de un edificio, estando unidas a otros edificios por una de sus paredes limítrofes. Pueden ser de una o varias plantas, tener o no anejos, estar dentro de una parcela de terreno igual o mayor que el edificio. - Vivienda aislada.- Es una vivienda única dentro de un edificio, cuyas paredes limítrofes no están unidas a ningún otro edifico. Puede ser de una o varias plantas, tener o no anejos, estar dentro de una parcela de terreno igual o mayor que el edificio."
+    }
+   ]
+  },
+  {
+   "title": "3.5. Unidad estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La unidad estadística es el derecho de propiedad transmitido."
+    }
+   ]
+  },
+  {
+   "title": "3.6. Población estadística",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La población estadística es el conjunto de los derechos de propiedad transmitidos e inscritos en los registros de la propiedad."
+    }
+   ]
+  },
+  {
+   "title": "3.7. Ambito geográfico",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El ámbito geográfico de esta estadística abarca todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "3.8. Cobertura temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística tiene carácter mensual."
+    }
+   ]
+  },
+  {
+   "title": "3.9. Período base",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística se comienza a publicar en enero de 2007, desde esa fecha están disponibles todas las series y tablas de evolución."
+    }
+   ]
+  },
+  {
+   "title": "4.1. Unidad de medida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Número de derechos sobre bienes inmuebles transmitidos."
+    }
+   ]
+  },
+  {
+   "title": "5.1. Período de referencia",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El período de referencia es el mes natural."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Datos referidos al periodo: Mensual A: 2025 MES: 01"
+    }
+   ]
+  },
+  {
+   "title": "12.1. Necesidades del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Entre los usuarios de la estadística están:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Ministerios y otros organismos públicos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Administraciones territoriales (comunidades autónomas, ayuntamientos...), para difusión de sus datos territoriales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Empresas e instituciones sin fines de lucro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "- Profesionales de la información para la elaboración de artículos periodísticos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada uno de estos usuarios tiene necesidades diferentes según el destino y utilidad de la información que precisan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las necesidades específicas de los usuarios que no se cubren con la información proporcionada por la estadística, son tenidas en cuenta siempre que se llevan a cabo peticiones a medida, y se incorpora a la estadística en la medida de lo posible cuando se actualiza la metodología."
+    }
+   ]
+  },
+  {
+   "title": "12.2. Satisfacción del usuario",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El INE ha realizado encuestas generales de satisfacción de usuarios los años 2007, 2010, 2013, 2016 y 2019 y proyecta seguir realizándolas cada 3 años. Su objeto es conocer la percepción que tienen los usuarios de las estadísticas del INE respecto a la calidad de la información que utilizan, y en qué grado se encuentran cubiertas sus necesidades. Además, se realizan otras encuestas especiales para conocer determinadas facetas: difusión de la información, calidad de determinadas publicaciones, etc."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la página web del INE, en su apartado de Métodos y Proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Encuestas a usuarios se pueden consultar las encuestas realizadas hasta la fecha pulsando en el siguiente enlace."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No se tienen datos al respecto para este indicador."
+    }
+   ]
+  },
+  {
+   "title": "12.3. Exhaustividad",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No existe reglamento que establezca las variables que debe proporcionar esta estadística; no obstante se trata en todo momento de proporcionar a los usuarios toda la información que necesitan, como se detalla en 13.2."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De acuerdo al Plan Estadístico Nacional, se proporciona el 100% de la información solicitada. R1=100%"
+    }
+   ]
+  },
+  {
+   "title": "13.1. Acuracidad global",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El procedimiento de recogida, control de cobertura, depuración de errores e imputación de la falta de respuesta, permite obtener un alto grado de fiabilidad de la estadística."
+    }
+   ]
+  },
+  {
+   "title": "13.2. Errores de muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos de esta estadística se obtienen exhaustivamente de los Registros de la Propiedad, sin muestreo, por lo que no existen los errores asociados al muestreo."
+    }
+   ]
+  },
+  {
+   "title": "13.3. Errores ajenos al muestreo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Para corregir errores ajenos al muestreo, como la falta de respuesta, se llevan a cabo estimaciones. Se dispone también de información específica sobre la tasa de no respuesta que es inferior al 10%. A4=4,77%"
+    }
+   ]
+  },
+  {
+   "title": "15.1. Comparabilidad geográfica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El procesamiento de esta estadística en todas sus fases es la misma para todo el territorio. De esta forma, los resultados son perfectamente comparables para cualquier desagregación geográfica."
+    }
+   ]
+  },
+  {
+   "title": "15.2. Comparabilidad temporal",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Esta estadística se comenzó a publicar en enero de 2007. La continuidad en la metodología aplicada desde la implantación de la estadística permite su comparabilidad en el tiempo, por lo que todas las variables que se publican mensualmente son comparables."
+    },
+    {
+     "kind": "paragraph",
+     "text": "CC2=217 meses"
+    }
+   ]
+  },
+  {
+   "title": "15.3. Coherencia - cruce de sectores",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La estadística sigue la misma tendencia que la Estadística Inmobiliaria elaborada por el Colegio de Registradores, en su apartado de Transacciones Inmobiliarias."
+    }
+   ]
+  },
+  {
+   "title": "15.4. Coherencia - interna",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Los datos tienen completa coherencia interna, ya que se basan en el mismo conjunto de microdatos y se calculan utilizando los mismos métodos de estimación. Las identidades aritméticas y contables en la producción de conjuntos de datos son observadas."
+    }
+   ]
+  },
+  {
+   "title": "17.1. Revisión de datos - Política",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El INE dispone de una Política que regula los aspectos básicos de la revisión de los datos estadísticos, garantizando la transparencia de los procesos y la calidad de los productos. Esta política se describe en el documento aprobado por el Consejo de Dirección en la reunión celebrada el día 13 de marzo de 2015. El documento está disponible en la sección de \"Métodos y proyectos / Calidad y Código de Buenas Prácticas / Gestión de la calidad del INE / Política de revisión del Instituto Nacional de Estadística\" (enlace)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta política general fija los criterios que se deben seguir para los diferentes tipos de revisiones: rutinarias - en los casos de estadísticas que por su naturaleza se revisan de manera regular - ; revisiones mayores, por cambios metodológicos o de fuentes básicas de referencia de la estadística; y revisiones extraordinarias (por ejemplo, las debidas a un error en estadísticas ya publicadas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mensualmente se van publicando resultados definitivos del mes de referencia del año anterior, al menos una semana antes del mes de referencia a publicar."
+    }
+   ]
+  },
+  {
+   "title": "17.2. Revisión de datos - Práctica",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Mensualmente se difunden datos provisionales de la estadística, y cuando se publican los datos definitivos, éstos no tienen revisión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "MAR y RMAR están calculados con los valores provisionales/definitivos de la variable Compraventas de vivienda de los doce meses de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A6-MAR=324,33"
+    },
+    {
+     "kind": "paragraph",
+     "text": "A6-RMAR=0,67%"
+    }
+   ]
+  },
+  {
+   "title": "18.1. Datos de origen",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Toda la información sobre transmisiones de derechos de la propiedad se obtiene a partir de la información contenida en los Registros de la Propiedad de todo el territorio nacional."
+    }
+   ]
+  },
+  {
+   "title": "18.2. Frecuencia de la recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La recepción de los datos es mensual."
+    }
+   ]
+  },
+  {
+   "title": "18.3. Recogida de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El Colegio de Registradores envia los datos via mail, en un fichero encriptado, a la Subdirección General de Tecnologías de la Información y de las Comunicaciones."
+    }
+   ]
+  },
+  {
+   "title": "18.4. Validación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Al fichero de datos remitido por el Colegio de Registradores se le pasa una fase previa de validación de datos, donde unos se dan por buenos y otros pasan a un fichero de errores. En la primera fase de depuración se revisan los errores para rectificar o dejarlos como correctos. En los casos donde se tengan dudas se consulta al Colegio de Registradores aquellos registros anormales. Luego se pasa una segunda fase de depuración o chequeo de todo lo que se ha hecho en la primera fase. Antes de tabular para la publicación mensual, se elabora una serie de informes de comprobación y evolución de las variables."
+    }
+   ]
+  },
+  {
+   "title": "18.5. Compilación de datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En la primera fase de depuración, se lleva a cabo la detección y depuración de errores e inconsistencias en las variables de cada registro, así como la depuración e imputación de errores de contenido. En la segunda fase de depuración, se afianza todo lo llevado a cabo en la primera."
+    }
+   ]
+  },
+  {
+   "title": "18.6. Ajuste",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "No se aplica ningún ajuste."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

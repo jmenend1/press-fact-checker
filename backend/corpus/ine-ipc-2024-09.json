@@ -1,0 +1,131 @@
+{
+ "id": "ine-ipc-2024-09",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Septiembre 2024",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0924.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2024-09-01",
+  "end": "2024-09-30"
+ },
+ "published_at": "2024-10-15",
+ "retrieved_at": "2026-12-19T15:03:57.950965Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de septiembre se situó en el 1,5%, ocho décimas por debajo de la registrada en agosto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente descendió tres décimas, hasta el 2,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del -0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 1,7%, siete décimas por debajo del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Septiembre 2024",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de septiembre fue del 1,5%. Esta tasa fue ocho décimas inferior a la registrada el mes anterior y es la más baja desde marzo de 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el descenso de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que situó su variación anual en el -3,9%, lo que supuso 2,6 puntos por debajo de la del mes pasado. Este descenso se debió, en su mayor parte, a la bajada de los precios de los carburantes y lubricantes, frente a la subida en el mismo mes de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alimentos y bebidas no alcohólicas, cuya tasa anual disminuyó siete décimas, hasta el 1,8%. Este comportamiento fue debido, principalmente, a la bajada de los precios de los aceites y grasas, frente a la subida en septiembre del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "También influyen, aunque en menor medida, las legumbres y hortalizas, cuyo incremento de precios fue menor que el registrado en septiembre de 2023, y las frutas, cuya bajada de precios fue mayor que en el mismo mes del año previo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que disminuyó su variación anual 1,1 puntos, hasta el 2,9%. Este descenso fue consecuencia de la bajada de los precios de la electricidad, frente a la subida en septiembre de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, cuya variación anual del 1,1%, casi un punto por debajo de la registrada en agosto, se debió principalmente a la bajada de los precios de los paquetes turísticos, mayor que la registrada en septiembre de 2023."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) bajó tres décimas respecto agosto, y se situó en el 2,4%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En septiembre la tasa de variación mensual del IPC general fue del -0,6%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual negativa en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que presentó una variación del -4,1%, debida al descenso de los precios de los paquetes turísticos. Este grupo repercutió -0,369 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que presentó una variación del -1,7%, debida al descenso de los precios de los carburantes y lubricantes y, aunque en menor medida, al descenso de los precios del transporte aéreo de pasajeros. Este grupo repercutió -0,246 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del -0,7% y una repercusión de -0,083, a causa del descenso de los precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual positiva destacó:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, que presentó una variación del 2,4%, que recoge el comportamiento de los precios al comienzo de la temporada de otoño-invierno. Este grupo repercutió 0,080 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en septiembre. Principado de Asturias y País Vasco presentaron la tasa más elevada (1,8%) y Cantabria la más baja (1,0%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de septiembre la tasa de variación anual del IPCA se situó en el 1,7%, siete décimas menos que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del -0,1%."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

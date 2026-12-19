@@ -1,0 +1,188 @@
+{
+ "id": "ine-ipc-2025-01",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Enero 2025",
+ "url": "https://www.ine.es/dyngs/Prensa/IPC0125.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2025-01-01",
+  "end": "2025-01-31"
+ },
+ "published_at": "2025-02-14",
+ "retrieved_at": "2026-12-19T15:03:58.750667Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual del IPC del mes de enero se situó en el 2,9%, una décima por encima de la registrada en diciembre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual de la inflación subyacente disminuyó dos décimas, hasta el 2,4%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del índice general fue del 0,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Índice de Precios de Consumo Armonizado (IPCA) situó su tasa anual en el 2,9%, una décima por encima del mes anterior."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo (IPC) Índice de Precios de Consumo Armonizado (IPCA). Enero 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "La tasa anual del Índice de Precios de Consumo (IPC) general en el mes de enero fue del 2,9%, una décima superior a la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos que más destacaron por su influencia en el aumento de la tasa anual fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, cuya tasa anual se incrementó siete décimas, hasta el 1,3%. Este comportamiento se debió a la subida de los precios de los carburantes y lubricantes para vehículos personales, frente a la bajada en enero de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, que situó su variación anual en el 7,9%, lo que supuso cinco décimas por encima de la del mes pasado. Este aumento fue debido, en su mayor parte, a la subida de los precios de la electricidad, mayor que en el mismo mes de 2024."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con influencia negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, que situó su tasa en el 1,9%, 1,3 puntos por debajo de la del mes pasado. Este descenso se debió a los precios de los paquetes turísticos, que bajaron más que en enero del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La tasa de variación anual de la inflación subyacente (índice general sin alimentos no elaborados ni productos energéticos) disminuyó dos décimas respecto a diciembre, y se situó en el 2,4%."
+    }
+   ]
+  },
+  {
+   "title": "Evolución mensual de los precios de consumo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En enero la tasa de variación mensual del IPC general fue del 0,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los grupos con mayor repercusión mensual positiva en la tasa mensual del IPC fueron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vivienda, con una tasa del 3,8% y una repercusión de 0,461, a causa del incremento de los precios de la electricidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Transporte, que presentó una variación del 0,8%, debida a la subida de los precios de los carburantes y lubricantes para vehículos personales. Este grupo repercutió 0,112 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por su parte, entre los grupos con repercusión mensual negativa destacaron:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vestido y calzado, con una variación mensual del -11,2%, debida a las bajadas de precios de la campaña de rebajas de invierno. Este grupo repercutió -0,445 en el IPC general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ocio y cultura, con una tasa del -3,3%, consecuencia de la bajada de precios de los paquetes turísticos. Este grupo repercutió -0,280 en el IPC general."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El IPC registró tasas anuales positivas en todas las comunidades autónomas en enero. País Vasco presentó la tasa más elevada (3,5%) y Canarias la más baja (2,1%)."
+    }
+   ]
+  },
+  {
+   "title": "Índice de Precios de Consumo Armonizado (IPCA)",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En el mes de enero la tasa de variación anual del IPCA se situó en el 2,9%, una décima más que la registrada el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La variación mensual del IPCA fue del -0,1%."
+    }
+   ]
+  },
+  {
+   "title": "Anexo informativo. Novedades metodológicas en el IPC e IPCA 2025",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Actualización de las ponderaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Instituto Nacional de Estadística ha llevado a cabo la actualización anual de las ponderaciones utilizadas para el cálculo del Índice de Precios de Consumo (IPC), de acuerdo con la metodología del Sistema base 2021."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El IPC, base 2021, se caracteriza por su dinamismo y capacidad de adaptación al cambio del comportamiento de los consumidores, a través del análisis de la evolución del gasto. Con este objetivo, cada año se realiza un estudio detallado de los cambios acaecidos en el mercado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fruto de este estudio, en 2025 se ha actualizado la estructura de ponderaciones del IPC. La información utilizada para esta actualización procede de la Contabilidad Nacional, la Encuesta de Presupuestos Familiares (EPF) y de otras fuentes. De esta forma, el IPC refleja los cambios en los hábitos de los consumidores en el último año."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La siguiente tabla muestra las ponderaciones utilizadas durante el año 2024 y las que se utilizarán durante el año 2025 para el cálculo del IPC general y de los grupos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ponderaciones de grupos (tanto por cien)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Aumento de la cobertura de mercados"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Uno de los aspectos fundamentales de la metodología del IPC es su capacidad de adaptación a los cambios en los distintos sectores económicos. En el caso del transporte ferroviario de pasajeros, la liberalización del sector supuso la incorporación de nuevas compañías de alta velocidad, las cuales ya se han consolidado y están presentes en los principales corredores ferroviarios. El INE ha rediseñado su muestra para incluir a partir de enero de 2025 a los nuevos operadores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Extensión del uso de bases de datos empresariales"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En 2020 el IPC utilizó por primera vez métodos para la obtención y tratamiento de la información procedente de las bases de datos de las empresas. Por un lado, se desarrolló la metodología necesaria para la adaptación de las bases de datos proporcionadas por las propias empresas (scanner data), y por otro, las técnicas para la extracción de información de las páginas web de diferentes compañías y su posterior incorporación al cálculo del índice (web scraping)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Desde entonces, el proceso ha continuado y se va incorporando este tipo de información de forma paulatina, a medida que se dispone de los datos adecuados y compatibles con la metodología de cálculo del IPC. En concreto, en 2025 se extiende el uso de scanner data en el sector de la distribución de la alimentación, cuidado personal y limpieza del hogar, y el web scraping para la obtención de información sobre tarifas de transporte ferroviario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con estas técnicas se consigue que el IPC se adapte a los cambios en el mercado de forma más rápida, y capta los movimientos de los precios de forma más precisa, a la vez que se reduce la carga a los informantes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estos cambios introducidos en el IPC no afectan a la continuidad de las series, ya que la fórmula de cálculo del Sistema 2021 consiste en encadenar los índices, de forma que no se produzca una ruptura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Como es habitual, la incorporación de estos cambios se ha producido también en el IPC Armonizado (IPCA), lo que situa a ambos indicadores entre los más avanzados de los países de nuestro entorno."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}

@@ -1,0 +1,167 @@
+{
+ "id": "ine-eh-4t2023",
+ "source": "INE",
+ "type": "press_release",
+ "title": "Estadística sobre Ejecuciones Hipotecarias (EH). Cuarto trimestre 2023 y año 2023. Datos provisionales",
+ "url": "https://www.ine.es/dyngs/Prensa/EH4T23.htm",
+ "license": "CC BY 4.0",
+ "language": "es",
+ "reference_period": {
+  "start": "2023-10-01",
+  "end": "2023-12-31"
+ },
+ "published_at": "2024-03-06",
+ "retrieved_at": "2026-12-19T15:04:33.196567Z",
+ "sections": [
+  {
+   "title": "Principales resultados",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las inscripciones de certificaciones por ejecuciones hipotecarias iniciadas en los registros de la propiedad se redujeron un 14,3% en el cuarto trimestre en tasa anual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ejecuciones sobre viviendas de personas físicas descendieron un 23,5%. Las iniciadas sobre viviendas habituales bajaron un 24,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el conjunto del año 2023 las ejecuciones hipotecarias iniciadas sobre vivienda de personas físicas se redujeron un 21,3%."
+    }
+   ]
+  },
+  {
+   "title": "Estadística sobre Ejecuciones Hipotecarias (EH). Cuarto trimestre 2023 y año 2023. Datos provisionales",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número de inscripciones de certificaciones por ejecuciones hipotecarias iniciadas en los registros de la propiedad en el cuarto trimestre de 2023 fue de 5.408, lo que supuso un descenso del 14,3% respecto al mismo periodo del año anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las ejecuciones sobre viviendas de personas físicas descendieron un 23,5%. Entre ellas, las iniciadas sobre viviendas habituales bajaron un 24,8%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas. Cuarto trimestre 2023"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2 Incluye locales, garajes, oficinas, trasteros, naves, edificios destinados a viviendas, otros edificios y aprovechamientos urbanísticos."
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas según naturaleza de la finca",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las ejecuciones hipotecarias sobre viviendas concentraron el 62,5% del total de ejecuciones hipotecarias en el cuarto trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El 42,3% del total de ejecuciones hipotecarias eran viviendas habituales de personas físicas, el 10,6% de personas jurídicas y el 9,6% otras viviendas de personas físicas. Por su parte, las ejecuciones hipotecarias de otras urbanas representaron el 31,4% del total."
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas sobre viviendas según estado",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 10,3% de las ejecuciones hipotecarias en el cuarto trimestre fueron sobre viviendas nuevas y el 89,7% sobre usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de ejecuciones hipotecarias sobre viviendas nuevas disminuyó un 20,6% en tasa anual y el de usadas un 18,2%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas sobre viviendas. Cuarto trimestre 2023"
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias sobre vivienda según el año de inscripción de la hipoteca",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 14,9% de las ejecuciones hipotecarias iniciadas sobre viviendas en el cuarto trimestre correspondió a hipotecas constituidas en el año 2007, el 14,7% a hipotecas constituidas en 2006 y el 14,3% a hipotecas de 2008."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El periodo 2005-2008 concentró el 52,8% de las ejecuciones hipotecarias iniciadas este trimestre."
+    }
+   ]
+  },
+  {
+   "title": "Resultados por comunidades autónomas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las comunidades con mayor número de certificaciones por ejecuciones hipotecarias sobre el total de fincas este trimestre fueron Andalucía (1.166), Cataluña (1.056) y Comunitat Valenciana (893). Por su parte, Comunidad Foral de Navarra (25), Cantabria (40) y Principado de Asturias (59) registran el menor número."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el caso de viviendas, Andalucía (806), Cataluña (669) y Comunitat Valenciana (659) presentaron el mayor número de ejecuciones. Los menores se dieron en Comunidad Foral de Navarra (20), Cantabria y La Rioja (25 en ambas)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas. Cuarto trimestre 2023"
+    }
+   ]
+  },
+  {
+   "title": "Resultados del conjunto del año 2023",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El número total de inscripciones de certificaciones por ejecuciones hipotecarias iniciadas en el año 2023 fue de 19.270, lo que supuso un 26,7% menos que en 2022."
+    },
+    {
+     "kind": "paragraph",
+     "text": "De las 11.285 viviendas de personas físicas con ejecución hipotecaria, 9.248 fueron habituales en propiedad (un 21,0% menos que en 2022). Por su parte, 2.037 no eran residencia habitual de los propietarios (un 22,5% menos)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 Incluyen locales, garajes, oficinas, trasteros, naves, edificios destinados a viviendas, otros edificios y aprovechamientos urbanísticos."
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas sobre viviendas según estado",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 8,9% de las ejecuciones hipotecarias sobre viviendas en el año 2023 fueron sobre viviendas nuevas y el 91,1% sobre viviendas usadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El número de ejecuciones hipotecarias sobre viviendas nuevas disminuyó un 44,7% respecto al año anterior y el de usadas bajó un 20,9%."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Certificaciones por ejecuciones hipotecarias iniciadas e inscritas sobre viviendas"
+    }
+   ]
+  },
+  {
+   "title": "Certificaciones por ejecuciones hipotecarias sobre vivienda según el año de inscripción de la hipoteca",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "El 15,1% de las ejecuciones hipotecarias iniciadas sobre viviendas en el año 2023 correspondió a hipotecas constituidas en el año 2007, el 14,5% a hipotecas constituidas en 2006 y el 10,3% a hipotecas de 2008."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El periodo 2005-2008 concentró el 49,8% de las ejecuciones hipotecarias iniciadas en 2023."
+    }
+   ]
+  }
+ ],
+ "suspicions": []
+}
