@@ -18,6 +18,7 @@ Dada una afirmación ya estructurada, obtener el dato oficial y decir si la cifr
 | «3,6 puntos» | 3,6 puntos porcentuales |
 | «casi 500.000», «más de 2 millones» | Valor con matiz: aproximado, mínimo |
 | «uno de cada cuatro» | 25 % |
+| «por ocho», «ocho veces más», «el doble», «la mitad» | 8, 8, 2 y 0,5 veces |
 
 Se guardan por separado la cifra, la **precisión con la que habló la persona** y el matiz (`claimed_value`, `precision` y `qualifier`, del hito 1). «10 %» admite 9,7; «10,0 %» no.
 
@@ -70,7 +71,7 @@ El comparador aplica los pasos 1 a 3 del punto 1.4 del hito 1:
 
 Devuelve la tabla con todas las lecturas, ese resultado y una señal, `conclusion_changes`, que responde a las tres preguntas del paso 4 sobre los datos comparados. Valorar las advertencias del catálogo queda para el juez (hito 6).
 
-Las comparaciones y los récords sin cifra siguen otro camino: se comprueba si el orden o la posición se cumple en la serie. Si la serie no cubre todo el periodo, no hay dato.
+Las comparaciones y los récords sin cifra siguen otro camino: se comprueba si el orden o la posición se cumple en la serie. Si la serie no cubre todo el periodo, no hay dato. Las variaciones sin cifra comprueban el sentido entre el dato de partida y el final. Si son sin interrupción («no paró de subir»), también el de cada dato frente al del año anterior.
 
 Código probado:
 
@@ -79,8 +80,16 @@ def change(initial: Decimal, final: Decimal, magnitude: Magnitude) -> Decimal:
     if magnitude is Magnitude.POINT_DIFFERENCE:
         return final - initial
     if initial == 0:
-        raise ValueError("variación relativa indefinida con base cero")
+        raise ValueError("variación indefinida con base cero")
+    if magnitude is Magnitude.RATIO:
+        return final / initial
     return (final - initial) / initial * 100
+
+def effective_precision(claimed: Decimal, precision: Decimal, magnitude: Magnitude) -> Decimal:
+    """Tope del 10 %: sin él, 600.000 redondearía a «un millón»."""
+    if magnitude in (Magnitude.ABSOLUTE_VALUE, Magnitude.RATIO):
+        return min(precision, abs(claimed) * Decimal("0.10"))
+    return precision
 
 def is_compatible(claimed: Decimal, official: Decimal, precision: Decimal) -> bool:
     """¿Redondea la cifra oficial a la declarada con la precisión que usó el hablante?"""
@@ -97,7 +106,9 @@ def is_close(
     claimed: Decimal, official: Decimal, precision: Decimal, magnitude: Magnitude
 ) -> bool:
     """¿Se desvía poco? Solo se consulta si la cifra no es compatible."""
-    if claimed * official <= 0:
+    # El sentido cambia en el 0 o, si son veces, en el 1
+    neutral = 1 if magnitude is Magnitude.RATIO else 0
+    if (claimed - neutral) * (official - neutral) <= 0:
         return False
     size = abs(official)
     minimum = MIN_MARGIN.get(magnitude, size * Decimal("0.02"))
@@ -105,7 +116,7 @@ def is_close(
     return abs(claimed - official) <= margin
 ```
 
-La precisión se pasa aparte porque no se puede deducir del número: 2 600 000 no dice si la persona habló de «2,6 millones» o de «2.600.000». Se usa `Decimal` y no `float`, para que los redondeos sean exactos y explicables.
+`precision` es siempre la que devuelve `effective_precision`. La ficha guarda la original. Se pasa aparte porque no se puede deducir del número: 2 600 000 no dice si la persona habló de «2,6 millones» o de «2.600.000». Se usa `Decimal` y no `float`, para que los redondeos sean exactos y explicables.
 
 ### 3.7 Completar el conjunto de test
 
@@ -126,7 +137,7 @@ El modelo estructura la afirmación y podría cambiarle el sentido sin que se no
 |---|---|---|
 | Cifra y precisión | Alguna cifra de la frase da los mismos `claimed_value` y `precision`, en valor absoluto | No coincide |
 | Signo | Si la frase tiene un verbo de sentido («bajó», «cayó», «subió», «creció»…), el signo debe corresponderle. Si no lo tiene, no se comprueba | No coincide |
-| Magnitud | «%» admite tasa o variación relativa; «puntos», diferencia en puntos; sin unidad, valor absoluto. Si la magnitud es ambigua, no se comprueba | No coincide |
+| Magnitud | «%» admite tasa o variación relativa; «puntos», diferencia en puntos; «por ocho», «veces», «el doble» o «la mitad», veces; sin unidad, valor absoluto. Si la magnitud es ambigua, no se comprueba | No coincide |
 | Matiz | «casi», «más de», «menos de» o «unos» en la frase debe aparecer en `qualifier`, y al revés | No coincide |
 
 La función devuelve uno de tres resultados:
@@ -135,7 +146,7 @@ La función devuelve uno de tres resultados:
 - **No coincide:** la afirmación no se compara. La ficha sale como «No verificable», con el motivo y los campos que no cuadran, para que el periodista lo vea.
 - **Sin cifra legible:** la afirmación tiene `claimed_value`, pero el analizador no encuentra ninguna cifra en la frase. Se trata igual que «no coincide», porque no se puede confirmar. Cada caso así indica una forma de escribir cifras que el analizador todavía no entiende.
 
-Las comparaciones y los récords sin cifra no pasan por esta comprobación.
+Las comparaciones y los récords sin cifra no pasan por esta comprobación. En las variaciones sin cifra solo se comprueba que el verbo de la frase corresponda al sentido de `relation`.
 
 La función vive en el dominio y la llama el workflow del hito 6, en el paso «Separar», antes de investigar.
 
@@ -195,9 +206,17 @@ def test_rounding_follows_claimed_precision(claimed, precision, expected):
     ("2500000", "2600000", "100000", Magnitude.ABSOLUTE_VALUE, True),
     ("49000000", "47000000", "1000000", Magnitude.ABSOLUTE_VALUE, False),
     ("0.1", "-0.1", "0.1", Magnitude.RELATIVE_CHANGE, False),
+    ("2", "1.85", "0.2", Magnitude.RATIO, True),
+    ("2", "1.6", "0.2", Magnitude.RATIO, False),
+    ("1.05", "0.98", "0.1", Magnitude.RATIO, False),
 ])
 def test_close_margin_depends_on_magnitude(claimed, official, precision, magnitude, expected):
     assert is_close(D(claimed), D(official), D(precision), magnitude) is expected
+
+@pytest.mark.parametrize("official,expected", [("1040000", True), ("600000", False)])
+def test_round_figures_do_not_admit_any_value(official, expected):
+    precision = effective_precision(D("1000000"), D("1000000"), Magnitude.ABSOLUTE_VALUE)
+    assert is_compatible(D("1000000"), D(official), precision) is expected
 ```
 
 También hay que cubrir:
@@ -208,6 +227,7 @@ También hay que cubrir:
 - cada fila de `ComparisonResult` del hito 1, con y sin lectura fijada, y con alguna lectura sin dato;
 - `conclusion_changes` cuando cambia el sentido, se invierte el orden o el dato es más del doble o menos de la mitad;
 - comparaciones y récords sin cifra: se cumple, no se cumple, empate y serie incompleta;
+- variaciones sin cifra: sube, baja, no varía y «no paró de subir» con un año de bajada;
 - «bajó un 10 %» frente a «subió un -10 %»;
 - comparación de trimestre con trimestre y de media anual con media anual;
 - periodo que todavía no se ha publicado;
@@ -218,6 +238,8 @@ También hay que cubrir:
   - «casi 500.000» no coincide si falta el matiz;
   - con dos cifras en la frase, basta con que coincida una;
   - sin verbo de sentido, el signo no se comprueba;
+  - «el precio no paró de subir» no coincide con una bajada;
+  - «por ocho» no coincide con una variación relativa;
   - sin cifra legible, el resultado no es «coincide»;
 - **contrato:** respuestas reales del INE y Eurostat guardadas como ficheros de prueba;
 - **propiedades** (`hypothesis`): formatear una cifra y volver a leerla devuelve la misma cifra.

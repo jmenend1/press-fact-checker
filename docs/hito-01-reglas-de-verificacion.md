@@ -13,7 +13,7 @@ Dejar por escrito las reglas editoriales del sistema antes de programar: qué af
 | Tipo | Ejemplo | ¿Entra? |
 |---|---|---|
 | Valor puntual | «Hay 2,6 millones de parados» | Sí |
-| Variación | «El paro juvenil bajó un 10 % en 2024» | Sí |
+| Variación | «El paro juvenil bajó un 10 % en 2024», «el precio no paró de subir» | Sí |
 | Comparación | «Madrid tiene menos paro que la media» | Sí |
 | Récord o posición | «La tasa más baja desde 2008» | Sí, si la serie cubre el periodo |
 | Predicción | «El paro bajará al 8 % en 2028» | No |
@@ -31,7 +31,7 @@ Campos que conviene precisar:
 - `precision`: unidad de la última cifra que dijo la persona. En «2,6 millones» es 100.000; en «10 %», 1.
 - `qualifier`: matiz de la cifra («casi», «más de», «menos de», «unos»).
 - `comparison_target`: con qué se compara, por ejemplo «la media nacional».
-- `relation`: sentido de la comparación o del récord («menos que», «la más baja»).
+- `relation`: sentido de la comparación o del récord («menos que», «la más baja») o de una variación sin cifra («subió», «no paró de subir»).
 - `ambiguous_fields`: campos que el texto no aclara.
 - `text_date`: fecha del texto. Sirve para resolver expresiones como «el último trimestre».
 
@@ -40,7 +40,7 @@ No todos los tipos necesitan lo mismo:
 | Tipo | Campos propios obligatorios |
 |---|---|
 | Valor puntual | `claimed_value`, `precision` |
-| Variación | `claimed_value`, `precision`, `baseline_period` |
+| Variación | `baseline_period` y, además, `claimed_value` con `precision` o, si no hay cifra, `relation` |
 | Comparación | `comparison_target`, `relation`. La cifra es opcional |
 | Récord o posición | `baseline_period` (desde cuándo), `relation`. La cifra es opcional |
 
@@ -51,7 +51,12 @@ La **magnitud** se anota siempre y separa lo que más se confunde:
 - valor absoluto (personas, euros);
 - tasa (%);
 - variación relativa (%);
-- diferencia en puntos porcentuales.
+- diferencia en puntos porcentuales;
+- veces: el dato final dividido entre el inicial.
+
+Las **veces** se anotan como se dicen: «multiplicar por ocho» y «ocho veces más» son 8; «el doble», 2, todas con precisión 1; «la mitad» es 0,5, con precisión 0,1. No se convierten en porcentaje.
+
+En una variación sin cifra, la magnitud no es ambigua: el sentido es el mismo en todas.
 
 Si el texto no aclara un campo, se marca como **ambiguo**. No se rellena por intuición. Un campo ambiguo no lleva por sí solo a «No verificable»: si el catálogo permite enumerar las lecturas razonables, se comparan todas (punto 1.4).
 
@@ -73,7 +78,7 @@ El código compara la cifra y limita lo que el agente puede proponer.
 
 **Paso 1. Enumerar las lecturas.** Son razonables el indicador identificado y sus lecturas alternativas del catálogo, para el periodo y el territorio de la afirmación. Si el texto nombra el indicador, la magnitud y el periodo sin ambigüedad («la tasa de paro del cuarto trimestre»), esa es la **lectura fijada**. Si no, ninguna es la principal: ni el código ni el agente eligen una.
 
-**Paso 2. Comparar cada lectura.** Primero se comprueba si la cifra es compatible, es decir, si el dato oficial redondea a lo declarado. Si no lo es, se considera cercana cuando tiene el mismo signo y la diferencia no supera este margen:
+**Paso 2. Comparar cada lectura.** Primero se comprueba si la cifra es compatible, es decir, si el dato oficial redondea a lo declarado: la diferencia no supera la mitad de la precisión. En valores absolutos y en veces, la precisión que se aplica no pasa del 10 % de la cifra dicha. Sin ese tope, 600.000 «redondearía» a «un millón». Si no es compatible, se considera cercana cuando tiene el mismo signo (en veces, si está al mismo lado de 1) y la diferencia no supera este margen:
 
 > margen = el mayor entre el **mínimo de la magnitud** y la **precisión declarada**, esta última con un tope del 10 % del dato oficial
 
@@ -83,6 +88,7 @@ El código compara la cifra y limita lo que el agente puede proponer.
 | Tasa | 0,2 puntos |
 | Variación relativa | 0,3 puntos |
 | Diferencia en puntos porcentuales | 0,2 puntos |
+| Veces | 2 % del dato oficial |
 
 Son valores iniciales. Se ajustan con los casos de desarrollo, nunca con los de test. Ejemplos con cifras ilustrativas:
 
@@ -93,6 +99,10 @@ Son valores iniciales. Se ajustan con los casos de desarrollo, nunca con los de 
 | «subió un 2,0 %» | 2,2 % | 0,3 puntos | Cercana |
 | «2,5 millones» | 2,6 millones | 100.000 | Cercana |
 | «49 millones» | 47 millones | 1 millón | Incompatible |
+| «un millón» | 1,04 millones | — | Compatible: con el tope, la precisión es 100.000 |
+| «un millón» | 600.000 | 60.000 | Incompatible |
+| «el doble» | 1,85 veces | 0,185 veces | Cercana |
+| «el doble» | 1,6 veces | 0,16 veces | Incompatible |
 
 Casos especiales:
 
@@ -100,6 +110,8 @@ Casos especiales:
 - **«Más de»:** compatible si el dato supera la cifra.
 - **«Unos»:** lo cercano cuenta como compatible.
 - **Comparaciones y récords sin cifra:** compatible si el orden o la posición se cumple en los datos oficiales e incompatible si no. Un empate con los decimales publicados es «cercana». Si la serie no cubre todo el periodo, no hay dato comparable.
+- **Variaciones sin cifra («subió», «bajó»):** compatible si el dato final se mueve en ese sentido respecto al de partida, «cercana» si no varía con los decimales publicados e incompatible si va en sentido contrario.
+- **Variaciones sin interrupción («no paró de subir»):** además, cada dato del periodo se compara con el del mismo momento del año anterior. Es compatible si todos van en ese sentido y «cercana» si el total lo cumple, pero algún año no.
 
 **Paso 3. Combinar las lecturas.** Se aplica la primera fila que se cumpla:
 
@@ -192,6 +204,7 @@ Son los primeros del proyecto y se escriben antes que el código:
 
 - Una afirmación sin magnitud se marca como ambigua, y eso no la convierte en «No verificable».
 - Una comparación sin cifra es válida; sin `comparison_target`, no.
+- Una variación sin cifra es válida si indica el sentido.
 - Un periodo con fin anterior al inicio se rechaza.
 - La matriz no admite «Cierto» si la comparación es incompatible.
 - «No verificable» se admite con cualquier resultado y no lleva confianza.
